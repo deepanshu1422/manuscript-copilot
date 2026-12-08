@@ -1,0 +1,171 @@
+:root {
+  --bg: #f6f3ec;
+  --paper: #fffdf8;
+  --panel: #fbf9f4;
+  --ink: #1f1c18;
+  --ink-2: #5a544b;
+  --ink-3: #8c857a;
+  --rule: #e6e0d4;
+  --rule-2: #d8d0c0;
+  --accent: #7a2e2e;
+  --accent-soft: #f3e4df;
+  --ok: #2f6b4f;
+  --ok-soft: #e1efe6;
+  --warn: #946200;
+  --warn-soft: #f8edd3;
+  --bad: #a3322a;
+  --bad-soft: #f7e0dc;
+  --hl: #ffe9a8;
+  --hl-ring: #e0b23a;
+  --shadow: 0 1px 2px rgba(40, 30, 10, 0.05), 0 6px 24px rgba(40, 30, 10, 0.06);
+  --serif: 'Literata', Georgia, 'Times New Roman', serif;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #131416;
+    --paper: #1b1c1f;
+    --panel: #18191c;
+    --ink: #ebe6dc;
+    --ink-2: #b3ac9f;
+    --ink-3: #847e73;
+    --rule: #2b2c30;
+    --rule-2: #3a3b40;
+    --accent: #e09a8a;
+    --accent-soft: #3a2522;
+    --ok: #7cc49c;
+    --ok-soft: #1d3127;
+    --warn: #e2b55a;
+    --warn-soft: #3a2f17;
+    --bad: #ee8b80;
+    --bad-soft: #3d2120;
+    --hl: #5b4a12;
+    --hl-ring: #c99a2b;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 28px rgba(0, 0, 0, 0.35);
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --bg: #131416;
+  --paper: #1b1c1f;
+  --panel: #18191c;
+  --ink: #ebe6dc;
+  --ink-2: #b3ac9f;
+  --ink-3: #847e73;
+  --rule: #2b2c30;
+  --rule-2: #3a3b40;
+  --accent: #e09a8a;
+  --accent-soft: #3a2522;
+  --ok: #7cc49c;
+  --ok-soft: #1d3127;
+  --warn: #e2b55a;
+  --warn-soft: #3a2f17;
+  --bad: #ee8b80;
+  --bad-soft: #3d2120;
+  --hl: #5b4a12;
+  --hl-ring: #c99a2b;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 28px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 14px/1.5 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+button { font: inherit; color: inherit; cursor: pointer; }
+input, select { font: inherit; color: inherit; }
+a { color: var(--accent); }
+
+.btn {
+  border: 1px solid var(--rule-2);
+  background: var(--paper);
+  border-radius: 8px;
+  padding: 6px 11px;
+  font-size: 13px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: border-color 0.15s, background 0.15s;
+}
+.btn:hover { border-color: var(--ink-3); }
+.btn.ghost { border-color: transparent; background: transparent; }
+.btn.ghost:hover { background: var(--rule); }
+.btn.small { padding: 3px 8px; font-size: 12px; }
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--rule);
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+.badge.ok { background: var(--ok-soft); color: var(--ok); }
+.badge.warn { background: var(--warn-soft); color: var(--warn); }
+.badge.bad { background: var(--bad-soft); color: var(--bad); }
+.badge.accent { background: var(--accent-soft); color: var(--accent); }
+
+.card {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+.muted { color: var(--ink-2); }
+.faint { color: var(--ink-3); }
+.mono { font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 12px; }
+.serif { font-family: var(--serif); }
+.section-title {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin: 18px 0 8px;
+}
+
+/* manuscript */
+.ProseMirror {
+  outline: none;
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.75;
+  color: var(--ink);
+}
+.ProseMirror p { margin: 0 0 1em; text-indent: 1.4em; }
+.ProseMirror p:first-child { text-indent: 0; }
+.ProseMirror p:first-child::first-letter {
+  float: left;
+  font-size: 3.4em;
+  line-height: 0.9;
+  padding: 0.08em 0.08em 0 0;
+  color: var(--accent);
+}
+.ProseMirror .mc-highlight {
+  background: var(--hl);
+  box-shadow: 0 0 0 2px var(--hl-ring);
+  border-radius: 3px;
+  transition: background 0.6s;
+}
+.ProseMirror .mc-flag {
+  text-decoration: underline wavy var(--bad);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+
+::selection { background: var(--hl); }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--rule-2); border-radius: 10px; border: 3px solid transparent; background-clip: padding-box; }

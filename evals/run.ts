@@ -162,6 +162,7 @@ const results = {
     guarded: { ...seededGuarded, f1: f1(seededGuarded.precision, seededGuarded.recall) },
     retrievalRecall: retrievalHits.length / crossChapter.length,
     retrievalHits: `${retrievalHits.length}/${crossChapter.length}`,
+    retrievalMissed: crossChapter.filter((e) => !retrievalHits.includes(e)).map((e) => e.id),
     originalManuscriptFalseAlarms: originalFalseAlarms.length,
     originalFlags: originalFalseAlarms.map((f) => ({ chapter: f.chapter, summary: f.summary })),
     perError: goldErrors.map((e) => ({ id: e.id, type: e.type, chapter: e.chapter, detected: seededGuarded.detected.includes(e.id) })),

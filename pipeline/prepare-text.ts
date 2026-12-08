@@ -39,6 +39,13 @@ const chapters = parts.map((p, idx) => {
     .split(/\n\s*\n/)
     .map((para) => para.replace(/\s*\n\s*/g, ' ').replace(/_/g, '').replace(/\s+/g, ' ').trim())
     .filter((para) => para.length > 0)
+    // re-join paragraphs that an illustration caption had split in two
+    .reduce<string[]>((acc, para) => {
+      const prev = acc[acc.length - 1]
+      if (prev && !/[.!?:;”’"\-]$/.test(prev) && /^[a-z]/.test(para)) acc[acc.length - 1] = `${prev} ${para}`
+      else acc.push(para)
+      return acc
+    }, [])
   return { id: `ch${idx + 1}`, number: idx + 1, title: `Chapter ${roman[idx]}`, paragraphs }
 })
 

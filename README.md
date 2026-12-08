@@ -1,5 +1,7 @@
 # Manuscript Copilot
 
+**Live demo:** https://manuscript-copilot.vercel.app · **Video walkthrough (2 min):** https://youtu.be/FeDk80G9_Jg
+
 An AI assistant for novelists that **reads your manuscript closely and never writes it for you**.
 It keeps a story bible, catches continuity errors, sketches a scene storyboard, and every claim it makes has to quote your own text. A verifier checks the quote before you see the claim.
 

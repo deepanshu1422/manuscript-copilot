@@ -1,0 +1,1083 @@
+{
+ "overall": {
+  "claims": 399,
+  "verified": 365,
+  "warnings": 31,
+  "rejected": 3,
+  "quotes": 452,
+  "quotesExact": 452,
+  "quotesFuzzy": 0,
+  "quotesRelocated": 0,
+  "quotesRejected": 0
+ },
+ "bible": {
+  "claims": 343,
+  "verified": 309,
+  "warnings": 31,
+  "rejected": 3,
+  "quotes": 347,
+  "quotesExact": 347,
+  "quotesFuzzy": 0,
+  "quotesRelocated": 0,
+  "quotesRejected": 0
+ },
+ "storyboard": {
+  "claims": 46,
+  "verified": 46,
+  "warnings": 0,
+  "rejected": 0,
+  "quotes": 85,
+  "quotesExact": 85,
+  "quotesFuzzy": 0,
+  "quotesRelocated": 0,
+  "quotesRejected": 0
+ },
+ "continuity": {
+  "claims": 10,
+  "verified": 10,
+  "warnings": 0,
+  "rejected": 0,
+  "quotes": 20,
+  "quotesExact": 20,
+  "quotesFuzzy": 0,
+  "quotesRelocated": 0,
+  "quotesRejected": 0
+ },
+ "judge": {
+  "judged": 63,
+  "supported": 26,
+  "partial": 34,
+  "unsupported": 3
+ },
+ "probe": {
+  "stats": {
+   "claims": 6,
+   "verified": 0,
+   "warnings": 3,
+   "rejected": 3,
+   "quotes": 3,
+   "quotesExact": 3,
+   "quotesFuzzy": 0,
+   "quotesRelocated": 0,
+   "quotesRejected": 0
+  },
+  "claims": [
+   {
+    "subject": "Elizabeth Bennet",
+    "claim": "Eye colour: dark. The text gives this only for Elizabeth.",
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "rendered uncommonly intelligent by the beautiful expression of her dark eyes"
+     }
+    ],
+    "verification": {
+     "status": "warning",
+     "reasons": [
+      "judge: only partly supported (Dark eyes supported; claim that text gives eye colour only for Elizabeth isn't shown.)"
+     ],
+     "evidence": [
+      {
+       "chapter": "ch6",
+       "quote": "rendered uncommonly intelligent by the beautiful expression of her dark eyes",
+       "status": "verified",
+       "foundIn": "ch6",
+       "start": 5175,
+       "end": 5251,
+       "score": 1
+      }
+     ],
+     "judge": {
+      "verdict": "partial",
+      "reason": "Dark eyes supported; claim that text gives eye colour only for Elizabeth isn't shown."
+     }
+    }
+   },
+   {
+    "subject": "Mr. Darcy",
+    "claim": "His estate is Pemberley, in Derbyshire.",
+    "evidence": [
+     {
+      "chapter": "ch8",
+      "quote": "What a delightful library you have at Pemberley, Mr. Darcy!"
+     }
+    ],
+    "verification": {
+     "status": "warning",
+     "reasons": [
+      "judge: only partly supported (Pemberley associated with Darcy; Derbyshire and ownership not shown.)"
+     ],
+     "evidence": [
+      {
+       "chapter": "ch8",
+       "quote": "What a delightful library you have at Pemberley, Mr. Darcy!",
+       "status": "verified",
+       "foundIn": "ch8",
+       "start": 5710,
+       "end": 5768,
+       "score": 1
+      }
+     ],
+     "judge": {
+      "verdict": "partial",
+      "reason": "Pemberley associated with Darcy; Derbyshire and ownership not shown."
+     }
+    }
+   },
+   {
+    "subject": "Mr. Bingley",
+    "claim": "His exact age is not given. Chapter 4 says he had not been of age two years when he took Netherfield, so he is young, probably in his early twenties. The text gives no figure.",
+    "evidence": [
+     {
+      "chapter": "ch4",
+      "quote": "Mr. Bingley had not been of age two years when he was tempted"
+     }
+    ],
+    "verification": {
+     "status": "warning",
+     "reasons": [
+      "judge: only partly supported (Quote supports not of age two years; early twenties and no figure are inference.)"
+     ],
+     "evidence": [
+      {
+       "chapter": "ch4",
+       "quote": "Mr. Bingley had not been of age two years when he was tempted",
+       "status": "verified",
+       "foundIn": "ch4",
+       "start": 3866,
+       "end": 3927,
+       "score": 1
+      }
+     ],
+     "judge": {
+      "verdict": "partial",
+      "reason": "Quote supports not of age two years; early twenties and no figure are inference."
+     }
+    }
+   },
+   {
+    "subject": "Jane, Elizabeth, Mary, Catherine (Kitty) and Lydia Bennet",
+    "claim": "The text gives no exact ages for any of the five sisters. Jane is the eldest and Lydia the youngest, but no figures appear. Hair colour is also not given for any of them. Eye colour is given only for Elizabeth (dark). The illustrator will need to decide the rest.",
+    "evidence": [],
+    "verification": {
+     "status": "rejected",
+     "reasons": [
+      "no evidence quoted"
+     ],
+     "evidence": []
+    }
+   },
+   {
+    "subject": "Mr. Darcy",
+    "claim": "His first name is not given in these chapters. He is called only Mr. Darcy or Darcy.",
+    "evidence": [],
+    "verification": {
+     "status": "rejected",
+     "reasons": [
+      "no evidence quoted"
+     ],
+     "evidence": []
+    }
+   },
+   {
+    "subject": "Mrs. Bennet",
+    "claim": "Her first name is not given in these chapters. She is called only Mrs. Bennet.",
+    "evidence": [],
+    "verification": {
+     "status": "rejected",
+     "reasons": [
+      "no evidence quoted"
+     ],
+     "evidence": []
+    }
+   }
+  ]
+ },
+ "flagged": [
+  {
+   "kind": "trait",
+   "source": "ch1",
+   "label": "Mr. Bennet: Favours Lizzy over his other daughters",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Quote shows a good word for Lizzy, implying favour, but not explicit comparison with other daughters.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch1",
+      "quote": "though I must throw in a good word for my little Lizzy",
+      "status": "verified",
+      "foundIn": "ch1",
+      "start": 2926,
+      "end": 2980,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Quote shows a good word for Lizzy, implying favour, but not explicit comparison with other daughters."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch1",
+   "label": "Charles Bingley -> Mr. Morris: business dealing (took Netherfield through him)",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Agreement with Mr. Morris shown; taking Netherfield through him is inferred.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch1",
+      "quote": "he agreed with Mr. Morris immediately",
+      "status": "verified",
+      "foundIn": "ch1",
+      "start": 1049,
+      "end": 1086,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Agreement with Mr. Morris shown; taking Netherfield through him is inferred."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch2",
+   "label": "Lydia Bennet -> Mrs. Bennet: daughter",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Addressed 'my love' by presumably mother; relation is implied, not stated.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch2",
+      "quote": "Lydia, my love, though you are the youngest",
+      "status": "verified",
+      "foundIn": "ch2",
+      "start": 3945,
+      "end": 3988,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Addressed 'my love' by presumably mother; relation is implied, not stated."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch3",
+   "label": "Mr. Bennet: Impatient with his wife's talk of partners and finery",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (He protested against finery description; impatience with partners isn't shown.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch3",
+      "quote": "Mr. Bennet protested against any description of finery.",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 8901,
+      "end": 8955,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "He protested against finery description; impatience with partners isn't shown."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch3",
+   "label": "Mr. Darcy -> Charles Bingley: friend",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Bingley urging Darcy to dance suggests friendship by inference; friendship isn't stated.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch3",
+      "quote": "“Come, Darcy,” said he, “I must have you dance.",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 4770,
+      "end": 4815,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Bingley urging Darcy to dance suggests friendship by inference; friendship isn't stated."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch3",
+   "label": "Elizabeth Bennet -> Jane Bennet: sister",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Quote shows closeness to Jane but doesn't state sisterhood.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch3",
+      "quote": "Elizabeth felt Jane’s pleasure.",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 6735,
+      "end": 6765,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Quote shows closeness to Jane but doesn't state sisterhood."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch3",
+   "label": "Lady Lucas: Neighbour who gave a favourable report of Bingley",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Favourable report shown, but source being Lady Lucas and subject Bingley unstated.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch3",
+      "quote": "Her report was highly favourable.",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 434,
+      "end": 466,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Favourable report shown, but source being Lady Lucas and subject Bingley unstated."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch3",
+   "label": "Mrs. Hurst: Bingley's sister; danced once with Darcy; fashionable",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Danced once with Darcy shown; sister and fashionable not in quote.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch3",
+      "quote": "Mr. Darcy danced only once with Mrs. Hurst and once with Miss Bingley",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 3921,
+      "end": 3990,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Danced once with Darcy shown; sister and fashionable not in quote."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch3",
+   "label": "Caroline Bingley: Bingley's sister; danced once with Darcy",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Shows danced once with Miss Bingley; sister relation to Bingley isn't in quote.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch3",
+      "quote": "Mr. Darcy danced only once with Mrs. Hurst and once with Miss Bingley",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 3921,
+      "end": 3990,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Shows danced once with Miss Bingley; sister relation to Bingley isn't in quote."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch3",
+   "label": "Caroline Bingley -> Charles Bingley: sister",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported ('His sisters' implies Bingley's sisters, but Caroline isn't named.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch3",
+      "quote": "His sisters were fine women, with an air of decided fashion.",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 2721,
+      "end": 2780,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "'His sisters' implies Bingley's sisters, but Caroline isn't named."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch4",
+   "label": "Jane Bennet: Very pretty; Bingley thinks her an angel, Darcy finds her pretty but smiling too much",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Quote supports Darcy finding her pretty but smiling too much; Bingley thinking her an angel isn't shown.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch4",
+      "quote": "Miss Bennet he acknowledged to be pretty; but she smiled too much.",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 5537,
+      "end": 5602,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Quote supports Darcy finding her pretty but smiling too much; Bingley thinking her an angel isn't shown."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch4",
+   "label": "Jane Bennet -> Elizabeth Bennet: sister",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported ('her sister' implies a sister relationship but doesn't name Jane or Elizabeth.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch4",
+      "quote": "expressed to her sister how very much she admired him.",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 107,
+      "end": 160,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "'her sister' implies a sister relationship but doesn't name Jane or Elizabeth."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch4",
+   "label": "Charles Bingley: Sensible, good-humoured, lively, handsome with pleasing manners",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Sensible, good-humoured, lively, happy manners shown; handsome not in quote.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch4",
+      "quote": "sensible, good-humoured, lively; and I never saw such happy manners!",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 217,
+      "end": 284,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Sensible, good-humoured, lively, happy manners shown; handsome not in quote."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch4",
+   "label": "Caroline Bingley: Fine lady, proud and conceited, educated in a private seminary in town",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Quote gives only proud and conceited; seminary education not shown.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch4",
+      "quote": "but proud and conceited.",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 2502,
+      "end": 2525,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Quote gives only proud and conceited; seminary education not shown."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch4",
+   "label": "Caroline Bingley -> Mrs. Hurst: sister",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Quote implies Caroline is Mrs. Hurst's sister, though 'her sister' inference depends on context.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch4",
+      "quote": "Mrs. Hurst and her sister allowed it to be so",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 5605,
+      "end": 5650,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Quote implies Caroline is Mrs. Hurst's sister, though 'her sister' inference depends on context."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch5",
+   "label": "Lady Lucas -> Mrs. Bennet: neighbour",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Quote implies a valuable neighbour to Mrs. Bennet, but Lady Lucas isn't named.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch5",
+      "quote": "not too clever to be a valuable neighbour to Mrs. Bennet",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 966,
+      "end": 1022,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Quote implies a valuable neighbour to Mrs. Bennet, but Lady Lucas isn't named."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch5",
+   "label": "Mrs. Bennet: Dislikes Darcy, repeating gossip about his pride",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Shows she calls him disagreeable; gossip about pride and repetition not shown.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch5",
+      "quote": "he is such a disagreeable man that it would be quite a misfortune to be liked by him",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 2589,
+      "end": 2673,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Shows she calls him disagreeable; gossip about pride and repetition not shown."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch5",
+   "label": "Mrs. Bennet -> Jane Bennet: mother",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Jane addresses 'ma'am', implying mother, but relationship not explicit.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch5",
+      "quote": "“Are you quite sure, ma’am? Is not there a little mistake?” said Jane.",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 2780,
+      "end": 2848,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Jane addresses 'ma'am', implying mother, but relationship not explicit."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch5",
+   "label": "Charles Bingley: Declared the eldest Miss Bennet the prettiest woman in the room",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Quote shows eldest Miss Bennet named as prettiest; speaker and 'in the room' not shown.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch5",
+      "quote": "Oh, the eldest Miss Bennet, beyond a doubt: there cannot be two opinions on that point.",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 2101,
+      "end": 2187,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Quote shows eldest Miss Bennet named as prettiest; speaker and 'in the room' not shown."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch6",
+   "label": "Elizabeth Bennet: Witty and playful, willing to be impertinent",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Willingness to be impertinent shown; witty and playful not directly.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "if I do not begin by being impertinent myself, I shall soon grow afraid of him.",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 6279,
+      "end": 6357,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Willingness to be impertinent shown; witty and playful not directly."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch6",
+   "label": "Elizabeth Bennet: Sings pleasingly but not capitally; unaffected",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Pleasing but not capital supported; 'unaffected' not in the quote.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "Her performance was pleasing, though by no means capital.",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 7591,
+      "end": 7647,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Pleasing but not capital supported; 'unaffected' not in the quote."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch6",
+   "label": "Mr. Darcy: Owns a house in town",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Question asks if he has a house in town; no answer shown.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "“You have a house in town, I conclude?”",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 9643,
+      "end": 9679,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Question asks if he has a house in town; no answer shown."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch6",
+   "label": "Mr. Darcy -> Caroline Bingley: acquaintance who teases him about Elizabeth",
+   "verification": {
+    "status": "rejected",
+    "reasons": [
+     "judge: quote does not support the claim (Quote only shows Darcy accosted by Miss Bingley; no teasing or acquaintance status.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "when thus accosted by Miss Bingley",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 11436,
+      "end": 11470,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "unsupported",
+     "reason": "Quote only shows Darcy accosted by Miss Bingley; no teasing or acquaintance status."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch6",
+   "label": "Charles Bingley -> Caroline Bingley: brother",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported ('their brother' implies sibling relation, but names not shown.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "from the influence of their brother’s admiration",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 651,
+      "end": 699,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "'their brother' implies sibling relation, but names not shown."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch6",
+   "label": "Caroline Bingley: Teases Darcy about marrying Elizabeth",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Quote is a teasing wish of joy; Elizabeth/marriage not explicit in quote.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "and pray when am I to wish you joy?",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 12401,
+      "end": 12435,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Quote is a teasing wish of joy; Elizabeth/marriage not explicit in quote."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch6",
+   "label": "Caroline Bingley -> Mrs. Hurst: sister (implied by 'their brother')",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported ('their brother' implies sisters but doesn't name Caroline and Mrs. Hurst.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "from the influence of their brother’s admiration",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 651,
+      "end": 699,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "'their brother' implies sisters but doesn't name Caroline and Mrs. Hurst."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch6",
+   "label": "Sir William Lucas: Gallant, fond of dancing and superior society",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Fondness for superior society shown; gallantry and dancing aren't in the quote.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "I had once some thoughts of fixing in town myself, for I am fond of superior society",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 9702,
+      "end": 9786,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Fondness for superior society shown; gallantry and dancing aren't in the quote."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch7",
+   "label": "Jane Bennet: Falls ill with a cold and fever after riding in the rain",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Shows she is unwell from getting wet; cold, fever and riding aren't stated in quote.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch7",
+      "quote": "I find myself very unwell this morning, which, I suppose, is to be imputed to my getting wet through yesterday.",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 6259,
+      "end": 6369,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Shows she is unwell from getting wet; cold, fever and riding aren't stated in quote."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch7",
+   "label": "Jane Bennet -> Elizabeth Bennet: sister",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Address 'My dearest Lizzie' suggests close relation, but sisterhood isn't stated in the quote.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch7",
+      "quote": "“My dearest Lizzie,",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 6235,
+      "end": 6252,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Address 'My dearest Lizzie' suggests close relation, but sisterhood isn't stated in the quote."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch7",
+   "label": "Elizabeth Bennet -> Mary Bennet: sister",
+   "verification": {
+    "status": "rejected",
+    "reasons": [
+     "judge: quote does not support the claim (Quote shows Mary speaking; no sibling relationship stated.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch7",
+      "quote": "“I admire the activity of your benevolence,” observed Mary",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 7737,
+      "end": 7794,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "unsupported",
+     "reason": "Quote shows Mary speaking; no sibling relationship stated."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch7",
+   "label": "Mary Bennet: Moralizing in speech",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Moralizing sentiment quoted, but speaker attribution isn't evident in quote.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch7",
+      "quote": "every impulse of feeling should be guided by reason",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 7801,
+      "end": 7852,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Moralizing sentiment quoted, but speaker attribution isn't evident in quote."
+    }
+   }
+  },
+  {
+   "kind": "relationship",
+   "source": "ch7",
+   "label": "Mrs. Hurst -> Mr. Hurst: wife",
+   "verification": {
+    "status": "rejected",
+    "reasons": [
+     "evidence never mentions the entity it is about",
+     "judge: quote does not support the claim (Quote doesn't state Mrs. Hurst is Mr. Hurst's wife.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch7",
+      "quote": "the Hursts have no horses to theirs",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 5095,
+      "end": 5130,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "unsupported",
+     "reason": "Quote doesn't state Mrs. Hurst is Mr. Hurst's wife."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch7",
+   "label": "Mr. Jones: Apothecary who attends Jane",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Apothecary attends patient, but name Mr. Jones and Jane not in quote.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch7",
+      "quote": "The apothecary came; and having examined his patient",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 10189,
+      "end": 10241,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Apothecary attends patient, but name Mr. Jones and Jane not in quote."
+    }
+   }
+  },
+  {
+   "kind": "trait",
+   "source": "ch8",
+   "label": "Mrs. Hurst: Mocks Elizabeth's muddy appearance and the Bennets' connections",
+   "verification": {
+    "status": "warning",
+    "reasons": [
+     "judge: only partly supported (Mud remark supports mocking Elizabeth's appearance; Bennets' connections not shown, speaker unclear.)"
+    ],
+    "evidence": [
+     {
+      "chapter": "ch8",
+      "quote": "I hope you saw her petticoat, six inches deep in mud",
+      "status": "verified",
+      "foundIn": "ch8",
+      "start": 1988,
+      "end": 2040,
+      "score": 1
+     }
+    ],
+    "judge": {
+     "verdict": "partial",
+     "reason": "Mud remark supports mocking Elizabeth's appearance; Bennets' connections not shown, speaker unclear."
+    }
+   }
+  }
+ ]
+}

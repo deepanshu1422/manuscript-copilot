@@ -1,0 +1,606 @@
+{
+  "file": "bible-ch5.json",
+  "promptSha256": "d445a8cf48c566dd76922448760f4f7898e5dd243ea0a81cd3d4809f137fcef3",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 31310,
+    "costUsd": 0.055754899999999996,
+    "inputTokens": 4373,
+    "outputTokens": 4462
+  },
+  "output": {
+    "characters": [
+      {
+        "name": "Sir William Lucas",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Formerly in trade in Meryton, made a tolerable fortune and was knighted after an address to the king during his mayoralty",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "Sir William Lucas had been formerly in trade in Meryton, where he had made a tolerable fortune"
+              }
+            ]
+          },
+          {
+            "text": "Civil, friendly and obliging by nature",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "By nature inoffensive, friendly, and obliging, his presentation at St. James’s had made him courteous."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Lady Lucas",
+            "kind": "spouse (implied: family with children)",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "Lady Lucas was a very good kind of woman, not too clever to be a valuable neighbour to Mrs. Bennet."
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch5",
+          "quote": "Sir William Lucas had been formerly in trade in Meryton"
+        }
+      },
+      {
+        "name": "Lady Lucas",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "A very good kind of woman, not too clever",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "Lady Lucas was a very good kind of woman, not too clever to be a valuable neighbour to Mrs. Bennet."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mrs. Bennet",
+            "kind": "neighbour",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "not too clever to be a valuable neighbour to Mrs. Bennet"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch5",
+          "quote": "Lady Lucas was a very good kind of woman"
+        }
+      },
+      {
+        "name": "Charlotte Lucas",
+        "aliases": [
+          "Miss Lucas",
+          "Charlotte"
+        ],
+        "traits": [
+          {
+            "text": "Eldest Lucas child, sensible and intelligent, about twenty-seven",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "a sensible, intelligent young woman, about twenty-seven, was Elizabeth’s intimate friend"
+              }
+            ]
+          },
+          {
+            "text": "Was Mr. Bingley's first dance choice",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "You were Mr. Bingley’s first choice."
+              }
+            ]
+          },
+          {
+            "text": "Excuses Darcy's pride as deserved",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "he has a right to be proud."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Elizabeth Bennet",
+            "kind": "intimate friend",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "was Elizabeth’s intimate friend"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch5",
+          "quote": "“You began the evening well, Charlotte,” said Mrs. Bennet"
+        }
+      },
+      {
+        "name": "Mrs. Bennet",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Dislikes Darcy, repeating gossip about his pride",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "he is such a disagreeable man that it would be quite a misfortune to be liked by him"
+              }
+            ]
+          },
+          {
+            "text": "Speaks in flustered, rambling fashion",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "that does seem as if--but, however, it may all come to nothing, you know."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Elizabeth Bennet",
+            "kind": "mother",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "“Another time, Lizzy,” said her mother, “I would not dance with him, if I were you.”"
+              }
+            ]
+          },
+          {
+            "to": "Jane Bennet",
+            "kind": "mother",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "“Are you quite sure, ma’am? Is not there a little mistake?” said Jane."
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch5",
+          "quote": "said Mrs. Bennet, with civil self-command, to Miss Lucas"
+        }
+      },
+      {
+        "name": "Elizabeth Bennet",
+        "aliases": [
+          "Eliza",
+          "Lizzy",
+          "Elizabeth"
+        ],
+        "traits": [
+          {
+            "text": "Slighted by Darcy, who thought her only just tolerable; her pride was mortified",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "I could easily forgive his pride, if he had not mortified mine."
+              }
+            ]
+          },
+          {
+            "text": "Vows never to dance with Darcy",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "I may safely promise you never to dance with him."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Charlotte Lucas",
+            "kind": "intimate friend",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "was Elizabeth’s intimate friend"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch5",
+          "quote": "was Elizabeth’s intimate friend"
+        }
+      },
+      {
+        "name": "Jane Bennet",
+        "aliases": [
+          "Jane",
+          "the eldest Miss Bennet"
+        ],
+        "traits": [
+          {
+            "text": "Danced twice with Bingley, who thought her the prettiest woman",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "because he danced with her twice"
+              }
+            ]
+          },
+          {
+            "text": "Charitable toward Darcy, relaying Miss Bingley's account",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "With them he is remarkably agreeable."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Miss Bingley",
+            "kind": "acquaintance who confided in her",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "“Miss Bingley told me,” said Jane"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch5",
+          "quote": "Oh, you mean Jane, I suppose, because he danced with her twice."
+        }
+      },
+      {
+        "name": "Mr. Bingley",
+        "aliases": [
+          "Bingley"
+        ],
+        "traits": [
+          {
+            "text": "Declared the eldest Miss Bennet the prettiest woman in the room",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "Oh, the eldest Miss Bennet, beyond a doubt: there cannot be two opinions on that point."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Darcy",
+            "kind": "friend",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "Mr. Darcy is not so well worth listening to as his friend, is he?"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch5",
+          "quote": "You were Mr. Bingley’s first choice."
+        }
+      },
+      {
+        "name": "Mr. Darcy",
+        "aliases": [
+          "Darcy"
+        ],
+        "traits": [
+          {
+            "text": "Considered proud and disagreeable by Mrs. Bennet; said to speak little except among intimates",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "he never speaks much unless among his intimate acquaintance"
+              }
+            ]
+          },
+          {
+            "text": "Young, fine, with family and fortune",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "so very fine a young man, with family, fortune, everything in his favour"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Bingley",
+            "kind": "friend",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "Mr. Darcy is not so well worth listening to as his friend, is he?"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch5",
+          "quote": "Mr. Darcy is not so well worth listening to as his friend, is he?"
+        }
+      },
+      {
+        "name": "Mr. Robinson",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Asked Bingley how he liked the Meryton assemblies",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "Mr. Robinson’s asking him how he liked our Meryton assemblies"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch5",
+          "quote": "I heard something about it--but I hardly know what--something about Mr. Robinson."
+        }
+      },
+      {
+        "name": "Mrs. Long",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Does not keep a carriage; came to the ball in a hack chaise",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "Mrs. Long does not keep a carriage, and had to come to the ball in a hack chaise."
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch5",
+          "quote": "Mrs. Long told me last night that he sat close to her for half an hour"
+        }
+      },
+      {
+        "name": "Miss Bingley",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Told Jane that Darcy speaks little except among intimates",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "Miss Bingley told me,” said Jane"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch5",
+          "quote": "“Miss Bingley told me,” said Jane"
+        }
+      },
+      {
+        "name": "Mary Bennet",
+        "aliases": [
+          "Mary"
+        ],
+        "traits": [
+          {
+            "text": "Prides herself on the solidity of her reflections",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "who piqued herself upon the solidity of her reflections"
+              }
+            ]
+          },
+          {
+            "text": "Distinguishes pride from vanity",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "A person may be proud without being vain."
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch5",
+          "quote": "observed Mary, who piqued herself upon the solidity of her reflections"
+        }
+      },
+      {
+        "name": "Young Lucas",
+        "aliases": [
+          "the boy"
+        ],
+        "traits": [
+          {
+            "text": "Says that if rich as Darcy he would keep foxhounds and drink wine daily",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "I would keep a pack of foxhounds, and drink a bottle of wine every day."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Charlotte Lucas",
+            "kind": "sibling",
+            "evidence": [
+              {
+                "chapter": "ch5",
+                "quote": "cried a young Lucas, who came with his sisters"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch5",
+          "quote": "cried a young Lucas, who came with his sisters"
+        }
+      }
+    ],
+    "places": [
+      {
+        "name": "Longbourn",
+        "description": "The Bennets' home, where the Lucases visit the morning after the assembly",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "the morning after the assembly brought the former to Longbourn to hear and to communicate"
+          }
+        ]
+      },
+      {
+        "name": "Lucas Lodge",
+        "description": "Sir William's house about a mile from Meryton",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "a house about a mile from Meryton, denominated from that period Lucas Lodge"
+          }
+        ]
+      },
+      {
+        "name": "Meryton",
+        "description": "Small market town where Sir William was in trade and mayor",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "his residence in a small market town"
+          }
+        ]
+      },
+      {
+        "name": "Netherfield",
+        "description": "Estate Darcy was asked about by Mrs. Long",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "she asked him at last how he liked Netherfield"
+          }
+        ]
+      },
+      {
+        "name": "St. James’s",
+        "description": "Court where Sir William was presented",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "his presentation at St. James’s had made him courteous"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "order": 1,
+        "summary": "Sir William Lucas, knighted during his mayoralty, quits trade and moves to Lucas Lodge.",
+        "when": "before the chapter (backstory)",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "risen to the honour of knighthood by an address to the king during his mayoralty"
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "summary": "The Miss Lucases visit Longbourn to discuss the ball.",
+        "when": "the morning after the assembly",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "the morning after the assembly brought the former to Longbourn to hear and to communicate"
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "summary": "Charlotte relays Bingley's overheard praise of Jane to Mrs. Bennet.",
+        "when": "during the visit",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "Oh, the eldest Miss Bennet, beyond a doubt"
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "summary": "Mrs. Bennet disparages Darcy, citing Mrs. Long; Jane defends him via Miss Bingley.",
+        "when": "during the visit",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "everybody says that he is eat up with pride"
+          }
+        ]
+      },
+      {
+        "order": 5,
+        "summary": "Elizabeth vows never to dance with Darcy and says he mortified her pride.",
+        "when": "during the visit",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "I could easily forgive his pride, if he had not mortified mine."
+          }
+        ]
+      },
+      {
+        "order": 6,
+        "summary": "Mary lectures on pride and vanity.",
+        "when": "during the visit",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "Pride relates more to our opinion of ourselves; vanity to what we would have others think of us."
+          }
+        ]
+      },
+      {
+        "order": 7,
+        "summary": "A young Lucas boasts of what he would do if rich, and argues with Mrs. Bennet until the visit ends.",
+        "when": "end of the visit",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "the argument ended only with the visit."
+          }
+        ]
+      }
+    ]
+  }
+}

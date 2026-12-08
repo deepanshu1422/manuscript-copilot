@@ -1,0 +1,2018 @@
+{
+ "ch1": [
+  {
+   "title": "A Truth Universally Acknowledged",
+   "who": [
+    "Narrator",
+    "Neighbouring families"
+   ],
+   "where": "A neighbourhood (unspecified)",
+   "what": "The narrator opens with the observation that a single wealthy man is presumed to want a wife, and that local families regard him as property of their daughters.",
+   "mood": "Wry, ironic",
+   "evidence": [
+    {
+     "chapter": "ch1",
+     "quote": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch1",
+      "quote": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife.",
+      "status": "verified",
+      "foundIn": "ch1",
+      "start": 0,
+      "end": 115,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Netherfield Park Is Let",
+   "who": [
+    "Mrs. Bennet",
+    "Mr. Bennet"
+   ],
+   "where": "The Bennet home",
+   "what": "Mrs. Bennet tells her silent husband that Netherfield Park has been let, and he reluctantly invites her to share the news.",
+   "mood": "Impatient, teasing",
+   "evidence": [
+    {
+     "chapter": "ch1",
+     "quote": "“My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?”"
+    },
+    {
+     "chapter": "ch1",
+     "quote": "“You want to tell me, and I have no objection to hearing it.”"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch1",
+      "quote": "“My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?”",
+      "status": "verified",
+      "foundIn": "ch1",
+      "start": 381,
+      "end": 484,
+      "score": 1
+     },
+     {
+      "chapter": "ch1",
+      "quote": "“You want to tell me, and I have no objection to hearing it.”",
+      "status": "verified",
+      "foundIn": "ch1",
+      "start": 722,
+      "end": 780,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Enter Mr. Bingley",
+   "who": [
+    "Mrs. Bennet",
+    "Mr. Bennet"
+   ],
+   "where": "The Bennet home",
+   "what": "Mrs. Bennet reports that a young single man named Bingley, of large fortune from the north, has taken Netherfield, and says she hopes he will marry one of their daughters.",
+   "mood": "Eager, exasperated",
+   "evidence": [
+    {
+     "chapter": "ch1",
+     "quote": "“Oh, single, my dear, to be sure! A single man of large fortune; four or five thousand a year. What a fine thing for our girls!”"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch1",
+      "quote": "“Oh, single, my dear, to be sure! A single man of large fortune; four or five thousand a year. What a fine thing for our girls!”",
+      "status": "verified",
+      "foundIn": "ch1",
+      "start": 1274,
+      "end": 1399,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Who Will Visit Bingley?",
+   "who": [
+    "Mrs. Bennet",
+    "Mr. Bennet"
+   ],
+   "where": "The Bennet home",
+   "what": "Mrs. Bennet presses her husband to visit Mr. Bingley first, while he deflects with sarcasm and suggests she go herself.",
+   "mood": "Bickering, sardonic",
+   "evidence": [
+    {
+     "chapter": "ch1",
+     "quote": "“I see no occasion for that. You and the girls may go--or you may send them by themselves"
+    },
+    {
+     "chapter": "ch1",
+     "quote": "“But, my dear, you must indeed go and see Mr. Bingley when he comes into the neighbourhood.”"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch1",
+      "quote": "“I see no occasion for that. You and the girls may go--or you may send them by themselves",
+      "status": "verified",
+      "foundIn": "ch1",
+      "start": 1773,
+      "end": 1861,
+      "score": 1
+     },
+     {
+      "chapter": "ch1",
+      "quote": "“But, my dear, you must indeed go and see Mr. Bingley when he comes into the neighbourhood.”",
+      "status": "verified",
+      "foundIn": "ch1",
+      "start": 2277,
+      "end": 2366,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "A Word for Lizzy",
+   "who": [
+    "Mr. Bennet",
+    "Mrs. Bennet"
+   ],
+   "where": "The Bennet home",
+   "what": "Mr. Bennet says he must put in a good word for Lizzy, and Mrs. Bennet objects that he favours her over her sisters.",
+   "mood": "Prickly, playful",
+   "evidence": [
+    {
+     "chapter": "ch1",
+     "quote": "but Lizzy has something more of quickness than her sisters.”"
+    },
+    {
+     "chapter": "ch1",
+     "quote": "“You mistake me, my dear. I have a high respect for your nerves. They are my old friends."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch1",
+      "quote": "but Lizzy has something more of quickness than her sisters.”",
+      "status": "verified",
+      "foundIn": "ch1",
+      "start": 3311,
+      "end": 3369,
+      "score": 1
+     },
+     {
+      "chapter": "ch1",
+      "quote": "“You mistake me, my dear. I have a high respect for your nerves. They are my old friends.",
+      "status": "verified",
+      "foundIn": "ch1",
+      "start": 3513,
+      "end": 3600,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "A Marriage of Mismatched Minds",
+   "who": [
+    "Mr. Bennet",
+    "Mrs. Bennet",
+    "Narrator"
+   ],
+   "where": "The Bennet home",
+   "what": "The narrator describes Mr. Bennet as a puzzling mixture of traits and Mrs. Bennet as a woman whose life's business is marrying off her daughters.",
+   "mood": "Dry, observational",
+   "evidence": [
+    {
+     "chapter": "ch1",
+     "quote": "The business of her life was to get her daughters married: its solace was visiting and news."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch1",
+      "quote": "The business of her life was to get her daughters married: its solace was visiting and news.",
+      "status": "verified",
+      "foundIn": "ch1",
+      "start": 4383,
+      "end": 4474,
+      "score": 1
+     }
+    ]
+   }
+  }
+ ],
+ "ch2": [
+  {
+   "title": "Hat-Trimming and a Sly Remark",
+   "who": [
+    "Mr. Bennet",
+    "Elizabeth",
+    "Mrs. Bennet"
+   ],
+   "where": "The Bennets' family room",
+   "what": "Seeing Elizabeth trim a hat, Mr. Bennet says he hopes Mr. Bingley will like it, and Mrs. Bennet resentfully replies that they are not to visit him.",
+   "mood": "Teasing, resentful",
+   "evidence": [
+    {
+     "chapter": "ch2",
+     "quote": "Observing his second daughter employed in trimming a hat, he suddenly addressed her with,--"
+    },
+    {
+     "chapter": "ch2",
+     "quote": "“I hope Mr. Bingley will like it, Lizzy.”"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch2",
+      "quote": "Observing his second daughter employed in trimming a hat, he suddenly addressed her with,--",
+      "status": "verified",
+      "foundIn": "ch2",
+      "start": 295,
+      "end": 383,
+      "score": 1
+     },
+     {
+      "chapter": "ch2",
+      "quote": "“I hope Mr. Bingley will like it, Lizzy.”",
+      "status": "verified",
+      "foundIn": "ch2",
+      "start": 389,
+      "end": 427,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Quarrel Over Mrs. Long",
+   "who": [
+    "Mrs. Bennet",
+    "Mr. Bennet",
+    "Elizabeth"
+   ],
+   "where": "The Bennets' family room",
+   "what": "Elizabeth says Mrs. Long has promised to introduce Mr. Bingley at the assemblies, and Mrs. Bennet condemns Mrs. Long as selfish and hypocritical.",
+   "mood": "Petty, sardonic",
+   "evidence": [
+    {
+     "chapter": "ch2",
+     "quote": "She is a selfish, hypocritical woman, and I have no opinion of her."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch2",
+      "quote": "She is a selfish, hypocritical woman, and I have no opinion of her.",
+      "status": "verified",
+      "foundIn": "ch2",
+      "start": 764,
+      "end": 830,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Kitty's Cough Scolded",
+   "who": [
+    "Mrs. Bennet",
+    "Kitty",
+    "Mr. Bennet"
+   ],
+   "where": "The Bennets' family room",
+   "what": "Mrs. Bennet scolds Kitty for coughing, and Mr. Bennet quips that Kitty times her coughs badly.",
+   "mood": "Irritable, wry",
+   "evidence": [
+    {
+     "chapter": "ch2",
+     "quote": "“Don’t keep coughing so, Kitty, for heaven’s sake! Have a little compassion on my nerves."
+    },
+    {
+     "chapter": "ch2",
+     "quote": "“Kitty has no discretion in her coughs,” said her father; “she times them ill.”"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch2",
+      "quote": "“Don’t keep coughing so, Kitty, for heaven’s sake! Have a little compassion on my nerves.",
+      "status": "verified",
+      "foundIn": "ch2",
+      "start": 1051,
+      "end": 1138,
+      "score": 1
+     },
+     {
+      "chapter": "ch2",
+      "quote": "“Kitty has no discretion in her coughs,” said her father; “she times them ill.”",
+      "status": "verified",
+      "foundIn": "ch2",
+      "start": 1168,
+      "end": 1244,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Mr. Bennet Offers to Introduce",
+   "who": [
+    "Mr. Bennet",
+    "Mrs. Bennet",
+    "Mary",
+    "Elizabeth",
+    "Kitty"
+   ],
+   "where": "The Bennets' family room",
+   "what": "Mr. Bennet mockingly offers to introduce Mr. Bingley himself, while the girls stare, Mrs. Bennet cries \"Nonsense,\" and Mary fails to find something sensible to say.",
+   "mood": "Playful, exasperated",
+   "evidence": [
+    {
+     "chapter": "ch2",
+     "quote": "The girls stared at their father. Mrs. Bennet said only, “Nonsense, nonsense!”"
+    },
+    {
+     "chapter": "ch2",
+     "quote": "Mary wished to say something very sensible, but knew not how."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch2",
+      "quote": "The girls stared at their father. Mrs. Bennet said only, “Nonsense, nonsense!”",
+      "status": "verified",
+      "foundIn": "ch2",
+      "start": 2129,
+      "end": 2205,
+      "score": 1
+     },
+     {
+      "chapter": "ch2",
+      "quote": "Mary wished to say something very sensible, but knew not how.",
+      "status": "verified",
+      "foundIn": "ch2",
+      "start": 2522,
+      "end": 2582,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "The Visit Revealed",
+   "who": [
+    "Mr. Bennet",
+    "Mrs. Bennet",
+    "Kitty"
+   ],
+   "where": "The Bennets' family room, then the doorway",
+   "what": "Mr. Bennet reveals he has already visited Mr. Bingley, Mrs. Bennet erupts in joy, and he leaves the room, tired of her raptures.",
+   "mood": "Triumphant, comic",
+   "evidence": [
+    {
+     "chapter": "ch2",
+     "quote": "as I have actually paid the visit, we cannot escape the acquaintance now.”"
+    },
+    {
+     "chapter": "ch2",
+     "quote": "he left the room, fatigued with the raptures of his wife."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch2",
+      "quote": "as I have actually paid the visit, we cannot escape the acquaintance now.”",
+      "status": "verified",
+      "foundIn": "ch2",
+      "start": 2882,
+      "end": 2954,
+      "score": 1
+     },
+     {
+      "chapter": "ch2",
+      "quote": "he left the room, fatigued with the raptures of his wife.",
+      "status": "verified",
+      "foundIn": "ch2",
+      "start": 3567,
+      "end": 3623,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Lydia's Tall Claim",
+   "who": [
+    "Mrs. Bennet",
+    "Lydia",
+    "Elizabeth",
+    "Kitty",
+    "Mary"
+   ],
+   "where": "The Bennets' family room",
+   "what": "After the door shuts, Mrs. Bennet praises her husband and tells Lydia that Mr. Bingley will dance with her, and Lydia answers that she is not afraid because she is the tallest.",
+   "mood": "Giddy, lighthearted",
+   "evidence": [
+    {
+     "chapter": "ch2",
+     "quote": "“Oh,” said Lydia, stoutly, “I am not afraid; for though I am the youngest, I’m the tallest.”"
+    },
+    {
+     "chapter": "ch2",
+     "quote": "The rest of the evening was spent in conjecturing how soon he would return Mr. Bennet’s visit"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch2",
+      "quote": "“Oh,” said Lydia, stoutly, “I am not afraid; for though I am the youngest, I’m the tallest.”",
+      "status": "verified",
+      "foundIn": "ch2",
+      "start": 4054,
+      "end": 4143,
+      "score": 1
+     },
+     {
+      "chapter": "ch2",
+      "quote": "The rest of the evening was spent in conjecturing how soon he would return Mr. Bennet’s visit",
+      "status": "verified",
+      "foundIn": "ch2",
+      "start": 4147,
+      "end": 4240,
+      "score": 1
+     }
+    ]
+   }
+  }
+ ],
+ "ch3": [
+  {
+   "title": "Interrogating Mr. Bennet",
+   "who": [
+    "Mrs. Bennet",
+    "Mr. Bennet",
+    "the five Bennet daughters",
+    "Lady Lucas"
+   ],
+   "where": "The Bennet household, Longbourn",
+   "what": "Mrs. Bennet and her daughters question Mr. Bennet about Mr. Bingley without success, so they accept Lady Lucas's favourable report instead.",
+   "mood": "Eager, curious",
+   "evidence": [
+    {
+     "chapter": "ch3",
+     "quote": "They attacked him in various ways, with barefaced questions, ingenious suppositions, and distant surmises; but he eluded the skill of them all"
+    },
+    {
+     "chapter": "ch3",
+     "quote": "he was quite young, wonderfully handsome, extremely agreeable"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch3",
+      "quote": "They attacked him in various ways, with barefaced questions, ingenious suppositions, and distant surmises; but he eluded the skill of them all",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 189,
+      "end": 331,
+      "score": 1
+     },
+     {
+      "chapter": "ch3",
+      "quote": "he was quite young, wonderfully handsome, extremely agreeable",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 509,
+      "end": 570,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Watching from the Upper Window",
+   "who": [
+    "Mr. Bingley",
+    "Mr. Bennet",
+    "the Bennet ladies"
+   ],
+   "where": "Mr. Bennet's library and an upper window at Longbourn",
+   "what": "Mr. Bingley visits Mr. Bennet in his library for ten minutes while the ladies glimpse him from an upper window.",
+   "mood": "Curious, teasing",
+   "evidence": [
+    {
+     "chapter": "ch3",
+     "quote": "he wore a blue coat and rode a black horse"
+    },
+    {
+     "chapter": "ch3",
+     "quote": "sat about ten minutes with him in his library"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch3",
+      "quote": "he wore a blue coat and rode a black horse",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 1355,
+      "end": 1397,
+      "score": 1
+     },
+     {
+      "chapter": "ch3",
+      "quote": "sat about ten minutes with him in his library",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 1058,
+      "end": 1103,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "The Netherfield Party Arrives",
+   "who": [
+    "Mr. Bingley",
+    "Mr. Hurst",
+    "Mr. Darcy",
+    "Bingley's two sisters",
+    "assembly guests"
+   ],
+   "where": "The assembly-room",
+   "what": "Bingley's party of five enters the assembly, and Mr. Darcy draws the room's attention before his manners turn opinion against him.",
+   "mood": "Buzzing, then chilly",
+   "evidence": [
+    {
+     "chapter": "ch3",
+     "quote": "it consisted of only five altogether: Mr. Bingley, his two sisters, the husband of the eldest, and another young man"
+    },
+    {
+     "chapter": "ch3",
+     "quote": "he was discovered to be proud, to be above his company, and above being pleased"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch3",
+      "quote": "it consisted of only five altogether: Mr. Bingley, his two sisters, the husband of the eldest, and another young man",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 2493,
+      "end": 2609,
+      "score": 1
+     },
+     {
+      "chapter": "ch3",
+      "quote": "he was discovered to be proud, to be above his company, and above being pleased",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 3351,
+      "end": 3430,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Darcy Refuses to Dance",
+   "who": [
+    "Mr. Darcy",
+    "Mr. Bingley",
+    "Elizabeth Bennet"
+   ],
+   "where": "The assembly-room, near where Elizabeth sits",
+   "what": "Bingley urges Darcy to dance, and Darcy coldly calls Elizabeth tolerable but not handsome enough to tempt him, within her hearing.",
+   "mood": "Cold, stinging",
+   "evidence": [
+    {
+     "chapter": "ch3",
+     "quote": "She is tolerable: but not handsome enough to tempt me"
+    },
+    {
+     "chapter": "ch3",
+     "quote": "Come, Darcy,” said he, “I must have you dance."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch3",
+      "quote": "She is tolerable: but not handsome enough to tempt me",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 5892,
+      "end": 5945,
+      "score": 1
+     },
+     {
+      "chapter": "ch3",
+      "quote": "Come, Darcy,” said he, “I must have you dance.",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 4770,
+      "end": 4815,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Elizabeth Laughs It Off",
+   "who": [
+    "Elizabeth Bennet",
+    "her friends"
+   ],
+   "where": "The assembly-room",
+   "what": "Elizabeth, left with unfriendly feelings toward Darcy, tells the story with great spirit among her friends.",
+   "mood": "Playful, wry",
+   "evidence": [
+    {
+     "chapter": "ch3",
+     "quote": "She told the story, however, with great spirit among her friends"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch3",
+      "quote": "She told the story, however, with great spirit among her friends",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 6269,
+      "end": 6333,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Mrs. Bennet Reports the Ball",
+   "who": [
+    "Mrs. Bennet",
+    "Mr. Bennet",
+    "the Bennet daughters"
+   ],
+   "where": "Longbourn, where Mr. Bennet waits up with his book",
+   "what": "The family returns home, and Mrs. Bennet tells Mr. Bennet about Bingley's attention to Jane and her resentment of Darcy's rudeness while he impatiently interrupts her.",
+   "mood": "Gushing, indignant",
+   "evidence": [
+    {
+     "chapter": "ch3",
+     "quote": "They found Mr. Bennet still up."
+    },
+    {
+     "chapter": "ch3",
+     "quote": "He is a most disagreeable, horrid man, not at all worth pleasing."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch3",
+      "quote": "They found Mr. Bennet still up.",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 7146,
+      "end": 7176,
+      "score": 1
+     },
+     {
+      "chapter": "ch3",
+      "quote": "He is a most disagreeable, horrid man, not at all worth pleasing.",
+      "status": "verified",
+      "foundIn": "ch3",
+      "start": 9223,
+      "end": 9287,
+      "score": 1
+     }
+    ]
+   }
+  }
+ ],
+ "ch4": [
+  {
+   "title": "Sisters Share Their Impressions",
+   "who": [
+    "Jane",
+    "Elizabeth"
+   ],
+   "where": "Somewhere private at the Bennet home, after the assembly (not specified)",
+   "what": "Jane praises Mr. Bingley warmly, and Elizabeth teases her about being too ready to like everyone.",
+   "mood": "Warm, teasing",
+   "evidence": [
+    {
+     "chapter": "ch4",
+     "quote": "He is just what a young man ought to be,” said she, “sensible, good-humoured, lively"
+    },
+    {
+     "chapter": "ch4",
+     "quote": "You never see a fault in anybody."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch4",
+      "quote": "He is just what a young man ought to be,” said she, “sensible, good-humoured, lively",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 164,
+      "end": 248,
+      "score": 1
+     },
+     {
+      "chapter": "ch4",
+      "quote": "You never see a fault in anybody.",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 1100,
+      "end": 1132,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Elizabeth Doubts the Sisters",
+   "who": [
+    "Elizabeth",
+    "Jane"
+   ],
+   "where": "Not specified (the Bennet sisters' conversation)",
+   "what": "Jane defends Miss Bingley and her sister as pleasing women, while Elizabeth listens in silence, unconvinced.",
+   "mood": "Quiet, skeptical",
+   "evidence": [
+    {
+     "chapter": "ch4",
+     "quote": "Elizabeth listened in silence, but was not convinced"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch4",
+      "quote": "Elizabeth listened in silence, but was not convinced",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 2027,
+      "end": 2079,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Proud Ladies of Trade",
+   "who": [
+    "Miss Bingley",
+    "Mrs. Hurst"
+   ],
+   "where": "Not specified",
+   "what": "The narrator describes the Bingley sisters' education, fortune, and pride, which outweigh their memory that the family wealth came from trade.",
+   "mood": "Wry, satirical",
+   "evidence": [
+    {
+     "chapter": "ch4",
+     "quote": "proud and conceited"
+    },
+    {
+     "chapter": "ch4",
+     "quote": "had been educated in one of the first private seminaries in town"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch4",
+      "quote": "proud and conceited",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 2506,
+      "end": 2525,
+      "score": 1
+     },
+     {
+      "chapter": "ch4",
+      "quote": "had been educated in one of the first private seminaries in town",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 2554,
+      "end": 2618,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Bingley Takes Netherfield",
+   "who": [
+    "Mr. Bingley",
+    "Miss Bingley",
+    "Mrs. Hurst"
+   ],
+   "where": "Netherfield House",
+   "what": "Bingley, a tenant not yet an owner, looks over Netherfield for half an hour and takes it immediately, while his sisters hope he will buy an estate.",
+   "mood": "Easygoing, impulsive",
+   "evidence": [
+    {
+     "chapter": "ch4",
+     "quote": "He did look at it, and into it, for half an hour"
+    },
+    {
+     "chapter": "ch4",
+     "quote": "took it immediately"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch4",
+      "quote": "He did look at it, and into it, for half an hour",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 3992,
+      "end": 4040,
+      "score": 1
+     },
+     {
+      "chapter": "ch4",
+      "quote": "took it immediately",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 4152,
+      "end": 4171,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Opposite Friends, Bingley and Darcy",
+   "who": [
+    "Mr. Bingley",
+    "Mr. Darcy"
+   ],
+   "where": "Not specified",
+   "what": "The narrator contrasts the friends: Bingley is open and liked everywhere, Darcy is clever but haughty and reserved.",
+   "mood": "Contrasting, observational",
+   "evidence": [
+    {
+     "chapter": "ch4",
+     "quote": "Bingley was sure of being liked wherever he appeared; Darcy was continually giving offence."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch4",
+      "quote": "Bingley was sure of being liked wherever he appeared; Darcy was continually giving offence.",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 4860,
+      "end": 4950,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Judging the Meryton Assembly",
+   "who": [
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mrs. Hurst",
+    "Miss Bingley"
+   ],
+   "where": "Recalling the Meryton assembly",
+   "what": "Bingley calls Miss Bennet an angel, Darcy finds her pretty but says she smiles too much, and the sisters' approval lets Bingley think of her as he chooses.",
+   "mood": "Charming, dismissive",
+   "evidence": [
+    {
+     "chapter": "ch4",
+     "quote": "Miss Bennet he acknowledged to be pretty; but she smiled too much."
+    },
+    {
+     "chapter": "ch4",
+     "quote": "he could not conceive an angel more beautiful"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch4",
+      "quote": "Miss Bennet he acknowledged to be pretty; but she smiled too much.",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 5537,
+      "end": 5602,
+      "score": 1
+     },
+     {
+      "chapter": "ch4",
+      "quote": "he could not conceive an angel more beautiful",
+      "status": "verified",
+      "foundIn": "ch4",
+      "start": 5281,
+      "end": 5326,
+      "score": 1
+     }
+    ]
+   }
+  }
+ ],
+ "ch5": [
+  {
+   "title": "The Knighted Neighbours at Lucas Lodge",
+   "who": [
+    "Sir William Lucas",
+    "Lady Lucas",
+    "Charlotte Lucas"
+   ],
+   "where": "Lucas Lodge, about a mile from Meryton",
+   "what": "The narrator introduces the Lucas family, who left trade in Meryton for a house called Lucas Lodge after Sir William was knighted.",
+   "mood": "Genial, gently satirical",
+   "evidence": [
+    {
+     "chapter": "ch5",
+     "quote": "he had removed with his family to a house about a mile from Meryton, denominated from that period Lucas Lodge"
+    },
+    {
+     "chapter": "ch5",
+     "quote": "The eldest of them, a sensible, intelligent young woman, about twenty-seven, was Elizabeth’s intimate friend."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch5",
+      "quote": "he had removed with his family to a house about a mile from Meryton, denominated from that period Lucas Lodge",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 447,
+      "end": 556,
+      "score": 1
+     },
+     {
+      "chapter": "ch5",
+      "quote": "The eldest of them, a sensible, intelligent young woman, about twenty-seven, was Elizabeth’s intimate friend.",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 1051,
+      "end": 1159,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Post-Ball Gossip at Longbourn",
+   "who": [
+    "Mrs. Bennet",
+    "Charlotte Lucas",
+    "Jane",
+    "Elizabeth"
+   ],
+   "where": "Longbourn, the morning after the assembly",
+   "what": "The Lucas girls visit Longbourn, and Charlotte relays the remark she overheard Mr. Bingley make about Jane to Mr. Robinson.",
+   "mood": "Eager, chatty",
+   "evidence": [
+    {
+     "chapter": "ch5",
+     "quote": "the morning after the assembly brought the former to Longbourn to hear and to communicate"
+    },
+    {
+     "chapter": "ch5",
+     "quote": "Oh, the eldest Miss Bennet, beyond a doubt: there cannot be two opinions on that point."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch5",
+      "quote": "the morning after the assembly brought the former to Longbourn to hear and to communicate",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 1267,
+      "end": 1356,
+      "score": 1
+     },
+     {
+      "chapter": "ch5",
+      "quote": "Oh, the eldest Miss Bennet, beyond a doubt: there cannot be two opinions on that point.",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 2101,
+      "end": 2187,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Dismissing Mr. Darcy",
+   "who": [
+    "Mrs. Bennet",
+    "Jane",
+    "Charlotte Lucas",
+    "Elizabeth"
+   ],
+   "where": "Longbourn",
+   "what": "Mrs. Bennet condemns Darcy as proud and silent, Jane gently defends him, and Elizabeth promises never to dance with him.",
+   "mood": "Indignant, wry",
+   "evidence": [
+    {
+     "chapter": "ch5",
+     "quote": "he sat close to her for half an hour without once opening his lips"
+    },
+    {
+     "chapter": "ch5",
+     "quote": "I believe, ma’am, I may safely promise you never to dance with him."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch5",
+      "quote": "he sat close to her for half an hour without once opening his lips",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 2709,
+      "end": 2775,
+      "score": 1
+     },
+     {
+      "chapter": "ch5",
+      "quote": "I believe, ma’am, I may safely promise you never to dance with him.",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 3689,
+      "end": 3755,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Debating Pride",
+   "who": [
+    "Charlotte Lucas",
+    "Elizabeth",
+    "Mary"
+   ],
+   "where": "Longbourn",
+   "what": "Charlotte excuses Darcy's pride, Elizabeth says she could forgive it if he had not mortified hers, and Mary lectures on pride and vanity.",
+   "mood": "Thoughtful, slightly pompous",
+   "evidence": [
+    {
+     "chapter": "ch5",
+     "quote": "I could easily forgive his pride, if he had not mortified mine."
+    },
+    {
+     "chapter": "ch5",
+     "quote": "Vanity and pride are different things, though the words are often used synonymously."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch5",
+      "quote": "I could easily forgive his pride, if he had not mortified mine.",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 4101,
+      "end": 4163,
+      "score": 1
+     },
+     {
+      "chapter": "ch5",
+      "quote": "Vanity and pride are different things, though the words are often used synonymously.",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 4550,
+      "end": 4633,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "The Young Lucas and His Bottle",
+   "who": [
+    "Mrs. Bennet",
+    "a young Lucas"
+   ],
+   "where": "Longbourn",
+   "what": "A young Lucas boasts what he would do with Darcy's wealth, and Mrs. Bennet says she would take away his bottle, an argument that lasts until the visit ends.",
+   "mood": "Playful, bantering",
+   "evidence": [
+    {
+     "chapter": "ch5",
+     "quote": "I would keep a pack of foxhounds, and drink a bottle of wine every day."
+    },
+    {
+     "chapter": "ch5",
+     "quote": "the argument ended only with the visit"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch5",
+      "quote": "I would keep a pack of foxhounds, and drink a bottle of wine every day.",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 4894,
+      "end": 4964,
+      "score": 1
+     },
+     {
+      "chapter": "ch5",
+      "quote": "the argument ended only with the visit",
+      "status": "verified",
+      "foundIn": "ch5",
+      "start": 5203,
+      "end": 5241,
+      "score": 1
+     }
+    ]
+   }
+  }
+ ],
+ "ch6": [
+  {
+   "title": "Visits and Jane's Composure",
+   "who": [
+    "Elizabeth",
+    "Jane",
+    "Mrs. Hurst",
+    "Miss Bingley",
+    "Mr. Bingley"
+   ],
+   "where": "Longbourn and Netherfield",
+   "what": "The Netherfield ladies return the visit and favor Jane, while Elizabeth distrusts their superciliousness and sees that Jane is falling in love behind a composed manner.",
+   "mood": "Polite, watchful",
+   "evidence": [
+    {
+     "chapter": "ch6",
+     "quote": "The ladies of Longbourn soon waited on those of Netherfield. The visit was returned in due form."
+    },
+    {
+     "chapter": "ch6",
+     "quote": "Elizabeth still saw superciliousness in their treatment of everybody, hardly excepting even her sister, and could not like them"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "The ladies of Longbourn soon waited on those of Netherfield. The visit was returned in due form.",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 0,
+      "end": 95,
+      "score": 1
+     },
+     {
+      "chapter": "ch6",
+      "quote": "Elizabeth still saw superciliousness in their treatment of everybody, hardly excepting even her sister, and could not like them",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 430,
+      "end": 557,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Charlotte and Elizabeth Debate Marriage",
+   "who": [
+    "Elizabeth",
+    "Charlotte Lucas"
+   ],
+   "where": "Between Elizabeth and Charlotte, location unspecified",
+   "what": "Charlotte argues Jane should show more affection to secure Bingley, while Elizabeth insists Jane is not acting by design and has not known him long enough.",
+   "mood": "Wry, earnest",
+   "evidence": [
+    {
+     "chapter": "ch6",
+     "quote": "In nine cases out of ten, a woman had better show more affection than she feels."
+    },
+    {
+     "chapter": "ch6",
+     "quote": "Happiness in marriage is entirely a matter of chance."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "In nine cases out of ten, a woman had better show more affection than she feels.",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 1898,
+      "end": 1977,
+      "score": 1
+     },
+     {
+      "chapter": "ch6",
+      "quote": "Happiness in marriage is entirely a matter of chance.",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 4140,
+      "end": 4192,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Darcy's Changing Opinion",
+   "who": [
+    "Mr. Darcy",
+    "Elizabeth"
+   ],
+   "where": "Not specified; Darcy's thoughts, then Sir William Lucas's party",
+   "what": "Darcy, who first thought Elizabeth plain, now finds her eyes intelligent and her manners playful, while she remains unaware and still sees him as the man who would not dance with her.",
+   "mood": "Quietly intrigued",
+   "evidence": [
+    {
+     "chapter": "ch6",
+     "quote": "he began to find it was rendered uncommonly intelligent by the beautiful expression of her dark eyes"
+    },
+    {
+     "chapter": "ch6",
+     "quote": "He began to wish to know more of her; and, as a step towards conversing with her himself, attended to her conversation with others."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "he began to find it was rendered uncommonly intelligent by the beautiful expression of her dark eyes",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 5151,
+      "end": 5251,
+      "score": 1
+     },
+     {
+      "chapter": "ch6",
+      "quote": "He began to wish to know more of her; and, as a step towards conversing with her himself, attended to her conversation with others.",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 5764,
+      "end": 5894,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Elizabeth Sings at the Instrument",
+   "who": [
+    "Elizabeth",
+    "Charlotte Lucas",
+    "Mr. Darcy",
+    "Mary Bennet"
+   ],
+   "where": "Sir William Lucas's party",
+   "what": "Elizabeth confronts Darcy about listening in, then is pressed by Charlotte to sing; Mary soon takes her place at the instrument and plays at length.",
+   "mood": "Playful, teasing",
+   "evidence": [
+    {
+     "chapter": "ch6",
+     "quote": "Did not you think, Mr. Darcy, that I expressed myself uncommonly well just now, when I was teasing Colonel Forster to give us a ball at Meryton?"
+    },
+    {
+     "chapter": "ch6",
+     "quote": "Her performance was pleasing, though by no means capital."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "Did not you think, Mr. Darcy, that I expressed myself uncommonly well just now, when I was teasing Colonel Forster to give us a ball at Meryton?",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 6603,
+      "end": 6746,
+      "score": 1
+     },
+     {
+      "chapter": "ch6",
+      "quote": "Her performance was pleasing, though by no means capital.",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 7591,
+      "end": 7647,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Sir William Offers Elizabeth",
+   "who": [
+    "Sir William Lucas",
+    "Mr. Darcy",
+    "Elizabeth"
+   ],
+   "where": "Sir William Lucas's drawing room, near the dancing",
+   "what": "Sir William talks of dancing with Darcy, then takes Elizabeth's hand to give it to him, but she draws back and refuses to dance.",
+   "mood": "Awkward, amused",
+   "evidence": [
+    {
+     "chapter": "ch6",
+     "quote": "Certainly, sir; and it has the advantage also of being in vogue amongst the less polished societies of the world: every savage can dance."
+    },
+    {
+     "chapter": "ch6",
+     "quote": "Indeed, sir, I have not the least intention of dancing. I entreat you not to suppose that I moved this way in order to beg for a partner."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "Certainly, sir; and it has the advantage also of being in vogue amongst the less polished societies of the world: every savage can dance.",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 8992,
+      "end": 9128,
+      "score": 1
+     },
+     {
+      "chapter": "ch6",
+      "quote": "Indeed, sir, I have not the least intention of dancing. I entreat you not to suppose that I moved this way in order to beg for a partner.",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 10514,
+      "end": 10650,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Miss Bingley Teases Darcy",
+   "who": [
+    "Mr. Darcy",
+    "Miss Bingley"
+   ],
+   "where": "Sir William Lucas's party",
+   "what": "Miss Bingley guesses Darcy is bored by the company, but he says he was thinking of Elizabeth's fine eyes, and she mocks him about marriage while he stays indifferent.",
+   "mood": "Sly, composed",
+   "evidence": [
+    {
+     "chapter": "ch6",
+     "quote": "I have been meditating on the very great pleasure which a pair of fine eyes in the face of a pretty woman can bestow."
+    },
+    {
+     "chapter": "ch6",
+     "quote": "He listened to her with perfect indifference, while she chose to entertain herself in this manner"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch6",
+      "quote": "I have been meditating on the very great pleasure which a pair of fine eyes in the face of a pretty woman can bestow.",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 11958,
+      "end": 12074,
+      "score": 1
+     },
+     {
+      "chapter": "ch6",
+      "quote": "He listened to her with perfect indifference, while she chose to entertain herself in this manner",
+      "status": "verified",
+      "foundIn": "ch6",
+      "start": 12838,
+      "end": 12935,
+      "score": 1
+     }
+    ]
+   }
+  }
+ ],
+ "ch7": [
+  {
+   "title": "Silly Girls and Officers",
+   "who": [
+    "Mr. Bennet",
+    "Mrs. Bennet",
+    "Catherine",
+    "Lydia"
+   ],
+   "where": "Longbourn",
+   "what": "After the younger girls rave about the officers, Mr. Bennet calls them two of the silliest girls in the country, and Mrs. Bennet defends them.",
+   "mood": "Wry, bickering",
+   "evidence": [
+    {
+     "chapter": "ch7",
+     "quote": "you must be two of the silliest girls in the country. I have suspected it some time, but I am now convinced."
+    },
+    {
+     "chapter": "ch7",
+     "quote": "I remember the time when I liked a red coat myself very well"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch7",
+      "quote": "you must be two of the silliest girls in the country. I have suspected it some time, but I am now convinced.",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 2136,
+      "end": 2243,
+      "score": 1
+     },
+     {
+      "chapter": "ch7",
+      "quote": "I remember the time when I liked a red coat myself very well",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 3239,
+      "end": 3299,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Note from Netherfield",
+   "who": [
+    "Jane",
+    "Mrs. Bennet",
+    "Lydia",
+    "Elizabeth",
+    "Mr. Bennet"
+   ],
+   "where": "Longbourn",
+   "what": "A footman brings Jane a note from Miss Bingley inviting her to dine, and Mrs. Bennet insists she go on horseback because it looks like rain.",
+   "mood": "Eager, scheming",
+   "evidence": [
+    {
+     "chapter": "ch7",
+     "quote": "you had better go on horseback, because it seems likely to rain; and then you must stay all night."
+    },
+    {
+     "chapter": "ch7",
+     "quote": "“It is from Miss Bingley,” said Jane, and then read it aloud."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch7",
+      "quote": "you had better go on horseback, because it seems likely to rain; and then you must stay all night.",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 4807,
+      "end": 4904,
+      "score": 1
+     },
+     {
+      "chapter": "ch7",
+      "quote": "“It is from Miss Bingley,” said Jane, and then read it aloud.",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 4163,
+      "end": 4222,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Rain and a Sick Note",
+   "who": [
+    "Mrs. Bennet",
+    "Mr. Bennet",
+    "Elizabeth",
+    "Jane"
+   ],
+   "where": "Longbourn",
+   "what": "Jane is caught in the rain and stays at Netherfield, and the next morning a note says she is unwell, which delights Mrs. Bennet.",
+   "mood": "Smug, anxious",
+   "evidence": [
+    {
+     "chapter": "ch7",
+     "quote": "as if the credit of making it rain were all her own."
+    },
+    {
+     "chapter": "ch7",
+     "quote": "I find myself very unwell this morning, which, I suppose, is to be imputed to my getting wet through yesterday."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch7",
+      "quote": "as if the credit of making it rain were all her own.",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 5978,
+      "end": 6029,
+      "score": 1
+     },
+     {
+      "chapter": "ch7",
+      "quote": "I find myself very unwell this morning, which, I suppose, is to be imputed to my getting wet through yesterday.",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 6259,
+      "end": 6369,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Elizabeth Walks Three Miles",
+   "who": [
+    "Elizabeth",
+    "Catherine",
+    "Lydia",
+    "Mary",
+    "Mrs. Bennet",
+    "Mr. Bennet"
+   ],
+   "where": "Longbourn, the road to Meryton, and the fields to Netherfield",
+   "what": "Despite her mother's objections, Elizabeth walks to Netherfield, parting from Catherine and Lydia in Meryton and crossing the muddy fields alone.",
+   "mood": "Determined, brisk",
+   "evidence": [
+    {
+     "chapter": "ch7",
+     "quote": "The distance is nothing, when one has a motive; only three miles. I shall be back by dinner."
+    },
+    {
+     "chapter": "ch7",
+     "quote": "jumping over stiles and springing over puddles, with impatient activity"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch7",
+      "quote": "The distance is nothing, when one has a motive; only three miles. I shall be back by dinner.",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 7641,
+      "end": 7732,
+      "score": 1
+     },
+     {
+      "chapter": "ch7",
+      "quote": "jumping over stiles and springing over puddles, with impatient activity",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 8386,
+      "end": 8457,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Muddy Arrival at Netherfield",
+   "who": [
+    "Elizabeth",
+    "Miss Bingley",
+    "Mrs. Hurst",
+    "Mr. Bingley",
+    "Mr. Darcy",
+    "Mr. Hurst"
+   ],
+   "where": "Breakfast parlour, Netherfield",
+   "what": "Elizabeth, with dirty stockings and a glowing face, enters the breakfast parlour to the surprise of the Bingley party, and Darcy admires her complexion.",
+   "mood": "Awkward, appraising",
+   "evidence": [
+    {
+     "chapter": "ch7",
+     "quote": "with weary ancles, dirty stockings, and a face glowing with the warmth of exercise."
+    },
+    {
+     "chapter": "ch7",
+     "quote": "Mr. Darcy said very little, and Mr. Hurst nothing at all."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch7",
+      "quote": "with weary ancles, dirty stockings, and a face glowing with the warmth of exercise.",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 8513,
+      "end": 8595,
+      "score": 1
+     },
+     {
+      "chapter": "ch7",
+      "quote": "Mr. Darcy said very little, and Mr. Hurst nothing at all.",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 9115,
+      "end": 9171,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Vigil at Jane's Bedside",
+   "who": [
+    "Elizabeth",
+    "Jane",
+    "Miss Bingley",
+    "Mrs. Hurst",
+    "the apothecary"
+   ],
+   "where": "Jane's room, Netherfield",
+   "what": "Elizabeth tends feverish Jane, the apothecary prescribes bed and draughts, and when Elizabeth tries to leave at three, she is invited to stay.",
+   "mood": "Tender, concerned",
+   "evidence": [
+    {
+     "chapter": "ch7",
+     "quote": "Elizabeth did not quit her room for a moment"
+    },
+    {
+     "chapter": "ch7",
+     "quote": "Miss Bingley was obliged to convert the offer of the chaise into an invitation to remain at Netherfield"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch7",
+      "quote": "Elizabeth did not quit her room for a moment",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 10521,
+      "end": 10565,
+      "score": 1
+     },
+     {
+      "chapter": "ch7",
+      "quote": "Miss Bingley was obliged to convert the offer of the chaise into an invitation to remain at Netherfield",
+      "status": "verified",
+      "foundIn": "ch7",
+      "start": 10916,
+      "end": 11019,
+      "score": 1
+     }
+    ]
+   }
+  }
+ ],
+ "ch8": [
+  {
+   "title": "Dinner Without Jane",
+   "who": [
+    "Elizabeth",
+    "Mr. Bingley",
+    "Miss Bingley",
+    "Mrs. Hurst",
+    "Mr. Hurst"
+   ],
+   "where": "Dining-parlour at Netherfield",
+   "what": "Elizabeth reports that Jane is no better; the sisters voice brief concern while Bingley's anxiety is evident, and Elizabeth sits beside the indolent Mr. Hurst.",
+   "mood": "Cool, strained civility",
+   "evidence": [
+    {
+     "chapter": "ch8",
+     "quote": "Jane was by no means better."
+    },
+    {
+     "chapter": "ch8",
+     "quote": "His anxiety for Jane was evident, and his attentions to herself most pleasing"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch8",
+      "quote": "Jane was by no means better.",
+      "status": "verified",
+      "foundIn": "ch8",
+      "start": 296,
+      "end": 323,
+      "score": 1
+     },
+     {
+      "chapter": "ch8",
+      "quote": "His anxiety for Jane was evident, and his attentions to herself most pleasing",
+      "status": "verified",
+      "foundIn": "ch8",
+      "start": 782,
+      "end": 859,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Gossip After Elizabeth Leaves",
+   "who": [
+    "Miss Bingley",
+    "Mrs. Hurst",
+    "Mr. Bingley",
+    "Mr. Darcy"
+   ],
+   "where": "Dining-parlour at Netherfield",
+   "what": "After Elizabeth returns to Jane, the sisters mock her muddy walk and the Bennets' low connections, while Bingley defends her and Darcy remarks on how the uncles lessen their marriage prospects.",
+   "mood": "Snide, mocking",
+   "evidence": [
+    {
+     "chapter": "ch8",
+     "quote": "her petticoat, six inches deep in mud"
+    },
+    {
+     "chapter": "ch8",
+     "quote": "“Not at all,” he replied: “they were brightened by the exercise.”"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch8",
+      "quote": "her petticoat, six inches deep in mud",
+      "status": "verified",
+      "foundIn": "ch8",
+      "start": 2003,
+      "end": 2040,
+      "score": 1
+     },
+     {
+      "chapter": "ch8",
+      "quote": "“Not at all,” he replied: “they were brightened by the exercise.”",
+      "status": "verified",
+      "foundIn": "ch8",
+      "start": 3034,
+      "end": 3096,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Books and Pemberley",
+   "who": [
+    "Elizabeth",
+    "Mr. Hurst",
+    "Miss Bingley",
+    "Mr. Bingley",
+    "Mr. Darcy"
+   ],
+   "where": "Drawing-room at Netherfield, near the card table",
+   "what": "Elizabeth declines loo and picks up a book, while Miss Bingley praises Darcy's Pemberley library and Bingley jokes about buying Pemberley itself.",
+   "mood": "Flattering, lightly teasing",
+   "evidence": [
+    {
+     "chapter": "ch8",
+     "quote": "“Do you prefer reading to cards?” said he; “that is rather singular.”"
+    },
+    {
+     "chapter": "ch8",
+     "quote": "“With all my heart: I will buy Pemberley itself, if Darcy will sell it.”"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch8",
+      "quote": "“Do you prefer reading to cards?” said he; “that is rather singular.”",
+      "status": "verified",
+      "foundIn": "ch8",
+      "start": 4725,
+      "end": 4791,
+      "score": 1
+     },
+     {
+      "chapter": "ch8",
+      "quote": "“With all my heart: I will buy Pemberley itself, if Darcy will sell it.”",
+      "status": "verified",
+      "foundIn": "ch8",
+      "start": 6381,
+      "end": 6450,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Debating Accomplished Women",
+   "who": [
+    "Elizabeth",
+    "Mr. Darcy",
+    "Miss Bingley",
+    "Mr. Bingley",
+    "Mrs. Hurst",
+    "Mr. Hurst"
+   ],
+   "where": "Drawing-room at Netherfield, beside the card table",
+   "what": "Darcy and Miss Bingley list the demanding requirements of an accomplished woman, Elizabeth doubts such a woman exists, and Mr. Hurst calls the party back to cards.",
+   "mood": "Sparring, skeptical",
+   "evidence": [
+    {
+     "chapter": "ch8",
+     "quote": "“I never saw such a woman. I never saw such capacity, and taste, and application, and elegance, as you describe, united.”"
+    },
+    {
+     "chapter": "ch8",
+     "quote": "Mr. Hurst called them to order, with bitter complaints of their inattention to what was going forward."
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch8",
+      "quote": "“I never saw such a woman. I never saw such capacity, and taste, and application, and elegance, as you describe, united.”",
+      "status": "verified",
+      "foundIn": "ch8",
+      "start": 9079,
+      "end": 9197,
+      "score": 1
+     },
+     {
+      "chapter": "ch8",
+      "quote": "Mr. Hurst called them to order, with bitter complaints of their inattention to what was going forward.",
+      "status": "verified",
+      "foundIn": "ch8",
+      "start": 9375,
+      "end": 9476,
+      "score": 1
+     }
+    ]
+   }
+  },
+  {
+   "title": "Worse News, Doctor Sent For",
+   "who": [
+    "Elizabeth",
+    "Mr. Bingley",
+    "Miss Bingley",
+    "Mr. Darcy",
+    "Mrs. Hurst"
+   ],
+   "where": "Drawing-room at Netherfield",
+   "what": "After Miss Bingley disparages Elizabeth to Darcy, Elizabeth returns to say Jane is worse, and it is settled that Mr. Jones will be sent for in the morning while Bingley instructs his housekeeper.",
+   "mood": "Anxious, uneasy",
+   "evidence": [
+    {
+     "chapter": "ch8",
+     "quote": "it was settled that Mr. Jones should be sent for early in the morning, if Miss Bennet were not decidedly better."
+    },
+    {
+     "chapter": "ch8",
+     "quote": "They solaced their wretchedness, however, by duets after supper"
+    }
+   ],
+   "verification": {
+    "status": "verified",
+    "reasons": [],
+    "evidence": [
+     {
+      "chapter": "ch8",
+      "quote": "it was settled that Mr. Jones should be sent for early in the morning, if Miss Bennet were not decidedly better.",
+      "status": "verified",
+      "foundIn": "ch8",
+      "start": 10557,
+      "end": 10668,
+      "score": 1
+     },
+     {
+      "chapter": "ch8",
+      "quote": "They solaced their wretchedness, however, by duets after supper",
+      "status": "verified",
+      "foundIn": "ch8",
+      "start": 10750,
+      "end": 10813,
+      "score": 1
+     }
+    ]
+   }
+  }
+ ]
+}

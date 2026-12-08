@@ -1,0 +1,215 @@
+{
+  "file": "continuity-seeded-ch6.json",
+  "promptSha256": "63f14a0bbe4a1f6af9da402526d2dd567c5eaeacf3b98962667c358d338ffbeb",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 11645,
+    "costUsd": 0.0665835,
+    "inputTokens": 15247,
+    "outputTokens": 948
+  },
+  "retriever": "tfidf-cosine",
+  "retrieved": [
+    {
+      "id": "ch1-k0",
+      "chapter": "ch1",
+      "score": 0.0863,
+      "start": 0,
+      "end": 811
+    },
+    {
+      "id": "ch1-k1",
+      "chapter": "ch1",
+      "score": 0.0979,
+      "start": 813,
+      "end": 1770
+    },
+    {
+      "id": "ch1-k2",
+      "chapter": "ch1",
+      "score": 0.1224,
+      "start": 1772,
+      "end": 2716
+    },
+    {
+      "id": "ch1-k3",
+      "chapter": "ch1",
+      "score": 0.1132,
+      "start": 2718,
+      "end": 3838
+    },
+    {
+      "id": "ch2-k0",
+      "chapter": "ch2",
+      "score": 0.081,
+      "start": 0,
+      "end": 1165
+    },
+    {
+      "id": "ch2-k1",
+      "chapter": "ch2",
+      "score": 0.0818,
+      "start": 1167,
+      "end": 2207
+    },
+    {
+      "id": "ch2-k2",
+      "chapter": "ch2",
+      "score": 0.1037,
+      "start": 2209,
+      "end": 3178
+    },
+    {
+      "id": "ch2-k3",
+      "chapter": "ch2",
+      "score": 0.093,
+      "start": 3180,
+      "end": 4293
+    },
+    {
+      "id": "ch3-k0",
+      "chapter": "ch3",
+      "score": 0.1402,
+      "start": 0,
+      "end": 997
+    },
+    {
+      "id": "ch3-k1",
+      "chapter": "ch3",
+      "score": 0.097,
+      "start": 999,
+      "end": 2063
+    },
+    {
+      "id": "ch3-k3",
+      "chapter": "ch3",
+      "score": 0.1073,
+      "start": 2612,
+      "end": 3597
+    },
+    {
+      "id": "ch3-k4",
+      "chapter": "ch3",
+      "score": 0.1095,
+      "start": 3599,
+      "end": 4767
+    },
+    {
+      "id": "ch3-k5",
+      "chapter": "ch3",
+      "score": 0.1294,
+      "start": 4769,
+      "end": 5750
+    },
+    {
+      "id": "ch3-k7",
+      "chapter": "ch3",
+      "score": 0.1585,
+      "start": 6419,
+      "end": 7499
+    },
+    {
+      "id": "ch3-k8",
+      "chapter": "ch3",
+      "score": 0.1118,
+      "start": 7501,
+      "end": 8616
+    },
+    {
+      "id": "ch4-k0",
+      "chapter": "ch4",
+      "score": 0.1061,
+      "start": 0,
+      "end": 1026
+    },
+    {
+      "id": "ch4-k1",
+      "chapter": "ch4",
+      "score": 0.1192,
+      "start": 1028,
+      "end": 2025
+    },
+    {
+      "id": "ch4-k3",
+      "chapter": "ch4",
+      "score": 0.0856,
+      "start": 3041,
+      "end": 4172
+    },
+    {
+      "id": "ch4-k5",
+      "chapter": "ch4",
+      "score": 0.1118,
+      "start": 4953,
+      "end": 5924
+    },
+    {
+      "id": "ch5-k0",
+      "chapter": "ch5",
+      "score": 0.0994,
+      "start": 0,
+      "end": 1160
+    },
+    {
+      "id": "ch5-k1",
+      "chapter": "ch5",
+      "score": 0.107,
+      "start": 1162,
+      "end": 2317
+    },
+    {
+      "id": "ch5-k2",
+      "chapter": "ch5",
+      "score": 0.1084,
+      "start": 2319,
+      "end": 3188
+    },
+    {
+      "id": "ch5-k3",
+      "chapter": "ch5",
+      "score": 0.0884,
+      "start": 3190,
+      "end": 4164
+    },
+    {
+      "id": "ch5-k4",
+      "chapter": "ch5",
+      "score": 0.0858,
+      "start": 4166,
+      "end": 5273
+    }
+  ],
+  "output": {
+    "flags": [
+      {
+        "type": "age",
+        "severity": "high",
+        "summary": "Charlotte is described as not quite nineteen, but ch5 gives her age as about twenty-seven.",
+        "evidence": {
+          "chapter": "ch6",
+          "quote": "who at not quite nineteen was the youngest of Elizabeth’s friends"
+        },
+        "conflictsWith": {
+          "chapter": "ch5",
+          "quote": "The eldest of them, a sensible, intelligent young woman, about twenty-seven, was Elizabeth’s intimate friend."
+        },
+        "suggestion": "Make Charlotte's age agree in both chapters, for example by changing 'not quite nineteen' to match about twenty-seven."
+      },
+      {
+        "type": "place",
+        "severity": "high",
+        "summary": "Sir William Lucas's house is said to be a long day's carriage journey from Longbourn, but ch5 places it about a mile from Meryton and a short walk from Longbourn.",
+        "evidence": {
+          "chapter": "ch6",
+          "quote": "It was at Sir William Lucas’s, a long day’s carriage journey from Longbourn, where a large party were assembled."
+        },
+        "conflictsWith": {
+          "chapter": "ch5",
+          "quote": "Within a short walk of Longbourn lived a family with whom the Bennets were particularly intimate."
+        },
+        "suggestion": "Remove or change the 'long day's carriage journey' detail so it matches the short walk from Longbourn."
+      }
+    ]
+  }
+}

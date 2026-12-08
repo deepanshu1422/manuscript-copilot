@@ -1,0 +1,154 @@
+{
+  "file": "storyboard-ch7.json",
+  "promptSha256": "9321e9695399e65e525ece3afc64a747c1989363c79b2455e9dcaa2aec2d416a",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 10842,
+    "costUsd": 0.0328411,
+    "inputTokens": 5386,
+    "outputTokens": 1462
+  },
+  "output": {
+    "beats": [
+      {
+        "title": "Silly Girls and Officers",
+        "who": [
+          "Mr. Bennet",
+          "Mrs. Bennet",
+          "Catherine",
+          "Lydia"
+        ],
+        "where": "Longbourn",
+        "what": "After the younger girls rave about the officers, Mr. Bennet calls them two of the silliest girls in the country, and Mrs. Bennet defends them.",
+        "mood": "Wry, bickering",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "you must be two of the silliest girls in the country. I have suspected it some time, but I am now convinced."
+          },
+          {
+            "chapter": "ch7",
+            "quote": "I remember the time when I liked a red coat myself very well"
+          }
+        ]
+      },
+      {
+        "title": "Note from Netherfield",
+        "who": [
+          "Jane",
+          "Mrs. Bennet",
+          "Lydia",
+          "Elizabeth",
+          "Mr. Bennet"
+        ],
+        "where": "Longbourn",
+        "what": "A footman brings Jane a note from Miss Bingley inviting her to dine, and Mrs. Bennet insists she go on horseback because it looks like rain.",
+        "mood": "Eager, scheming",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "you had better go on horseback, because it seems likely to rain; and then you must stay all night."
+          },
+          {
+            "chapter": "ch7",
+            "quote": "“It is from Miss Bingley,” said Jane, and then read it aloud."
+          }
+        ]
+      },
+      {
+        "title": "Rain and a Sick Note",
+        "who": [
+          "Mrs. Bennet",
+          "Mr. Bennet",
+          "Elizabeth",
+          "Jane"
+        ],
+        "where": "Longbourn",
+        "what": "Jane is caught in the rain and stays at Netherfield, and the next morning a note says she is unwell, which delights Mrs. Bennet.",
+        "mood": "Smug, anxious",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "as if the credit of making it rain were all her own."
+          },
+          {
+            "chapter": "ch7",
+            "quote": "I find myself very unwell this morning, which, I suppose, is to be imputed to my getting wet through yesterday."
+          }
+        ]
+      },
+      {
+        "title": "Elizabeth Walks Three Miles",
+        "who": [
+          "Elizabeth",
+          "Catherine",
+          "Lydia",
+          "Mary",
+          "Mrs. Bennet",
+          "Mr. Bennet"
+        ],
+        "where": "Longbourn, the road to Meryton, and the fields to Netherfield",
+        "what": "Despite her mother's objections, Elizabeth walks to Netherfield, parting from Catherine and Lydia in Meryton and crossing the muddy fields alone.",
+        "mood": "Determined, brisk",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "The distance is nothing, when one has a motive; only three miles. I shall be back by dinner."
+          },
+          {
+            "chapter": "ch7",
+            "quote": "jumping over stiles and springing over puddles, with impatient activity"
+          }
+        ]
+      },
+      {
+        "title": "Muddy Arrival at Netherfield",
+        "who": [
+          "Elizabeth",
+          "Miss Bingley",
+          "Mrs. Hurst",
+          "Mr. Bingley",
+          "Mr. Darcy",
+          "Mr. Hurst"
+        ],
+        "where": "Breakfast parlour, Netherfield",
+        "what": "Elizabeth, with dirty stockings and a glowing face, enters the breakfast parlour to the surprise of the Bingley party, and Darcy admires her complexion.",
+        "mood": "Awkward, appraising",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "with weary ancles, dirty stockings, and a face glowing with the warmth of exercise."
+          },
+          {
+            "chapter": "ch7",
+            "quote": "Mr. Darcy said very little, and Mr. Hurst nothing at all."
+          }
+        ]
+      },
+      {
+        "title": "Vigil at Jane's Bedside",
+        "who": [
+          "Elizabeth",
+          "Jane",
+          "Miss Bingley",
+          "Mrs. Hurst",
+          "the apothecary"
+        ],
+        "where": "Jane's room, Netherfield",
+        "what": "Elizabeth tends feverish Jane, the apothecary prescribes bed and draughts, and when Elizabeth tries to leave at three, she is invited to stay.",
+        "mood": "Tender, concerned",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "Elizabeth did not quit her room for a moment"
+          },
+          {
+            "chapter": "ch7",
+            "quote": "Miss Bingley was obliged to convert the offer of the chaise into an invitation to remain at Netherfield"
+          }
+        ]
+      }
+    ]
+  }
+}

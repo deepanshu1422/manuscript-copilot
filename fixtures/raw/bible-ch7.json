@@ -1,0 +1,720 @@
+{
+  "file": "bible-ch7.json",
+  "promptSha256": "9af661264a7672ab8a5fa5fed3c4560f1c6876a6a59cec1f33b16b51223e11c8",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 102623,
+    "costUsd": 0.0708589,
+    "inputTokens": 6299,
+    "outputTokens": 5202
+  },
+  "output": {
+    "characters": [
+      {
+        "name": "Mr. Bennet",
+        "aliases": [
+          "her father",
+          "your father"
+        ],
+        "traits": [
+          {
+            "text": "Owns an estate of two thousand a year, entailed away from his daughters",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "Mr. Bennet’s property consisted almost entirely in an estate of two thousand a year"
+              }
+            ]
+          },
+          {
+            "text": "Dryly sarcastic toward his wife and younger daughters",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "you must be two of the silliest girls in the country. I have suspected it some time, but I am now convinced."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mrs. Bennet",
+            "kind": "husband",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "“I am astonished, my dear,” said Mrs. Bennet, “that you should be so ready to think your own children silly."
+              }
+            ]
+          },
+          {
+            "to": "Elizabeth",
+            "kind": "father",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "“Is this a hint to me, Lizzy,” said her father, “to send for the horses?”"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "Mr. Bennet’s property consisted almost entirely in an estate of two thousand a year"
+        }
+      },
+      {
+        "name": "Mrs. Bennet",
+        "aliases": [
+          "their mother",
+          "her mother",
+          "my dear"
+        ],
+        "traits": [
+          {
+            "text": "Brought four thousand pounds from her father",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "Her father had been an attorney in Meryton, and had left her four thousand pounds."
+              }
+            ]
+          },
+          {
+            "text": "Delighted at the rain that keeps Jane at Netherfield",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "Her sisters were uneasy for her, but her mother was delighted."
+              }
+            ]
+          },
+          {
+            "text": "Still admires red coats",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "I remember the time when I liked a red coat myself very well"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mrs. Philips",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "She had a sister married to a Mr. Philips"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "and their mother’s fortune, though ample for her situation in life, could but ill supply the deficiency of his."
+        }
+      },
+      {
+        "name": "Jane Bennet",
+        "aliases": [
+          "Jane",
+          "Miss Bennet"
+        ],
+        "traits": [
+          {
+            "text": "Falls ill with a cold and fever after riding in the rain",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "I find myself very unwell this morning, which, I suppose, is to be imputed to my getting wet through yesterday."
+              }
+            ]
+          },
+          {
+            "text": "Considerate; held back by fear of giving alarm",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "had only been withheld by the fear of giving alarm or inconvenience"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Caroline Bingley",
+            "kind": "friend",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "“It is from Miss Bingley,” said Jane, and then read it aloud."
+              }
+            ]
+          },
+          {
+            "to": "Elizabeth",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "“My dearest Lizzie,"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "Mrs. Bennet was prevented replying by the entrance of the footman with a note for Miss Bennet"
+        }
+      },
+      {
+        "name": "Elizabeth Bennet",
+        "aliases": [
+          "Elizabeth",
+          "Lizzy",
+          "Lizzie"
+        ],
+        "traits": [
+          {
+            "text": "Walks three miles through mud out of concern for Jane",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "Elizabeth, feeling really anxious, determined to go to her, though the carriage was not to be had"
+              }
+            ]
+          },
+          {
+            "text": "Not a horsewoman",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "as she was no horsewoman, walking was her only alternative"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mary",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "“I admire the activity of your benevolence,” observed Mary"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "“That would be a good scheme,” said Elizabeth, “if you were sure that they would not offer to send her home.”"
+        }
+      },
+      {
+        "name": "Lydia",
+        "aliases": [
+          "Lydia Bennet"
+        ],
+        "traits": [
+          {
+            "text": "Silly, officer-mad, and indifferent to rebuke",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "but Lydia, with perfect indifference, continued to express her admiration of Captain Carter"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Catherine",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "The two youngest of the family, Catherine and Lydia"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "The two youngest of the family, Catherine and Lydia"
+        }
+      },
+      {
+        "name": "Catherine",
+        "aliases": [
+          "Kitty"
+        ],
+        "traits": [
+          {
+            "text": "One of the two youngest; disconcerted by her father's remark",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "Catherine was disconcerted, and made no answer"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mrs. Philips",
+            "kind": "niece",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "this opened to his nieces a source of felicity unknown before"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "The two youngest of the family, Catherine and Lydia"
+        }
+      },
+      {
+        "name": "Mary",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Moralizing in speech",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "every impulse of feeling should be guided by reason"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "“I admire the activity of your benevolence,” observed Mary"
+        }
+      },
+      {
+        "name": "Mrs. Philips",
+        "aliases": [
+          "their aunt",
+          "my aunt"
+        ],
+        "traits": [
+          {
+            "text": "Lives in Meryton and is a source of news about the officers",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "they always contrived to learn some from their aunt"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Philips",
+            "kind": "wife",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "She had a sister married to a Mr. Philips"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "Their visits to Mrs. Philips were now productive of the most interesting intelligence."
+        }
+      },
+      {
+        "name": "Mr. Philips",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Former clerk who succeeded Mrs. Bennet's father in his business",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "who had been a clerk to their father and succeeded him in the business"
+              }
+            ]
+          },
+          {
+            "text": "Visited all the officers",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "Mr. Philips visited them all"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "She had a sister married to a Mr. Philips"
+        }
+      },
+      {
+        "name": "Mr. Bingley",
+        "aliases": [
+          "their brother",
+          "My brother"
+        ],
+        "traits": [
+          {
+            "text": "Has a large fortune",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "Mr. Bingley’s large fortune, the mention of which gave animation to their mother"
+              }
+            ]
+          },
+          {
+            "text": "Good-humoured and kind",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "there was good-humour and kindness"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Caroline Bingley",
+            "kind": "brother",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "My brother and the gentlemen are to dine with the officers."
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "Mr. Bingley’s large fortune, the mention of which gave animation to their mother"
+        }
+      },
+      {
+        "name": "Caroline Bingley",
+        "aliases": [
+          "Miss Bingley"
+        ],
+        "traits": [
+          {
+            "text": "Writes inviting Jane to dinner; later holds Elizabeth in contempt in Elizabeth's view",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "Elizabeth was convinced that they held her in contempt for it."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mrs. Hurst",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "When breakfast was over, they were joined by the sisters"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "“It is from Miss Bingley,” said Jane, and then read it aloud."
+        }
+      },
+      {
+        "name": "Mrs. Hurst",
+        "aliases": [
+          "Louisa"
+        ],
+        "traits": [
+          {
+            "text": "Surprised by Elizabeth's walk",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "was almost incredible to Mrs. Hurst and Miss Bingley"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Hurst",
+            "kind": "wife",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "the Hursts have no horses to theirs"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "dine to-day with Louisa and me"
+        }
+      },
+      {
+        "name": "Mr. Hurst",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Says nothing, thinking only of breakfast",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "Mr. Darcy said very little, and Mr. Hurst nothing at all."
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "the Hursts have no horses to theirs"
+        }
+      },
+      {
+        "name": "Mr. Darcy",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Quiet; admires Elizabeth's complexion but doubts the propriety of her walk",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "divided between admiration of the brilliancy which exercise had given to her complexion"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "Mr. Darcy said very little, and Mr. Hurst nothing at all."
+        }
+      },
+      {
+        "name": "Captain Carter",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Officer going to London the next morning",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "as he was going the next morning to London"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "continued to express her admiration of Captain Carter"
+        }
+      },
+      {
+        "name": "Colonel Forster",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Looked becoming in his regimentals at Sir William's",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "I thought Colonel Forster looked very becoming the other night at Sir William’s in his regimentals."
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "I thought Colonel Forster looked very becoming the other night at Sir William’s in his regimentals."
+        }
+      },
+      {
+        "name": "Mr. Jones",
+        "aliases": [
+          "the apothecary"
+        ],
+        "traits": [
+          {
+            "text": "Apothecary who attends Jane",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "The apothecary came; and having examined his patient"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "They insist also on my seeing Mr. Jones"
+        }
+      },
+      {
+        "name": "Sir William",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Hosted a gathering attended by Colonel Forster",
+            "evidence": [
+              {
+                "chapter": "ch7",
+                "quote": "I thought Colonel Forster looked very becoming the other night at Sir William’s in his regimentals."
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch7",
+          "quote": "I thought Colonel Forster looked very becoming the other night at Sir William’s in his regimentals."
+        }
+      }
+    ],
+    "places": [
+      {
+        "name": "Longbourn",
+        "description": "Village one mile from Meryton; the Bennets' home, three miles from Netherfield.",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "The village of Longbourn was only one mile from Meryton"
+          }
+        ]
+      },
+      {
+        "name": "Meryton",
+        "description": "Nearby town where Mrs. Philips lives and the militia regiment has its head-quarters.",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "it was to remain the whole winter, and Meryton was the head-quarters."
+          }
+        ]
+      },
+      {
+        "name": "Netherfield",
+        "description": "House where the Bingleys are staying and Jane falls ill; Elizabeth walks there.",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "it came from Netherfield, and the servant waited for an answer."
+          }
+        ]
+      },
+      {
+        "name": "London",
+        "description": "Where Mrs. Bennet's brother is in trade and Captain Carter is going.",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "a brother settled in London in a respectable line of trade"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "order": 1,
+        "summary": "Mr. Bennet calls Catherine and Lydia silly for their obsession with officers; Mrs. Bennet defends them.",
+        "when": "one morning",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "you must be two of the silliest girls in the country."
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "summary": "Miss Bingley's note invites Jane to dine at Netherfield; Mrs. Bennet sends her on horseback because of likely rain.",
+        "when": "the same day",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "No, my dear, you had better go on horseback, because it seems likely to rain; and then you must stay all night."
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "summary": "It rains hard and Jane cannot return.",
+        "when": "that evening",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "The rain continued the whole evening without intermission; Jane certainly could not come back."
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "summary": "Jane's note says she is unwell; Elizabeth resolves to walk to Netherfield.",
+        "when": "the next morning",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "Elizabeth, feeling really anxious, determined to go to her, though the carriage was not to be had"
+          }
+        ]
+      },
+      {
+        "order": 5,
+        "summary": "Elizabeth walks three miles, parting from Catherine and Lydia at Meryton, and arrives muddy at Netherfield.",
+        "when": "the next morning",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "In Meryton they parted: the two youngest repaired to the lodgings of one of the officers’ wives"
+          }
+        ]
+      },
+      {
+        "order": 6,
+        "summary": "The apothecary examines Jane and orders her to bed; Elizabeth attends her.",
+        "when": "after breakfast",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "advised her to return to bed, and promised her some draughts."
+          }
+        ]
+      },
+      {
+        "order": 7,
+        "summary": "Elizabeth is invited to stay at Netherfield and a servant is sent to Longbourn for clothes.",
+        "when": "at three o'clock",
+        "evidence": [
+          {
+            "chapter": "ch7",
+            "quote": "a servant was despatched to Longbourn, to acquaint the family with her stay, and bring back a supply of clothes."
+          }
+        ]
+      }
+    ]
+  }
+}

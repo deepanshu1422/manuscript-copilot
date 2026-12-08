@@ -1,0 +1,142 @@
+{
+  "file": "storyboard-ch2.json",
+  "promptSha256": "99e9e655b277b9146f0353e5fc16c9188a8748177b2146615d0bba1437d091be",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 95932,
+    "costUsd": 0.024007100000000003,
+    "inputTokens": 3180,
+    "outputTokens": 1461
+  },
+  "output": {
+    "beats": [
+      {
+        "title": "Hat-Trimming and a Sly Remark",
+        "who": [
+          "Mr. Bennet",
+          "Elizabeth",
+          "Mrs. Bennet"
+        ],
+        "where": "The Bennets' family room",
+        "what": "Seeing Elizabeth trim a hat, Mr. Bennet says he hopes Mr. Bingley will like it, and Mrs. Bennet resentfully replies that they are not to visit him.",
+        "mood": "Teasing, resentful",
+        "evidence": [
+          {
+            "chapter": "ch2",
+            "quote": "Observing his second daughter employed in trimming a hat, he suddenly addressed her with,--"
+          },
+          {
+            "chapter": "ch2",
+            "quote": "“I hope Mr. Bingley will like it, Lizzy.”"
+          }
+        ]
+      },
+      {
+        "title": "Quarrel Over Mrs. Long",
+        "who": [
+          "Mrs. Bennet",
+          "Mr. Bennet",
+          "Elizabeth"
+        ],
+        "where": "The Bennets' family room",
+        "what": "Elizabeth says Mrs. Long has promised to introduce Mr. Bingley at the assemblies, and Mrs. Bennet condemns Mrs. Long as selfish and hypocritical.",
+        "mood": "Petty, sardonic",
+        "evidence": [
+          {
+            "chapter": "ch2",
+            "quote": "She is a selfish, hypocritical woman, and I have no opinion of her."
+          }
+        ]
+      },
+      {
+        "title": "Kitty's Cough Scolded",
+        "who": [
+          "Mrs. Bennet",
+          "Kitty",
+          "Mr. Bennet"
+        ],
+        "where": "The Bennets' family room",
+        "what": "Mrs. Bennet scolds Kitty for coughing, and Mr. Bennet quips that Kitty times her coughs badly.",
+        "mood": "Irritable, wry",
+        "evidence": [
+          {
+            "chapter": "ch2",
+            "quote": "“Don’t keep coughing so, Kitty, for heaven’s sake! Have a little compassion on my nerves."
+          },
+          {
+            "chapter": "ch2",
+            "quote": "“Kitty has no discretion in her coughs,” said her father; “she times them ill.”"
+          }
+        ]
+      },
+      {
+        "title": "Mr. Bennet Offers to Introduce",
+        "who": [
+          "Mr. Bennet",
+          "Mrs. Bennet",
+          "Mary",
+          "Elizabeth",
+          "Kitty"
+        ],
+        "where": "The Bennets' family room",
+        "what": "Mr. Bennet mockingly offers to introduce Mr. Bingley himself, while the girls stare, Mrs. Bennet cries \"Nonsense,\" and Mary fails to find something sensible to say.",
+        "mood": "Playful, exasperated",
+        "evidence": [
+          {
+            "chapter": "ch2",
+            "quote": "The girls stared at their father. Mrs. Bennet said only, “Nonsense, nonsense!”"
+          },
+          {
+            "chapter": "ch2",
+            "quote": "Mary wished to say something very sensible, but knew not how."
+          }
+        ]
+      },
+      {
+        "title": "The Visit Revealed",
+        "who": [
+          "Mr. Bennet",
+          "Mrs. Bennet",
+          "Kitty"
+        ],
+        "where": "The Bennets' family room, then the doorway",
+        "what": "Mr. Bennet reveals he has already visited Mr. Bingley, Mrs. Bennet erupts in joy, and he leaves the room, tired of her raptures.",
+        "mood": "Triumphant, comic",
+        "evidence": [
+          {
+            "chapter": "ch2",
+            "quote": "as I have actually paid the visit, we cannot escape the acquaintance now.”"
+          },
+          {
+            "chapter": "ch2",
+            "quote": "he left the room, fatigued with the raptures of his wife."
+          }
+        ]
+      },
+      {
+        "title": "Lydia's Tall Claim",
+        "who": [
+          "Mrs. Bennet",
+          "Lydia",
+          "Elizabeth",
+          "Kitty",
+          "Mary"
+        ],
+        "where": "The Bennets' family room",
+        "what": "After the door shuts, Mrs. Bennet praises her husband and tells Lydia that Mr. Bingley will dance with her, and Lydia answers that she is not afraid because she is the tallest.",
+        "mood": "Giddy, lighthearted",
+        "evidence": [
+          {
+            "chapter": "ch2",
+            "quote": "“Oh,” said Lydia, stoutly, “I am not afraid; for though I am the youngest, I’m the tallest.”"
+          },
+          {
+            "chapter": "ch2",
+            "quote": "The rest of the evening was spent in conjecturing how soon he would return Mr. Bennet’s visit"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "file": "storyboard-ch4.json",
+  "promptSha256": "9b235711b6f7849a472e8af41a77d29c0c492e4fcb0ed68d9cb8b8062a2344e2",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 22595,
+    "costUsd": 0.0224811,
+    "inputTokens": 3521,
+    "outputTokens": 1172
+  },
+  "output": {
+    "beats": [
+      {
+        "title": "Sisters Share Their Impressions",
+        "who": [
+          "Jane",
+          "Elizabeth"
+        ],
+        "where": "Somewhere private at the Bennet home, after the assembly (not specified)",
+        "what": "Jane praises Mr. Bingley warmly, and Elizabeth teases her about being too ready to like everyone.",
+        "mood": "Warm, teasing",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "He is just what a young man ought to be,” said she, “sensible, good-humoured, lively"
+          },
+          {
+            "chapter": "ch4",
+            "quote": "You never see a fault in anybody."
+          }
+        ]
+      },
+      {
+        "title": "Elizabeth Doubts the Sisters",
+        "who": [
+          "Elizabeth",
+          "Jane"
+        ],
+        "where": "Not specified (the Bennet sisters' conversation)",
+        "what": "Jane defends Miss Bingley and her sister as pleasing women, while Elizabeth listens in silence, unconvinced.",
+        "mood": "Quiet, skeptical",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "Elizabeth listened in silence, but was not convinced"
+          }
+        ]
+      },
+      {
+        "title": "Proud Ladies of Trade",
+        "who": [
+          "Miss Bingley",
+          "Mrs. Hurst"
+        ],
+        "where": "Not specified",
+        "what": "The narrator describes the Bingley sisters' education, fortune, and pride, which outweigh their memory that the family wealth came from trade.",
+        "mood": "Wry, satirical",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "proud and conceited"
+          },
+          {
+            "chapter": "ch4",
+            "quote": "had been educated in one of the first private seminaries in town"
+          }
+        ]
+      },
+      {
+        "title": "Bingley Takes Netherfield",
+        "who": [
+          "Mr. Bingley",
+          "Miss Bingley",
+          "Mrs. Hurst"
+        ],
+        "where": "Netherfield House",
+        "what": "Bingley, a tenant not yet an owner, looks over Netherfield for half an hour and takes it immediately, while his sisters hope he will buy an estate.",
+        "mood": "Easygoing, impulsive",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "He did look at it, and into it, for half an hour"
+          },
+          {
+            "chapter": "ch4",
+            "quote": "took it immediately"
+          }
+        ]
+      },
+      {
+        "title": "Opposite Friends, Bingley and Darcy",
+        "who": [
+          "Mr. Bingley",
+          "Mr. Darcy"
+        ],
+        "where": "Not specified",
+        "what": "The narrator contrasts the friends: Bingley is open and liked everywhere, Darcy is clever but haughty and reserved.",
+        "mood": "Contrasting, observational",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "Bingley was sure of being liked wherever he appeared; Darcy was continually giving offence."
+          }
+        ]
+      },
+      {
+        "title": "Judging the Meryton Assembly",
+        "who": [
+          "Mr. Bingley",
+          "Mr. Darcy",
+          "Mrs. Hurst",
+          "Miss Bingley"
+        ],
+        "where": "Recalling the Meryton assembly",
+        "what": "Bingley calls Miss Bennet an angel, Darcy finds her pretty but says she smiles too much, and the sisters' approval lets Bingley think of her as he chooses.",
+        "mood": "Charming, dismissive",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "Miss Bennet he acknowledged to be pretty; but she smiled too much."
+          },
+          {
+            "chapter": "ch4",
+            "quote": "he could not conceive an angel more beautiful"
+          }
+        ]
+      }
+    ]
+  }
+}

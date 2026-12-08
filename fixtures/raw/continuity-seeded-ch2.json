@@ -1,0 +1,53 @@
+{
+  "file": "continuity-seeded-ch2.json",
+  "promptSha256": "60f24601dc3fd54a69d7377c2dbed82c58e19b10bad9dba25e9ead208c6e3bf1",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 9393,
+    "costUsd": 0.0058211,
+    "inputTokens": 5173,
+    "outputTokens": 530
+  },
+  "retriever": "tfidf-cosine",
+  "retrieved": [
+    {
+      "id": "ch1-k0",
+      "chapter": "ch1",
+      "score": 0.1173,
+      "start": 0,
+      "end": 811
+    },
+    {
+      "id": "ch1-k1",
+      "chapter": "ch1",
+      "score": 0.1436,
+      "start": 813,
+      "end": 1770
+    },
+    {
+      "id": "ch1-k2",
+      "chapter": "ch1",
+      "score": 0.1008,
+      "start": 1772,
+      "end": 2716
+    },
+    {
+      "id": "ch1-k3",
+      "chapter": "ch1",
+      "score": 0.1002,
+      "start": 2718,
+      "end": 3838
+    },
+    {
+      "id": "ch1-k4",
+      "chapter": "ch1",
+      "score": 0.0855,
+      "start": 3840,
+      "end": 4475
+    }
+  ],
+  "output": {
+    "flags": []
+  }
+}

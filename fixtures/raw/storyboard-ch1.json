@@ -1,0 +1,125 @@
+{
+  "file": "storyboard-ch1.json",
+  "promptSha256": "6db0144a93d3033f23df68e39888a50cf88431b7a5e4e7ab12e2a6292c0be931",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 19934,
+    "costUsd": 0.024866,
+    "inputTokens": 3135,
+    "outputTokens": 1233
+  },
+  "output": {
+    "beats": [
+      {
+        "title": "A Truth Universally Acknowledged",
+        "who": [
+          "Narrator",
+          "Neighbouring families"
+        ],
+        "where": "A neighbourhood (unspecified)",
+        "what": "The narrator opens with the observation that a single wealthy man is presumed to want a wife, and that local families regard him as property of their daughters.",
+        "mood": "Wry, ironic",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "It is a truth universally acknowledged, that a single man in possession of a good fortune must be in want of a wife."
+          }
+        ]
+      },
+      {
+        "title": "Netherfield Park Is Let",
+        "who": [
+          "Mrs. Bennet",
+          "Mr. Bennet"
+        ],
+        "where": "The Bennet home",
+        "what": "Mrs. Bennet tells her silent husband that Netherfield Park has been let, and he reluctantly invites her to share the news.",
+        "mood": "Impatient, teasing",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "“My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?”"
+          },
+          {
+            "chapter": "ch1",
+            "quote": "“You want to tell me, and I have no objection to hearing it.”"
+          }
+        ]
+      },
+      {
+        "title": "Enter Mr. Bingley",
+        "who": [
+          "Mrs. Bennet",
+          "Mr. Bennet"
+        ],
+        "where": "The Bennet home",
+        "what": "Mrs. Bennet reports that a young single man named Bingley, of large fortune from the north, has taken Netherfield, and says she hopes he will marry one of their daughters.",
+        "mood": "Eager, exasperated",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "“Oh, single, my dear, to be sure! A single man of large fortune; four or five thousand a year. What a fine thing for our girls!”"
+          }
+        ]
+      },
+      {
+        "title": "Who Will Visit Bingley?",
+        "who": [
+          "Mrs. Bennet",
+          "Mr. Bennet"
+        ],
+        "where": "The Bennet home",
+        "what": "Mrs. Bennet presses her husband to visit Mr. Bingley first, while he deflects with sarcasm and suggests she go herself.",
+        "mood": "Bickering, sardonic",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "“I see no occasion for that. You and the girls may go--or you may send them by themselves"
+          },
+          {
+            "chapter": "ch1",
+            "quote": "“But, my dear, you must indeed go and see Mr. Bingley when he comes into the neighbourhood.”"
+          }
+        ]
+      },
+      {
+        "title": "A Word for Lizzy",
+        "who": [
+          "Mr. Bennet",
+          "Mrs. Bennet"
+        ],
+        "where": "The Bennet home",
+        "what": "Mr. Bennet says he must put in a good word for Lizzy, and Mrs. Bennet objects that he favours her over her sisters.",
+        "mood": "Prickly, playful",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "but Lizzy has something more of quickness than her sisters.”"
+          },
+          {
+            "chapter": "ch1",
+            "quote": "“You mistake me, my dear. I have a high respect for your nerves. They are my old friends."
+          }
+        ]
+      },
+      {
+        "title": "A Marriage of Mismatched Minds",
+        "who": [
+          "Mr. Bennet",
+          "Mrs. Bennet",
+          "Narrator"
+        ],
+        "where": "The Bennet home",
+        "what": "The narrator describes Mr. Bennet as a puzzling mixture of traits and Mrs. Bennet as a woman whose life's business is marrying off her daughters.",
+        "mood": "Dry, observational",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "The business of her life was to get her daughters married: its solace was visiting and news."
+          }
+        ]
+      }
+    ]
+  }
+}

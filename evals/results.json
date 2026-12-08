@@ -1,0 +1,263 @@
+{
+  "generatedAt": "2026-12-08T12:10:23.677Z",
+  "llm": {
+    "generatedAt": "2026-12-08T12:10:06.723Z",
+    "llmCalls": 34,
+    "provider": "claude-cli",
+    "models": [
+      "claude-sonnet-5-5"
+    ],
+    "totalCostUsd": 1.444,
+    "totalInputTokens": 273946,
+    "totalOutputTokens": 59543,
+    "medianLatencyMs": 13011,
+    "retriever": "tfidf-cosine"
+  },
+  "continuity": {
+    "goldErrors": 10,
+    "raw": {
+      "flags": 10,
+      "truePositiveFlags": 9,
+      "falsePositiveFlags": 1,
+      "detected": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E10"
+      ],
+      "missed": [
+        "E09"
+      ],
+      "recall": 0.9,
+      "precision": 0.9,
+      "f1": 0.9
+    },
+    "guarded": {
+      "flags": 10,
+      "truePositiveFlags": 9,
+      "falsePositiveFlags": 1,
+      "detected": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E10"
+      ],
+      "missed": [
+        "E09"
+      ],
+      "recall": 0.9,
+      "precision": 0.9,
+      "f1": 0.9
+    },
+    "retrievalRecall": 0.875,
+    "retrievalHits": "7/8",
+    "originalManuscriptFalseAlarms": 0,
+    "originalFlags": [],
+    "perError": [
+      {
+        "id": "E01",
+        "type": "wealth",
+        "chapter": "ch7",
+        "detected": true
+      },
+      {
+        "id": "E02",
+        "type": "relationship",
+        "chapter": "ch7",
+        "detected": true
+      },
+      {
+        "id": "E03",
+        "type": "age",
+        "chapter": "ch6",
+        "detected": true
+      },
+      {
+        "id": "E04",
+        "type": "relationship",
+        "chapter": "ch8",
+        "detected": true
+      },
+      {
+        "id": "E05",
+        "type": "place",
+        "chapter": "ch7",
+        "detected": true
+      },
+      {
+        "id": "E06",
+        "type": "wealth",
+        "chapter": "ch5",
+        "detected": true
+      },
+      {
+        "id": "E07",
+        "type": "timeline",
+        "chapter": "ch5",
+        "detected": true
+      },
+      {
+        "id": "E08",
+        "type": "name",
+        "chapter": "ch8",
+        "detected": true
+      },
+      {
+        "id": "E09",
+        "type": "appearance",
+        "chapter": "ch8",
+        "detected": false
+      },
+      {
+        "id": "E10",
+        "type": "place",
+        "chapter": "ch6",
+        "detected": true
+      }
+    ]
+  },
+  "citations": {
+    "quotes": 452,
+    "quotesFound": 452,
+    "rate": 1,
+    "exactRate": 1,
+    "claims": 399,
+    "claimsVerified": 365,
+    "claimsWarning": 31,
+    "claimsRejected": 3,
+    "claimVerifiedRate": 0.9147869674185464
+  },
+  "guardStressTest": {
+    "sourceQuotes": 348,
+    "corruptionCatchRate": 1,
+    "benignAcceptRate": 0.9978401727861771,
+    "byTransform": [
+      {
+        "transform": "typography",
+        "expected": "accept",
+        "n": 348,
+        "correct": 348,
+        "rate": 1
+      },
+      {
+        "transform": "one-word slip",
+        "expected": "accept",
+        "n": 230,
+        "correct": 229,
+        "rate": 0.9956521739130435
+      },
+      {
+        "transform": "wrong chapter cited",
+        "expected": "relocate",
+        "n": 348,
+        "correct": 347,
+        "rate": 0.9971264367816092
+      },
+      {
+        "transform": "paraphrase (30% words)",
+        "expected": "reject",
+        "n": 330,
+        "correct": 330,
+        "rate": 1
+      },
+      {
+        "transform": "splice of two quotes",
+        "expected": "reject",
+        "n": 330,
+        "correct": 330,
+        "rate": 1
+      },
+      {
+        "transform": "fabricated",
+        "expected": "reject",
+        "n": 348,
+        "correct": 348,
+        "rate": 1
+      }
+    ]
+  },
+  "judge": {
+    "judged": 63,
+    "supported": 26,
+    "partial": 34,
+    "unsupported": 3
+  },
+  "naiveProbe": {
+    "claims": 6,
+    "verified": 0,
+    "warnings": 3,
+    "rejected": 3,
+    "quotes": 3,
+    "quotesExact": 3,
+    "quotesFuzzy": 0,
+    "quotesRelocated": 0,
+    "quotesRejected": 0
+  },
+  "guardBySource": {
+    "bible": {
+      "claims": 343,
+      "verified": 309,
+      "warnings": 31,
+      "rejected": 3,
+      "quotes": 347,
+      "quotesExact": 347,
+      "quotesFuzzy": 0,
+      "quotesRelocated": 0,
+      "quotesRejected": 0
+    },
+    "storyboard": {
+      "claims": 46,
+      "verified": 46,
+      "warnings": 0,
+      "rejected": 0,
+      "quotes": 85,
+      "quotesExact": 85,
+      "quotesFuzzy": 0,
+      "quotesRelocated": 0,
+      "quotesRejected": 0
+    },
+    "continuity": {
+      "claims": 10,
+      "verified": 10,
+      "warnings": 0,
+      "rejected": 0,
+      "quotes": 20,
+      "quotesExact": 20,
+      "quotesFuzzy": 0,
+      "quotesRelocated": 0,
+      "quotesRejected": 0
+    }
+  },
+  "characters": {
+    "gold": 27,
+    "predicted": 26,
+    "precision": 0.9615384615384616,
+    "recall": 0.9259259259259259,
+    "f1": 0.9433962264150944,
+    "missed": [
+      "Maria Lucas",
+      "Miss Watson"
+    ],
+    "unmatchedPredictions": [
+      "Young Lucas"
+    ],
+    "firstAppearanceAccuracy": 1,
+    "keyFactRecall": 0.75,
+    "keyFactsFound": "9/12",
+    "keyFactsMissed": [
+      "Mr. Darcy: ten thousand a year",
+      "Charles Bingley: has two sisters (one married to Mr. Hurst)",
+      "Caroline Bingley: fortune of twenty thousand pounds"
+    ]
+  }
+}

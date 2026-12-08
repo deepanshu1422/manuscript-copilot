@@ -1,0 +1,215 @@
+{
+  "file": "continuity-seeded-ch8.json",
+  "promptSha256": "004ad71114ebec119f7ee81217e9e6e64d8982c4c3629251ac3c7f5a2597d0fe",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 8315,
+    "costUsd": 0.0630415,
+    "inputTokens": 14344,
+    "outputTokens": 955
+  },
+  "retriever": "tfidf-cosine",
+  "retrieved": [
+    {
+      "id": "ch1-k1",
+      "chapter": "ch1",
+      "score": 0.0879,
+      "start": 813,
+      "end": 1770
+    },
+    {
+      "id": "ch1-k3",
+      "chapter": "ch1",
+      "score": 0.1328,
+      "start": 2718,
+      "end": 3838
+    },
+    {
+      "id": "ch2-k2",
+      "chapter": "ch2",
+      "score": 0.1224,
+      "start": 2209,
+      "end": 3178
+    },
+    {
+      "id": "ch2-k3",
+      "chapter": "ch2",
+      "score": 0.0899,
+      "start": 3180,
+      "end": 4293
+    },
+    {
+      "id": "ch3-k1",
+      "chapter": "ch3",
+      "score": 0.0945,
+      "start": 999,
+      "end": 2063
+    },
+    {
+      "id": "ch3-k2",
+      "chapter": "ch3",
+      "score": 0.1425,
+      "start": 2065,
+      "end": 2610
+    },
+    {
+      "id": "ch3-k3",
+      "chapter": "ch3",
+      "score": 0.1213,
+      "start": 2612,
+      "end": 3597
+    },
+    {
+      "id": "ch3-k7",
+      "chapter": "ch3",
+      "score": 0.1247,
+      "start": 6419,
+      "end": 7499
+    },
+    {
+      "id": "ch3-k8",
+      "chapter": "ch3",
+      "score": 0.0911,
+      "start": 7501,
+      "end": 8616
+    },
+    {
+      "id": "ch3-k9",
+      "chapter": "ch3",
+      "score": 0.0899,
+      "start": 8618,
+      "end": 9552
+    },
+    {
+      "id": "ch4-k0",
+      "chapter": "ch4",
+      "score": 0.1101,
+      "start": 0,
+      "end": 1026
+    },
+    {
+      "id": "ch4-k5",
+      "chapter": "ch4",
+      "score": 0.1044,
+      "start": 4953,
+      "end": 5924
+    },
+    {
+      "id": "ch5-k1",
+      "chapter": "ch5",
+      "score": 0.1232,
+      "start": 1162,
+      "end": 2317
+    },
+    {
+      "id": "ch5-k3",
+      "chapter": "ch5",
+      "score": 0.0911,
+      "start": 3190,
+      "end": 4164
+    },
+    {
+      "id": "ch5-k4",
+      "chapter": "ch5",
+      "score": 0.1047,
+      "start": 4166,
+      "end": 5273
+    },
+    {
+      "id": "ch6-k0",
+      "chapter": "ch6",
+      "score": 0.144,
+      "start": 0,
+      "end": 1260
+    },
+    {
+      "id": "ch6-k3",
+      "chapter": "ch6",
+      "score": 0.092,
+      "start": 3475,
+      "end": 4620
+    },
+    {
+      "id": "ch6-k5",
+      "chapter": "ch6",
+      "score": 0.098,
+      "start": 5831,
+      "end": 6965
+    },
+    {
+      "id": "ch6-k8",
+      "chapter": "ch6",
+      "score": 0.089,
+      "start": 9245,
+      "end": 10205
+    },
+    {
+      "id": "ch7-k0",
+      "chapter": "ch7",
+      "score": 0.1068,
+      "start": 0,
+      "end": 562
+    },
+    {
+      "id": "ch7-k6",
+      "chapter": "ch7",
+      "score": 0.0976,
+      "start": 5931,
+      "end": 6928
+    },
+    {
+      "id": "ch7-k7",
+      "chapter": "ch7",
+      "score": 0.1062,
+      "start": 6930,
+      "end": 7963
+    },
+    {
+      "id": "ch7-k9",
+      "chapter": "ch7",
+      "score": 0.1233,
+      "start": 8626,
+      "end": 9422
+    },
+    {
+      "id": "ch7-k10",
+      "chapter": "ch7",
+      "score": 0.1468,
+      "start": 9424,
+      "end": 10706
+    }
+  ],
+  "output": {
+    "flags": [
+      {
+        "type": "name",
+        "severity": "high",
+        "summary": "Mr. Hurst is called \"Mr. Hurley\" in ch8, though he is Mr. Hurst everywhere else, including later in this chapter.",
+        "evidence": {
+          "chapter": "ch8",
+          "quote": "Mr. Hurley looked at her with astonishment."
+        },
+        "conflictsWith": {
+          "chapter": "ch8",
+          "quote": "when Mr. Hurst called them to order, with bitter complaints of their inattention"
+        },
+        "suggestion": "Change \"Hurley\" to \"Hurst\"."
+      },
+      {
+        "type": "relationship",
+        "severity": "medium",
+        "summary": "Bingley is said to have three sisters present, but only two sisters (Mrs. Hurst and Miss Bingley) are at Netherfield, and ch3 says his party included his two sisters.",
+        "evidence": {
+          "chapter": "ch8",
+          "quote": "his three sisters gave it their hearty assent"
+        },
+        "conflictsWith": {
+          "chapter": "ch3",
+          "quote": "Mr. Bingley, his two sisters, the husband of the eldest, and another young man."
+        },
+        "suggestion": "Change \"three sisters\" to \"two sisters\", or just \"sisters\"."
+      }
+    ]
+  }
+}

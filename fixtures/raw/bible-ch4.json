@@ -1,0 +1,441 @@
+{
+  "file": "bible-ch4.json",
+  "promptSha256": "733efc77e48562e48b996530b220b72eb6afe971708b31fa522b6fda776e0223",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 27109,
+    "costUsd": 0.0442389,
+    "inputTokens": 4434,
+    "outputTokens": 3286
+  },
+  "output": {
+    "characters": [
+      {
+        "name": "Jane Bennet",
+        "aliases": [
+          "Jane",
+          "Miss Bennet",
+          "Dear Lizzy's sister"
+        ],
+        "traits": [
+          {
+            "text": "Cautious in praise but admires Mr. Bingley greatly",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "who had been cautious in her praise of Mr. Bingley before, expressed to her sister how very much she admired him."
+              }
+            ]
+          },
+          {
+            "text": "Inclined to like everyone and to see no fault in anybody",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "you are a great deal too apt, you know, to like people in general. You never see a fault in anybody."
+              }
+            ]
+          },
+          {
+            "text": "Very pretty; Bingley thinks her an angel, Darcy finds her pretty but smiling too much",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "Miss Bennet he acknowledged to be pretty; but she smiled too much."
+              }
+            ]
+          },
+          {
+            "text": "Danced a second time with Bingley",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "I was very much flattered by his asking me to dance a second time."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Elizabeth Bennet",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "expressed to her sister how very much she admired him."
+              }
+            ]
+          },
+          {
+            "to": "Mr. Bingley",
+            "kind": "admirer/admired by",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "as to Miss Bennet, he could not conceive an angel more beautiful."
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch4",
+          "quote": "When Jane and Elizabeth were alone, the former, who had been cautious in her praise of Mr. Bingley before"
+        }
+      },
+      {
+        "name": "Elizabeth Bennet",
+        "aliases": [
+          "Elizabeth",
+          "Lizzy"
+        ],
+        "traits": [
+          {
+            "text": "Quick of observation, less pliant of temper than her sister",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "with more quickness of observation and less pliancy of temper than her sister"
+              }
+            ]
+          },
+          {
+            "text": "Teasing and witty with her sister",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "Compliments always take you by surprise, and me never."
+              }
+            ]
+          },
+          {
+            "text": "Unconvinced of the Bingley sisters' merits",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "she was very little disposed to approve them."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Jane Bennet",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "expressed to her sister how very much she admired him."
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch4",
+          "quote": "When Jane and Elizabeth were alone, the former"
+        }
+      },
+      {
+        "name": "Mr. Bingley",
+        "aliases": [
+          "Bingley"
+        ],
+        "traits": [
+          {
+            "text": "Sensible, good-humoured, lively, handsome with pleasing manners",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "sensible, good-humoured, lively; and I never saw such happy manners!"
+              }
+            ]
+          },
+          {
+            "text": "Inherited nearly a hundred thousand pounds from his father",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "Mr. Bingley inherited property to the amount of nearly a hundred thousand pounds from his father"
+              }
+            ]
+          },
+          {
+            "text": "Easy-tempered; rented Netherfield on a half-hour look",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "He did look at it, and into it, for half an hour"
+              }
+            ]
+          },
+          {
+            "text": "Not yet of age two years when he took Netherfield",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "Mr. Bingley had not been of age two years when he was tempted"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Darcy",
+            "kind": "close friend",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "Between him and Darcy there was a very steady friendship, in spite of a great opposition of character."
+              }
+            ]
+          },
+          {
+            "to": "Miss Bingley",
+            "kind": "brother",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "Miss Bingley is to live with her brother, and keep his house"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch4",
+          "quote": "cautious in her praise of Mr. Bingley before"
+        }
+      },
+      {
+        "name": "Darcy",
+        "aliases": [
+          "Mr. Darcy"
+        ],
+        "traits": [
+          {
+            "text": "Haughty, reserved, fastidious; manners not inviting",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "He was at the same time haughty, reserved, and fastidious; and his manners, though well bred, were not inviting."
+              }
+            ]
+          },
+          {
+            "text": "Clever; superior in understanding to Bingley",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "In understanding, Darcy was the superior."
+              }
+            ]
+          },
+          {
+            "text": "Disliked the Meryton assembly company",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "Darcy, on the contrary, had seen a collection of people in whom there was little beauty and no fashion"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Bingley",
+            "kind": "close friend",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "Bingley was endeared to Darcy by the easiness, openness, and ductility of his temper"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch4",
+          "quote": "Between him and Darcy there was a very steady friendship"
+        }
+      },
+      {
+        "name": "Miss Bingley",
+        "aliases": [
+          "Mr. Bingley's sister"
+        ],
+        "traits": [
+          {
+            "text": "Fine lady, proud and conceited, educated in a private seminary in town",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "but proud and conceited."
+              }
+            ]
+          },
+          {
+            "text": "To live with her brother and keep his house",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "Miss Bingley is to live with her brother, and keep his house"
+              }
+            ]
+          },
+          {
+            "text": "Willing to preside at her brother's table",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "Miss Bingley was by no means unwilling to preside at his table"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mrs. Hurst",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "Mrs. Hurst and her sister allowed it to be so"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch4",
+          "quote": "Miss Bingley is to live with her brother, and keep his house"
+        }
+      },
+      {
+        "name": "Mrs. Hurst",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Married a man of more fashion than fortune",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "Mrs. Hurst, who had married a man of more fashion than fortune"
+              }
+            ]
+          },
+          {
+            "text": "Considers her brother's house her home when convenient",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "less disposed to consider his house as her home when it suited her"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Bingley",
+            "kind": "brother",
+            "evidence": [
+              {
+                "chapter": "ch4",
+                "quote": "His sisters were very anxious for his having an estate of his own"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch4",
+          "quote": "nor was Mrs. Hurst, who had married a man of more fashion than fortune"
+        }
+      }
+    ],
+    "places": [
+      {
+        "name": "Netherfield",
+        "description": "House Mr. Bingley took as a tenant, with the liberty of a manor.",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "he might not spend the remainder of his days at Netherfield, and leave the next generation to purchase."
+          }
+        ]
+      },
+      {
+        "name": "Meryton",
+        "description": "Place where the assembly was held.",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "The manner in which they spoke of the Meryton assembly was sufficiently characteristic."
+          }
+        ]
+      },
+      {
+        "name": "North of England",
+        "description": "Region of the Bingleys' respectable family.",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "They were of a respectable family in the north of England"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "order": 1,
+        "summary": "Jane and Elizabeth discuss Bingley and his sisters after the assembly; Jane praises him, Elizabeth teases her.",
+        "when": "after the assembly, when the sisters are alone",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "When Jane and Elizabeth were alone, the former, who had been cautious in her praise of Mr. Bingley before"
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "summary": "Elizabeth remains unconvinced about the Bingley sisters, who are proud and conceited.",
+        "when": "same conversation",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "Elizabeth listened in silence, but was not convinced"
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "summary": "Background: Bingley inherited money and took Netherfield after a half-hour viewing.",
+        "when": "unspecified, in the past",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "was pleased with the situation and the principal rooms, satisfied with what the owner said in its praise, and took it immediately."
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "summary": "Bingley and Darcy give contrasting opinions of the Meryton assembly and of Miss Bennet.",
+        "when": "unspecified, after the assembly",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "Darcy, on the contrary, had seen a collection of people in whom there was little beauty and no fashion"
+          }
+        ]
+      },
+      {
+        "order": 5,
+        "summary": "Bingley's sisters approve Jane as a sweet girl, authorizing Bingley's interest.",
+        "when": "unspecified",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "Miss Bennet was therefore established as a sweet girl"
+          }
+        ]
+      }
+    ]
+  }
+}

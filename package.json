@@ -10,10 +10,11 @@
     "preview": "vite preview",
     "test": "vitest run",
     "typecheck": "vue-tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.node.json",
-    "prepare:text": "tsx pipeline/prepare-text.ts",
-    "pipeline": "tsx pipeline/run.ts",
+    "prepare:text": "tsx pipeline/prepare-text.ts && tsx pipeline/seed-errors.ts",
+    "pipeline": "tsx pipeline/run.ts && tsx pipeline/build-fixtures.ts && tsx pipeline/run.ts --only judge && tsx pipeline/build-fixtures.ts",
     "eval": "tsx evals/run.ts",
-    "server": "tsx server/index.ts"
+    "server": "tsx server/index.ts",
+    "fixtures": "tsx pipeline/build-fixtures.ts"
   },
   "license": "MIT",
   "dependencies": {

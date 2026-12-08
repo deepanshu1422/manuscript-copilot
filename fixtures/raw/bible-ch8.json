@@ -1,0 +1,523 @@
+{
+  "file": "bible-ch8.json",
+  "promptSha256": "11b20cb8ba29e2a0ffb5d78c776ae88fe5a1a1d06c56fbe62ccb7473c16ba820",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 62446,
+    "costUsd": 0.05718089999999999,
+    "inputTokens": 6282,
+    "outputTokens": 3841
+  },
+  "output": {
+    "characters": [
+      {
+        "name": "Elizabeth Bennet",
+        "aliases": [
+          "Elizabeth",
+          "Miss Elizabeth Bennet",
+          "Miss Eliza Bennet",
+          "Eliza Bennet"
+        ],
+        "traits": [
+          {
+            "text": "Devoted to her sick sister; stays by her bedside",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "Elizabeth would not quit her at all, till late in the evening"
+              }
+            ]
+          },
+          {
+            "text": "Denies being a great reader",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "I am not a great reader, and I have pleasure in many things."
+              }
+            ]
+          },
+          {
+            "text": "Has fine eyes, brightened by exercise",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "they were brightened by the exercise."
+              }
+            ]
+          },
+          {
+            "text": "Skeptical of the ideal of an accomplished woman",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "I never saw such a woman. I never saw such capacity, and taste, and application, and elegance, as you describe, united."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Jane Bennet",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "Why must she be scampering about the country, because her sister had a cold?"
+              }
+            ]
+          },
+          {
+            "to": "Mr. Bingley",
+            "kind": "receives his kind attention",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "His anxiety for Jane was evident, and his attentions to herself most pleasing"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch8",
+          "quote": "At five o’clock the two ladies retired to dress, and at half-past six Elizabeth was summoned to dinner."
+        }
+      },
+      {
+        "name": "Jane Bennet",
+        "aliases": [
+          "Jane",
+          "Miss Bennet",
+          "the sick lady"
+        ],
+        "traits": [
+          {
+            "text": "Ill with a bad cold, not improving",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "Jane was by no means better."
+              }
+            ]
+          },
+          {
+            "text": "Described by Mrs. Hurst as a sweet girl",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "she is really a very sweet girl"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Elizabeth Bennet",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "It shows an affection for her sister that is very pleasing,"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch8",
+          "quote": "Jane was by no means better."
+        }
+      },
+      {
+        "name": "Mr. Bingley",
+        "aliases": [
+          "Bingley",
+          "Charles"
+        ],
+        "traits": [
+          {
+            "text": "Kind and anxious about Jane",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "His anxiety for Jane was evident, and his attentions to herself most pleasing"
+              }
+            ]
+          },
+          {
+            "text": "Modest about his library",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "I am an idle fellow; and though I have not many, I have more than I ever looked into."
+              }
+            ]
+          },
+          {
+            "text": "Defends the Bennets against his sisters",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "it would not make them one jot less agreeable."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Miss Bingley",
+            "kind": "brother",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "Upon my word, Caroline, I should think it more possible to get Pemberley by purchase than by imitation."
+              }
+            ]
+          },
+          {
+            "to": "Mrs. Hurst",
+            "kind": "brother",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "Your picture may be very exact, Louisa,” said Bingley"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch8",
+          "quote": "the much superior solicitude of Mr. Bingley"
+        }
+      },
+      {
+        "name": "Miss Bingley",
+        "aliases": [
+          "Caroline"
+        ],
+        "traits": [
+          {
+            "text": "Disparages Elizabeth and the Bennets",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "Miss Bingley began abusing her as soon as she was out of the room."
+              }
+            ]
+          },
+          {
+            "text": "Engrossed by Darcy and flatters him",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "Miss Bingley was engrossed by Mr. Darcy"
+              }
+            ]
+          },
+          {
+            "text": "Praises Miss Darcy extravagantly",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "How I long to see her again!"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Darcy",
+            "kind": "admirer/friend",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "What a delightful library you have at Pemberley, Mr. Darcy!"
+              }
+            ]
+          },
+          {
+            "to": "Mrs. Hurst",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "She did indeed, Louisa. I could hardly keep my countenance."
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch8",
+          "quote": "Miss Bingley was engrossed by Mr. Darcy, her sister scarcely less so"
+        }
+      },
+      {
+        "name": "Mrs. Hurst",
+        "aliases": [
+          "Louisa"
+        ],
+        "traits": [
+          {
+            "text": "Mocks Elizabeth's muddy appearance and the Bennets' connections",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "I hope you saw her petticoat, six inches deep in mud"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Hurst",
+            "kind": "presumably spouse (shared surname, party member)",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "Mrs. Hurst and Miss Bingley both cried out against the injustice of her implied doubt"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch8",
+          "quote": "Mrs. Hurst thought the same, and added,--"
+        }
+      },
+      {
+        "name": "Mr. Hurst",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Indolent; lives for eating, drinking and cards",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "he was an indolent man, who lived only to eat, drink, and play at cards"
+              }
+            ]
+          },
+          {
+            "text": "Surprised that Elizabeth prefers reading to cards",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "Do you prefer reading to cards?” said he; “that is rather singular.”"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch8",
+          "quote": "as for Mr. Hurst, by whom Elizabeth sat, he was an indolent man"
+        }
+      },
+      {
+        "name": "Mr. Darcy",
+        "aliases": [
+          "Darcy"
+        ],
+        "traits": [
+          {
+            "text": "Owner of Pemberley, with a library built over generations; buys books",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "It ought to be good,” he replied: “it has been the work of many generations.”"
+              }
+            ]
+          },
+          {
+            "text": "Holds high standards for accomplished women, including extensive reading",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "she must yet add something more substantial in the improvement of her mind by extensive reading."
+              }
+            ]
+          },
+          {
+            "text": "Considers the Bennets' connections a hindrance to good marriages",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "it must very materially lessen their chance of marrying men of any consideration in the world,” replied Darcy."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Miss Darcy",
+            "kind": "brother/guardian-like relative; speaks of her growth",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "Is Miss Darcy much grown since the spring?” said Miss Bingley"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch8",
+          "quote": "Miss Bingley was engrossed by Mr. Darcy"
+        }
+      },
+      {
+        "name": "Miss Darcy",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "About Elizabeth's height or taller; accomplished at the pianoforte",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "She is now about Miss Elizabeth Bennet’s height, or rather taller."
+              },
+              {
+                "chapter": "ch8",
+                "quote": "Her performance on the pianoforte is exquisite."
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch8",
+          "quote": "Is Miss Darcy much grown since the spring?” said Miss Bingley"
+        }
+      },
+      {
+        "name": "Mr. Jones",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Local medical man to be sent for in the morning",
+            "evidence": [
+              {
+                "chapter": "ch8",
+                "quote": "it was settled that Mr. Jones should be sent for early in the morning"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch8",
+          "quote": "Bingley urged Mr. Jones’s being sent for immediately"
+        }
+      }
+    ],
+    "places": [
+      {
+        "name": "Pemberley",
+        "description": "Darcy's noble estate in Derbyshire with a fine library.",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "There is not a finer county in England than Derbyshire."
+          }
+        ]
+      },
+      {
+        "name": "Meryton",
+        "description": "Town where the Bennets' uncle is an attorney.",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "their uncle is an attorney in Meryton?"
+          }
+        ]
+      },
+      {
+        "name": "Cheapside",
+        "description": "London area near where another Bennet uncle lives; mocked by the sisters.",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "they have another, who lives somewhere near Cheapside."
+          }
+        ]
+      },
+      {
+        "name": "Derbyshire",
+        "description": "County praised by Miss Bingley as England's finest.",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "There is not a finer county in England than Derbyshire."
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "order": 1,
+        "summary": "At dinner Elizabeth reports Jane no better; Bingley shows concern while his sisters are indifferent.",
+        "when": "evening of the same day",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "Jane was by no means better."
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "summary": "After dinner Miss Bingley and Mrs. Hurst mock Elizabeth's muddy walk and the Bennets' relations; Bingley defends them and Darcy remarks on their low connections.",
+        "when": "after dinner",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "She really looked almost wild."
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "summary": "In the drawing-room Elizabeth declines cards and the party discusses books and Pemberley.",
+        "when": "late evening",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "Do you prefer reading to cards?” said he; “that is rather singular.”"
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "summary": "The group debates what makes a woman accomplished; Elizabeth doubts such a woman exists.",
+        "when": "late evening",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "I never saw such a woman."
+          }
+        ]
+      },
+      {
+        "order": 5,
+        "summary": "After Elizabeth leaves, Miss Bingley calls her devices mean and Darcy agrees about cunning.",
+        "when": "late evening",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "Whatever bears affinity to cunning is despicable."
+          }
+        ]
+      },
+      {
+        "order": 6,
+        "summary": "Elizabeth reports Jane is worse; it is settled that Mr. Jones will be sent for early in the morning.",
+        "when": "late evening",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "it was settled that Mr. Jones should be sent for early in the morning"
+          }
+        ]
+      }
+    ]
+  }
+}

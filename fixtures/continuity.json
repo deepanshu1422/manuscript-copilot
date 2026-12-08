@@ -1,0 +1,2076 @@
+{
+ "original": {
+  "flags": [],
+  "retrieval": {
+   "ch2": [
+    {
+     "id": "ch1-k0",
+     "chapter": "ch1",
+     "score": 0.1169,
+     "start": 0,
+     "end": 811
+    },
+    {
+     "id": "ch1-k1",
+     "chapter": "ch1",
+     "score": 0.1442,
+     "start": 813,
+     "end": 1770
+    },
+    {
+     "id": "ch1-k2",
+     "chapter": "ch1",
+     "score": 0.1003,
+     "start": 1772,
+     "end": 2716
+    },
+    {
+     "id": "ch1-k3",
+     "chapter": "ch1",
+     "score": 0.1001,
+     "start": 2718,
+     "end": 3838
+    },
+    {
+     "id": "ch1-k4",
+     "chapter": "ch1",
+     "score": 0.0855,
+     "start": 3840,
+     "end": 4475
+    }
+   ],
+   "ch3": [
+    {
+     "id": "ch1-k0",
+     "chapter": "ch1",
+     "score": 0.1063,
+     "start": 0,
+     "end": 811
+    },
+    {
+     "id": "ch1-k1",
+     "chapter": "ch1",
+     "score": 0.0866,
+     "start": 813,
+     "end": 1770
+    },
+    {
+     "id": "ch1-k2",
+     "chapter": "ch1",
+     "score": 0.105,
+     "start": 1772,
+     "end": 2716
+    },
+    {
+     "id": "ch1-k3",
+     "chapter": "ch1",
+     "score": 0.1013,
+     "start": 2718,
+     "end": 3838
+    },
+    {
+     "id": "ch2-k0",
+     "chapter": "ch2",
+     "score": 0.0846,
+     "start": 0,
+     "end": 1165
+    },
+    {
+     "id": "ch2-k1",
+     "chapter": "ch2",
+     "score": 0.1239,
+     "start": 1167,
+     "end": 2207
+    },
+    {
+     "id": "ch2-k2",
+     "chapter": "ch2",
+     "score": 0.0912,
+     "start": 2209,
+     "end": 3178
+    },
+    {
+     "id": "ch2-k3",
+     "chapter": "ch2",
+     "score": 0.1145,
+     "start": 3180,
+     "end": 4293
+    }
+   ],
+   "ch4": [
+    {
+     "id": "ch1-k0",
+     "chapter": "ch1",
+     "score": 0.0525,
+     "start": 0,
+     "end": 811
+    },
+    {
+     "id": "ch1-k1",
+     "chapter": "ch1",
+     "score": 0.0942,
+     "start": 813,
+     "end": 1770
+    },
+    {
+     "id": "ch1-k2",
+     "chapter": "ch1",
+     "score": 0.1007,
+     "start": 1772,
+     "end": 2716
+    },
+    {
+     "id": "ch1-k3",
+     "chapter": "ch1",
+     "score": 0.0955,
+     "start": 2718,
+     "end": 3838
+    },
+    {
+     "id": "ch1-k4",
+     "chapter": "ch1",
+     "score": 0.0855,
+     "start": 3840,
+     "end": 4475
+    },
+    {
+     "id": "ch2-k0",
+     "chapter": "ch2",
+     "score": 0.075,
+     "start": 0,
+     "end": 1165
+    },
+    {
+     "id": "ch2-k1",
+     "chapter": "ch2",
+     "score": 0.066,
+     "start": 1167,
+     "end": 2207
+    },
+    {
+     "id": "ch2-k3",
+     "chapter": "ch2",
+     "score": 0.1158,
+     "start": 3180,
+     "end": 4293
+    },
+    {
+     "id": "ch3-k0",
+     "chapter": "ch3",
+     "score": 0.0561,
+     "start": 0,
+     "end": 997
+    },
+    {
+     "id": "ch3-k3",
+     "chapter": "ch3",
+     "score": 0.1049,
+     "start": 2612,
+     "end": 3597
+    },
+    {
+     "id": "ch3-k4",
+     "chapter": "ch3",
+     "score": 0.1116,
+     "start": 3599,
+     "end": 4767
+    },
+    {
+     "id": "ch3-k5",
+     "chapter": "ch3",
+     "score": 0.1874,
+     "start": 4769,
+     "end": 5750
+    },
+    {
+     "id": "ch3-k6",
+     "chapter": "ch3",
+     "score": 0.0634,
+     "start": 5752,
+     "end": 6417
+    },
+    {
+     "id": "ch3-k7",
+     "chapter": "ch3",
+     "score": 0.1229,
+     "start": 6419,
+     "end": 7499
+    },
+    {
+     "id": "ch3-k8",
+     "chapter": "ch3",
+     "score": 0.0887,
+     "start": 7501,
+     "end": 8616
+    },
+    {
+     "id": "ch3-k9",
+     "chapter": "ch3",
+     "score": 0.0952,
+     "start": 8618,
+     "end": 9552
+    }
+   ],
+   "ch5": [
+    {
+     "id": "ch1-k0",
+     "chapter": "ch1",
+     "score": 0.1112,
+     "start": 0,
+     "end": 811
+    },
+    {
+     "id": "ch1-k1",
+     "chapter": "ch1",
+     "score": 0.0871,
+     "start": 813,
+     "end": 1770
+    },
+    {
+     "id": "ch1-k2",
+     "chapter": "ch1",
+     "score": 0.0735,
+     "start": 1772,
+     "end": 2716
+    },
+    {
+     "id": "ch2-k1",
+     "chapter": "ch2",
+     "score": 0.0909,
+     "start": 1167,
+     "end": 2207
+    },
+    {
+     "id": "ch2-k2",
+     "chapter": "ch2",
+     "score": 0.0927,
+     "start": 2209,
+     "end": 3178
+    },
+    {
+     "id": "ch2-k3",
+     "chapter": "ch2",
+     "score": 0.121,
+     "start": 3180,
+     "end": 4293
+    },
+    {
+     "id": "ch3-k2",
+     "chapter": "ch3",
+     "score": 0.1399,
+     "start": 2065,
+     "end": 2610
+    },
+    {
+     "id": "ch3-k3",
+     "chapter": "ch3",
+     "score": 0.0611,
+     "start": 2612,
+     "end": 3597
+    },
+    {
+     "id": "ch3-k4",
+     "chapter": "ch3",
+     "score": 0.1199,
+     "start": 3599,
+     "end": 4767
+    },
+    {
+     "id": "ch3-k5",
+     "chapter": "ch3",
+     "score": 0.1176,
+     "start": 4769,
+     "end": 5750
+    },
+    {
+     "id": "ch3-k7",
+     "chapter": "ch3",
+     "score": 0.0914,
+     "start": 6419,
+     "end": 7499
+    },
+    {
+     "id": "ch3-k8",
+     "chapter": "ch3",
+     "score": 0.167,
+     "start": 7501,
+     "end": 8616
+    },
+    {
+     "id": "ch4-k0",
+     "chapter": "ch4",
+     "score": 0.1379,
+     "start": 0,
+     "end": 1026
+    },
+    {
+     "id": "ch4-k1",
+     "chapter": "ch4",
+     "score": 0.0767,
+     "start": 1028,
+     "end": 2025
+    },
+    {
+     "id": "ch4-k2",
+     "chapter": "ch4",
+     "score": 0.1104,
+     "start": 2027,
+     "end": 3039
+    },
+    {
+     "id": "ch4-k5",
+     "chapter": "ch4",
+     "score": 0.1083,
+     "start": 4953,
+     "end": 5924
+    }
+   ],
+   "ch6": [
+    {
+     "id": "ch1-k0",
+     "chapter": "ch1",
+     "score": 0.0868,
+     "start": 0,
+     "end": 811
+    },
+    {
+     "id": "ch1-k1",
+     "chapter": "ch1",
+     "score": 0.0979,
+     "start": 813,
+     "end": 1770
+    },
+    {
+     "id": "ch1-k2",
+     "chapter": "ch1",
+     "score": 0.1219,
+     "start": 1772,
+     "end": 2716
+    },
+    {
+     "id": "ch1-k3",
+     "chapter": "ch1",
+     "score": 0.1132,
+     "start": 2718,
+     "end": 3838
+    },
+    {
+     "id": "ch2-k0",
+     "chapter": "ch2",
+     "score": 0.0808,
+     "start": 0,
+     "end": 1165
+    },
+    {
+     "id": "ch2-k1",
+     "chapter": "ch2",
+     "score": 0.0812,
+     "start": 1167,
+     "end": 2207
+    },
+    {
+     "id": "ch2-k2",
+     "chapter": "ch2",
+     "score": 0.1036,
+     "start": 2209,
+     "end": 3178
+    },
+    {
+     "id": "ch2-k3",
+     "chapter": "ch2",
+     "score": 0.0736,
+     "start": 3180,
+     "end": 4293
+    },
+    {
+     "id": "ch3-k0",
+     "chapter": "ch3",
+     "score": 0.1459,
+     "start": 0,
+     "end": 997
+    },
+    {
+     "id": "ch3-k1",
+     "chapter": "ch3",
+     "score": 0.0968,
+     "start": 999,
+     "end": 2063
+    },
+    {
+     "id": "ch3-k3",
+     "chapter": "ch3",
+     "score": 0.107,
+     "start": 2612,
+     "end": 3597
+    },
+    {
+     "id": "ch3-k4",
+     "chapter": "ch3",
+     "score": 0.1094,
+     "start": 3599,
+     "end": 4767
+    },
+    {
+     "id": "ch3-k5",
+     "chapter": "ch3",
+     "score": 0.1294,
+     "start": 4769,
+     "end": 5750
+    },
+    {
+     "id": "ch3-k7",
+     "chapter": "ch3",
+     "score": 0.1595,
+     "start": 6419,
+     "end": 7499
+    },
+    {
+     "id": "ch3-k8",
+     "chapter": "ch3",
+     "score": 0.1128,
+     "start": 7501,
+     "end": 8616
+    },
+    {
+     "id": "ch4-k0",
+     "chapter": "ch4",
+     "score": 0.106,
+     "start": 0,
+     "end": 1026
+    },
+    {
+     "id": "ch4-k1",
+     "chapter": "ch4",
+     "score": 0.1192,
+     "start": 1028,
+     "end": 2025
+    },
+    {
+     "id": "ch4-k3",
+     "chapter": "ch4",
+     "score": 0.0852,
+     "start": 3041,
+     "end": 4172
+    },
+    {
+     "id": "ch4-k5",
+     "chapter": "ch4",
+     "score": 0.1114,
+     "start": 4953,
+     "end": 5924
+    },
+    {
+     "id": "ch5-k0",
+     "chapter": "ch5",
+     "score": 0.0992,
+     "start": 0,
+     "end": 1160
+    },
+    {
+     "id": "ch5-k1",
+     "chapter": "ch5",
+     "score": 0.0993,
+     "start": 1162,
+     "end": 2318
+    },
+    {
+     "id": "ch5-k2",
+     "chapter": "ch5",
+     "score": 0.1082,
+     "start": 2320,
+     "end": 3189
+    },
+    {
+     "id": "ch5-k3",
+     "chapter": "ch5",
+     "score": 0.0896,
+     "start": 3191,
+     "end": 4165
+    },
+    {
+     "id": "ch5-k4",
+     "chapter": "ch5",
+     "score": 0.0866,
+     "start": 4167,
+     "end": 5242
+    }
+   ],
+   "ch7": [
+    {
+     "id": "ch1-k0",
+     "chapter": "ch1",
+     "score": 0.088,
+     "start": 0,
+     "end": 811
+    },
+    {
+     "id": "ch1-k1",
+     "chapter": "ch1",
+     "score": 0.1123,
+     "start": 813,
+     "end": 1770
+    },
+    {
+     "id": "ch1-k2",
+     "chapter": "ch1",
+     "score": 0.1295,
+     "start": 1772,
+     "end": 2716
+    },
+    {
+     "id": "ch1-k3",
+     "chapter": "ch1",
+     "score": 0.124,
+     "start": 2718,
+     "end": 3838
+    },
+    {
+     "id": "ch2-k1",
+     "chapter": "ch2",
+     "score": 0.1266,
+     "start": 1167,
+     "end": 2207
+    },
+    {
+     "id": "ch2-k2",
+     "chapter": "ch2",
+     "score": 0.1307,
+     "start": 2209,
+     "end": 3178
+    },
+    {
+     "id": "ch2-k3",
+     "chapter": "ch2",
+     "score": 0.1138,
+     "start": 3180,
+     "end": 4293
+    },
+    {
+     "id": "ch3-k1",
+     "chapter": "ch3",
+     "score": 0.1076,
+     "start": 999,
+     "end": 2063
+    },
+    {
+     "id": "ch3-k2",
+     "chapter": "ch3",
+     "score": 0.0999,
+     "start": 2065,
+     "end": 2610
+    },
+    {
+     "id": "ch3-k4",
+     "chapter": "ch3",
+     "score": 0.0994,
+     "start": 3599,
+     "end": 4767
+    },
+    {
+     "id": "ch3-k6",
+     "chapter": "ch3",
+     "score": 0.1089,
+     "start": 5752,
+     "end": 6417
+    },
+    {
+     "id": "ch3-k7",
+     "chapter": "ch3",
+     "score": 0.1156,
+     "start": 6419,
+     "end": 7499
+    },
+    {
+     "id": "ch3-k8",
+     "chapter": "ch3",
+     "score": 0.0962,
+     "start": 7501,
+     "end": 8616
+    },
+    {
+     "id": "ch4-k0",
+     "chapter": "ch4",
+     "score": 0.0997,
+     "start": 0,
+     "end": 1026
+    },
+    {
+     "id": "ch4-k2",
+     "chapter": "ch4",
+     "score": 0.1141,
+     "start": 2027,
+     "end": 3039
+    },
+    {
+     "id": "ch4-k3",
+     "chapter": "ch4",
+     "score": 0.1432,
+     "start": 3041,
+     "end": 4172
+    },
+    {
+     "id": "ch5-k0",
+     "chapter": "ch5",
+     "score": 0.0887,
+     "start": 0,
+     "end": 1160
+    },
+    {
+     "id": "ch5-k1",
+     "chapter": "ch5",
+     "score": 0.0976,
+     "start": 1162,
+     "end": 2318
+    },
+    {
+     "id": "ch5-k2",
+     "chapter": "ch5",
+     "score": 0.0964,
+     "start": 2320,
+     "end": 3189
+    },
+    {
+     "id": "ch5-k4",
+     "chapter": "ch5",
+     "score": 0.0848,
+     "start": 4167,
+     "end": 5242
+    },
+    {
+     "id": "ch6-k0",
+     "chapter": "ch6",
+     "score": 0.0987,
+     "start": 0,
+     "end": 1260
+    },
+    {
+     "id": "ch6-k2",
+     "chapter": "ch6",
+     "score": 0.1135,
+     "start": 2316,
+     "end": 3473
+    },
+    {
+     "id": "ch6-k5",
+     "chapter": "ch6",
+     "score": 0.1913,
+     "start": 5764,
+     "end": 6852
+    },
+    {
+     "id": "ch6-k11",
+     "chapter": "ch6",
+     "score": 0.1167,
+     "start": 12439,
+     "end": 13012
+    }
+   ],
+   "ch8": [
+    {
+     "id": "ch1-k3",
+     "chapter": "ch1",
+     "score": 0.134,
+     "start": 2718,
+     "end": 3838
+    },
+    {
+     "id": "ch2-k2",
+     "chapter": "ch2",
+     "score": 0.1226,
+     "start": 2209,
+     "end": 3178
+    },
+    {
+     "id": "ch2-k3",
+     "chapter": "ch2",
+     "score": 0.0899,
+     "start": 3180,
+     "end": 4293
+    },
+    {
+     "id": "ch3-k1",
+     "chapter": "ch3",
+     "score": 0.0943,
+     "start": 999,
+     "end": 2063
+    },
+    {
+     "id": "ch3-k2",
+     "chapter": "ch3",
+     "score": 0.1425,
+     "start": 2065,
+     "end": 2610
+    },
+    {
+     "id": "ch3-k3",
+     "chapter": "ch3",
+     "score": 0.121,
+     "start": 2612,
+     "end": 3597
+    },
+    {
+     "id": "ch3-k4",
+     "chapter": "ch3",
+     "score": 0.0909,
+     "start": 3599,
+     "end": 4767
+    },
+    {
+     "id": "ch3-k7",
+     "chapter": "ch3",
+     "score": 0.125,
+     "start": 6419,
+     "end": 7499
+    },
+    {
+     "id": "ch3-k8",
+     "chapter": "ch3",
+     "score": 0.092,
+     "start": 7501,
+     "end": 8616
+    },
+    {
+     "id": "ch4-k0",
+     "chapter": "ch4",
+     "score": 0.1104,
+     "start": 0,
+     "end": 1026
+    },
+    {
+     "id": "ch4-k5",
+     "chapter": "ch4",
+     "score": 0.1038,
+     "start": 4953,
+     "end": 5924
+    },
+    {
+     "id": "ch5-k1",
+     "chapter": "ch5",
+     "score": 0.1231,
+     "start": 1162,
+     "end": 2318
+    },
+    {
+     "id": "ch5-k3",
+     "chapter": "ch5",
+     "score": 0.0903,
+     "start": 3191,
+     "end": 4165
+    },
+    {
+     "id": "ch5-k4",
+     "chapter": "ch5",
+     "score": 0.1059,
+     "start": 4167,
+     "end": 5242
+    },
+    {
+     "id": "ch6-k0",
+     "chapter": "ch6",
+     "score": 0.1435,
+     "start": 0,
+     "end": 1260
+    },
+    {
+     "id": "ch6-k3",
+     "chapter": "ch6",
+     "score": 0.0937,
+     "start": 3475,
+     "end": 4553
+    },
+    {
+     "id": "ch6-k5",
+     "chapter": "ch6",
+     "score": 0.1,
+     "start": 5764,
+     "end": 6852
+    },
+    {
+     "id": "ch6-k8",
+     "chapter": "ch6",
+     "score": 0.0893,
+     "start": 9132,
+     "end": 10092
+    },
+    {
+     "id": "ch7-k0",
+     "chapter": "ch7",
+     "score": 0.1064,
+     "start": 0,
+     "end": 562
+    },
+    {
+     "id": "ch7-k4",
+     "chapter": "ch7",
+     "score": 0.1007,
+     "start": 3775,
+     "end": 4906
+    },
+    {
+     "id": "ch7-k6",
+     "chapter": "ch7",
+     "score": 0.0977,
+     "start": 5903,
+     "end": 6900
+    },
+    {
+     "id": "ch7-k7",
+     "chapter": "ch7",
+     "score": 0.1079,
+     "start": 6902,
+     "end": 7935
+    },
+    {
+     "id": "ch7-k9",
+     "chapter": "ch7",
+     "score": 0.1366,
+     "start": 8598,
+     "end": 9389
+    },
+    {
+     "id": "ch7-k10",
+     "chapter": "ch7",
+     "score": 0.1471,
+     "start": 9391,
+     "end": 10673
+    }
+   ]
+  }
+ },
+ "seeded": {
+  "flags": [
+   {
+    "type": "relationship",
+    "severity": "medium",
+    "summary": "Bingley is said to have brought his five sisters and a cousin, but the party that enters includes only two sisters (Mrs. Hurst and Miss Bingley).",
+    "evidence": {
+     "chapter": "ch3",
+     "quote": "he had brought only six with him from London, his five sisters and a cousin"
+    },
+    "conflictsWith": {
+     "chapter": "ch3",
+     "quote": "it consisted of only five altogether: Mr. Bingley, his two sisters, the husband of the eldest, and another young man"
+    },
+    "suggestion": "Make the sister count match, for example by changing 'five sisters' to 'two sisters'. Or make clear that the six-ladies report was a rumor that proved wrong.",
+    "chapter": "ch3",
+    "verification": {
+     "status": "verified",
+     "reasons": [],
+     "evidence": [
+      {
+       "chapter": "ch3",
+       "quote": "he had brought only six with him from London, his five sisters and a cousin",
+       "status": "verified",
+       "foundIn": "ch3",
+       "start": 2370,
+       "end": 2445,
+       "score": 1
+      },
+      {
+       "chapter": "ch3",
+       "quote": "it consisted of only five altogether: Mr. Bingley, his two sisters, the husband of the eldest, and another young man",
+       "status": "verified",
+       "foundIn": "ch3",
+       "start": 2493,
+       "end": 2609,
+       "score": 1
+      }
+     ]
+    }
+   },
+   {
+    "type": "wealth",
+    "severity": "medium",
+    "summary": "A young Lucas gives Darcy's income as three thousand a year, but ch3 reports ten thousand a year.",
+    "evidence": {
+     "chapter": "ch5",
+     "quote": "If I were as rich as Mr. Darcy, with his three thousand a year,"
+    },
+    "conflictsWith": {
+     "chapter": "ch3",
+     "quote": "the report, which was in general circulation within five minutes after his entrance, of his having ten thousand a year"
+    },
+    "suggestion": "Change the figure in ch5 to match ten thousand, or make it clear in the text that the boy is misinformed.",
+    "chapter": "ch5",
+    "verification": {
+     "status": "verified",
+     "reasons": [],
+     "evidence": [
+      {
+       "chapter": "ch5",
+       "quote": "If I were as rich as Mr. Darcy, with his three thousand a year,",
+       "status": "verified",
+       "foundIn": "ch5",
+       "start": 4776,
+       "end": 4838,
+       "score": 1
+      },
+      {
+       "chapter": "ch3",
+       "quote": "the report, which was in general circulation within five minutes after his entrance, of his having ten thousand a year",
+       "status": "verified",
+       "foundIn": "ch3",
+       "start": 2964,
+       "end": 3082,
+       "score": 1
+      }
+     ]
+    }
+   },
+   {
+    "type": "timeline",
+    "severity": "medium",
+    "summary": "Mrs. Bennet says Bingley danced with Jane once, but ch3 says twice, and Mrs. Bennet herself stressed that count.",
+    "evidence": {
+     "chapter": "ch5",
+     "quote": "because he danced with her once. To be sure that did seem as if he admired her"
+    },
+    "conflictsWith": {
+     "chapter": "ch3",
+     "quote": "Mr. Bingley had danced with her twice, and she had been distinguished by his sisters."
+    },
+    "suggestion": "Change \"once\" to \"twice\" in ch5. Alternatively, signal that Mrs. Bennet is deliberately downplaying the count.",
+    "chapter": "ch5",
+    "verification": {
+     "status": "verified",
+     "reasons": [],
+     "evidence": [
+      {
+       "chapter": "ch5",
+       "quote": "because he danced with her once. To be sure that did seem as if he admired her",
+       "status": "verified",
+       "foundIn": "ch5",
+       "start": 1578,
+       "end": 1656,
+       "score": 1
+      },
+      {
+       "chapter": "ch3",
+       "quote": "Mr. Bingley had danced with her twice, and she had been distinguished by his sisters.",
+       "status": "verified",
+       "foundIn": "ch3",
+       "start": 6565,
+       "end": 6649,
+       "score": 1
+      }
+     ]
+    }
+   },
+   {
+    "type": "age",
+    "severity": "high",
+    "summary": "Charlotte is described as not quite nineteen, but ch5 gives her age as about twenty-seven.",
+    "evidence": {
+     "chapter": "ch6",
+     "quote": "who at not quite nineteen was the youngest of Elizabeth’s friends"
+    },
+    "conflictsWith": {
+     "chapter": "ch5",
+     "quote": "The eldest of them, a sensible, intelligent young woman, about twenty-seven, was Elizabeth’s intimate friend."
+    },
+    "suggestion": "Make Charlotte's age agree in both chapters, for example by changing 'not quite nineteen' to match about twenty-seven.",
+    "chapter": "ch6",
+    "verification": {
+     "status": "verified",
+     "reasons": [],
+     "evidence": [
+      {
+       "chapter": "ch6",
+       "quote": "who at not quite nineteen was the youngest of Elizabeth’s friends",
+       "status": "verified",
+       "foundIn": "ch6",
+       "start": 3942,
+       "end": 4007,
+       "score": 1
+      },
+      {
+       "chapter": "ch5",
+       "quote": "The eldest of them, a sensible, intelligent young woman, about twenty-seven, was Elizabeth’s intimate friend.",
+       "status": "verified",
+       "foundIn": "ch5",
+       "start": 1051,
+       "end": 1159,
+       "score": 1
+      }
+     ]
+    }
+   },
+   {
+    "type": "place",
+    "severity": "high",
+    "summary": "Sir William Lucas's house is said to be a long day's carriage journey from Longbourn, but ch5 places it about a mile from Meryton and a short walk from Longbourn.",
+    "evidence": {
+     "chapter": "ch6",
+     "quote": "It was at Sir William Lucas’s, a long day’s carriage journey from Longbourn, where a large party were assembled."
+    },
+    "conflictsWith": {
+     "chapter": "ch5",
+     "quote": "Within a short walk of Longbourn lived a family with whom the Bennets were particularly intimate."
+    },
+    "suggestion": "Remove or change the 'long day's carriage journey' detail so it matches the short walk from Longbourn.",
+    "chapter": "ch6",
+    "verification": {
+     "status": "verified",
+     "reasons": [],
+     "evidence": [
+      {
+       "chapter": "ch6",
+       "quote": "It was at Sir William Lucas’s, a long day’s carriage journey from Longbourn, where a large party were assembled.",
+       "status": "verified",
+       "foundIn": "ch6",
+       "start": 5993,
+       "end": 6104,
+       "score": 1
+      },
+      {
+       "chapter": "ch5",
+       "quote": "Within a short walk of Longbourn lived a family with whom the Bennets were particularly intimate.",
+       "status": "verified",
+       "foundIn": "ch5",
+       "start": 0,
+       "end": 96,
+       "score": 1
+      }
+     ]
+    }
+   },
+   {
+    "type": "wealth",
+    "severity": "high",
+    "summary": "Bingley's income is given as barely a thousand a year, but ch1 says four or five thousand a year.",
+    "evidence": {
+     "chapter": "ch7",
+     "quote": "Mr. Bingley’s modest fortune of barely a thousand a year"
+    },
+    "conflictsWith": {
+     "chapter": "ch1",
+     "quote": "A single man of large fortune; four or five thousand a year."
+    },
+    "suggestion": "Change the figure to match the four or five thousand a year established in ch1, and drop the 'modest' wording.",
+    "chapter": "ch7",
+    "verification": {
+     "status": "verified",
+     "reasons": [],
+     "evidence": [
+      {
+       "chapter": "ch7",
+       "quote": "Mr. Bingley’s modest fortune of barely a thousand a year",
+       "status": "verified",
+       "foundIn": "ch7",
+       "start": 1827,
+       "end": 1883,
+       "score": 1
+      },
+      {
+       "chapter": "ch1",
+       "quote": "A single man of large fortune; four or five thousand a year.",
+       "status": "verified",
+       "foundIn": "ch1",
+       "start": 1307,
+       "end": 1366,
+       "score": 1
+      }
+     ]
+    }
+   },
+   {
+    "type": "relationship",
+    "severity": "high",
+    "summary": "Mary is named as one of the two youngest sisters, but Lydia is the youngest. Elsewhere in ch7, Catherine and Lydia are the two youngest.",
+    "evidence": {
+     "chapter": "ch7",
+     "quote": "The two youngest of the family, Catherine and Mary, were particularly frequent in these attentions"
+    },
+    "conflictsWith": {
+     "chapter": "ch2",
+     "quote": "though I am the youngest, I’m the tallest."
+    },
+    "suggestion": "Replace Mary with Lydia so that Catherine and Lydia are the two youngest, as in the rest of the chapter.",
+    "chapter": "ch7",
+    "verification": {
+     "status": "verified",
+     "reasons": [],
+     "evidence": [
+      {
+       "chapter": "ch7",
+       "quote": "The two youngest of the family, Catherine and Mary, were particularly frequent in these attentions",
+       "status": "verified",
+       "foundIn": "ch7",
+       "start": 808,
+       "end": 906,
+       "score": 1
+      },
+      {
+       "chapter": "ch2",
+       "quote": "though I am the youngest, I’m the tallest.",
+       "status": "verified",
+       "foundIn": "ch2",
+       "start": 4102,
+       "end": 4143,
+       "score": 1
+      }
+     ]
+    }
+   },
+   {
+    "type": "place",
+    "severity": "high",
+    "summary": "Elizabeth says the walk to Netherfield is only three miles, but the narration says she walked nearly ten miles.",
+    "evidence": {
+     "chapter": "ch7",
+     "quote": "That she should have walked nearly ten miles so early in the day"
+    },
+    "conflictsWith": {
+     "chapter": "ch7",
+     "quote": "The distance is nothing, when one has a motive; only three miles."
+    },
+    "suggestion": "Make the two distances agree, for example by changing the narration to nearly three miles.",
+    "chapter": "ch7",
+    "verification": {
+     "status": "verified",
+     "reasons": [],
+     "evidence": [
+      {
+       "chapter": "ch7",
+       "quote": "That she should have walked nearly ten miles so early in the day",
+       "status": "verified",
+       "foundIn": "ch7",
+       "start": 8762,
+       "end": 8826,
+       "score": 1
+      },
+      {
+       "chapter": "ch7",
+       "quote": "The distance is nothing, when one has a motive; only three miles.",
+       "status": "verified",
+       "foundIn": "ch7",
+       "start": 7669,
+       "end": 7733,
+       "score": 1
+      }
+     ]
+    }
+   },
+   {
+    "type": "name",
+    "severity": "high",
+    "summary": "Mr. Hurst is called \"Mr. Hurley\" in ch8, though he is Mr. Hurst everywhere else, including later in this chapter.",
+    "evidence": {
+     "chapter": "ch8",
+     "quote": "Mr. Hurley looked at her with astonishment."
+    },
+    "conflictsWith": {
+     "chapter": "ch8",
+     "quote": "when Mr. Hurst called them to order, with bitter complaints of their inattention"
+    },
+    "suggestion": "Change \"Hurley\" to \"Hurst\".",
+    "chapter": "ch8",
+    "verification": {
+     "status": "verified",
+     "reasons": [],
+     "evidence": [
+      {
+       "chapter": "ch8",
+       "quote": "Mr. Hurley looked at her with astonishment.",
+       "status": "verified",
+       "foundIn": "ch8",
+       "start": 4691,
+       "end": 4733,
+       "score": 1
+      },
+      {
+       "chapter": "ch8",
+       "quote": "when Mr. Hurst called them to order, with bitter complaints of their inattention",
+       "status": "verified",
+       "foundIn": "ch8",
+       "start": 9382,
+       "end": 9462,
+       "score": 1
+      }
+     ]
+    }
+   },
+   {
+    "type": "relationship",
+    "severity": "medium",
+    "summary": "Bingley is said to have three sisters present, but only two sisters (Mrs. Hurst and Miss Bingley) are at Netherfield, and ch3 says his party included his two sisters.",
+    "evidence": {
+     "chapter": "ch8",
+     "quote": "his three sisters gave it their hearty assent"
+    },
+    "conflictsWith": {
+     "chapter": "ch3",
+     "quote": "Mr. Bingley, his two sisters, the husband of the eldest, and another young man."
+    },
+    "suggestion": "Change \"three sisters\" to \"two sisters\", or just \"sisters\".",
+    "chapter": "ch8",
+    "verification": {
+     "status": "verified",
+     "reasons": [],
+     "evidence": [
+      {
+       "chapter": "ch8",
+       "quote": "his three sisters gave it their hearty assent",
+       "status": "verified",
+       "foundIn": "ch8",
+       "start": 3893,
+       "end": 3938,
+       "score": 1
+      },
+      {
+       "chapter": "ch3",
+       "quote": "Mr. Bingley, his two sisters, the husband of the eldest, and another young man.",
+       "status": "verified",
+       "foundIn": "ch3",
+       "start": 2531,
+       "end": 2609,
+       "score": 1
+      }
+     ]
+    }
+   }
+  ],
+  "retrieval": {
+   "ch2": [
+    {
+     "id": "ch1-k0",
+     "chapter": "ch1",
+     "score": 0.1173,
+     "start": 0,
+     "end": 811
+    },
+    {
+     "id": "ch1-k1",
+     "chapter": "ch1",
+     "score": 0.1436,
+     "start": 813,
+     "end": 1770
+    },
+    {
+     "id": "ch1-k2",
+     "chapter": "ch1",
+     "score": 0.1008,
+     "start": 1772,
+     "end": 2716
+    },
+    {
+     "id": "ch1-k3",
+     "chapter": "ch1",
+     "score": 0.1002,
+     "start": 2718,
+     "end": 3838
+    },
+    {
+     "id": "ch1-k4",
+     "chapter": "ch1",
+     "score": 0.0855,
+     "start": 3840,
+     "end": 4475
+    }
+   ],
+   "ch3": [
+    {
+     "id": "ch1-k0",
+     "chapter": "ch1",
+     "score": 0.1062,
+     "start": 0,
+     "end": 811
+    },
+    {
+     "id": "ch1-k1",
+     "chapter": "ch1",
+     "score": 0.0883,
+     "start": 813,
+     "end": 1770
+    },
+    {
+     "id": "ch1-k2",
+     "chapter": "ch1",
+     "score": 0.1053,
+     "start": 1772,
+     "end": 2716
+    },
+    {
+     "id": "ch1-k3",
+     "chapter": "ch1",
+     "score": 0.1016,
+     "start": 2718,
+     "end": 3838
+    },
+    {
+     "id": "ch2-k0",
+     "chapter": "ch2",
+     "score": 0.0847,
+     "start": 0,
+     "end": 1165
+    },
+    {
+     "id": "ch2-k1",
+     "chapter": "ch2",
+     "score": 0.1245,
+     "start": 1167,
+     "end": 2207
+    },
+    {
+     "id": "ch2-k2",
+     "chapter": "ch2",
+     "score": 0.0917,
+     "start": 2209,
+     "end": 3178
+    },
+    {
+     "id": "ch2-k3",
+     "chapter": "ch2",
+     "score": 0.1144,
+     "start": 3180,
+     "end": 4293
+    }
+   ],
+   "ch4": [
+    {
+     "id": "ch1-k0",
+     "chapter": "ch1",
+     "score": 0.0527,
+     "start": 0,
+     "end": 811
+    },
+    {
+     "id": "ch1-k1",
+     "chapter": "ch1",
+     "score": 0.0942,
+     "start": 813,
+     "end": 1770
+    },
+    {
+     "id": "ch1-k2",
+     "chapter": "ch1",
+     "score": 0.1013,
+     "start": 1772,
+     "end": 2716
+    },
+    {
+     "id": "ch1-k3",
+     "chapter": "ch1",
+     "score": 0.0955,
+     "start": 2718,
+     "end": 3838
+    },
+    {
+     "id": "ch1-k4",
+     "chapter": "ch1",
+     "score": 0.0856,
+     "start": 3840,
+     "end": 4475
+    },
+    {
+     "id": "ch2-k0",
+     "chapter": "ch2",
+     "score": 0.075,
+     "start": 0,
+     "end": 1165
+    },
+    {
+     "id": "ch2-k1",
+     "chapter": "ch2",
+     "score": 0.0661,
+     "start": 1167,
+     "end": 2207
+    },
+    {
+     "id": "ch2-k3",
+     "chapter": "ch2",
+     "score": 0.1158,
+     "start": 3180,
+     "end": 4293
+    },
+    {
+     "id": "ch3-k0",
+     "chapter": "ch3",
+     "score": 0.0561,
+     "start": 0,
+     "end": 997
+    },
+    {
+     "id": "ch3-k3",
+     "chapter": "ch3",
+     "score": 0.1056,
+     "start": 2612,
+     "end": 3597
+    },
+    {
+     "id": "ch3-k4",
+     "chapter": "ch3",
+     "score": 0.1117,
+     "start": 3599,
+     "end": 4767
+    },
+    {
+     "id": "ch3-k5",
+     "chapter": "ch3",
+     "score": 0.1873,
+     "start": 4769,
+     "end": 5750
+    },
+    {
+     "id": "ch3-k6",
+     "chapter": "ch3",
+     "score": 0.0635,
+     "start": 5752,
+     "end": 6417
+    },
+    {
+     "id": "ch3-k7",
+     "chapter": "ch3",
+     "score": 0.1226,
+     "start": 6419,
+     "end": 7499
+    },
+    {
+     "id": "ch3-k8",
+     "chapter": "ch3",
+     "score": 0.0884,
+     "start": 7501,
+     "end": 8616
+    },
+    {
+     "id": "ch3-k9",
+     "chapter": "ch3",
+     "score": 0.0952,
+     "start": 8618,
+     "end": 9552
+    }
+   ],
+   "ch5": [
+    {
+     "id": "ch1-k0",
+     "chapter": "ch1",
+     "score": 0.1108,
+     "start": 0,
+     "end": 811
+    },
+    {
+     "id": "ch1-k1",
+     "chapter": "ch1",
+     "score": 0.1027,
+     "start": 813,
+     "end": 1770
+    },
+    {
+     "id": "ch1-k2",
+     "chapter": "ch1",
+     "score": 0.0676,
+     "start": 1772,
+     "end": 2716
+    },
+    {
+     "id": "ch1-k3",
+     "chapter": "ch1",
+     "score": 0.0747,
+     "start": 2718,
+     "end": 3838
+    },
+    {
+     "id": "ch2-k1",
+     "chapter": "ch2",
+     "score": 0.0902,
+     "start": 1167,
+     "end": 2207
+    },
+    {
+     "id": "ch2-k2",
+     "chapter": "ch2",
+     "score": 0.0913,
+     "start": 2209,
+     "end": 3178
+    },
+    {
+     "id": "ch2-k3",
+     "chapter": "ch2",
+     "score": 0.1216,
+     "start": 3180,
+     "end": 4293
+    },
+    {
+     "id": "ch3-k2",
+     "chapter": "ch3",
+     "score": 0.1397,
+     "start": 2065,
+     "end": 2610
+    },
+    {
+     "id": "ch3-k3",
+     "chapter": "ch3",
+     "score": 0.0612,
+     "start": 2612,
+     "end": 3597
+    },
+    {
+     "id": "ch3-k4",
+     "chapter": "ch3",
+     "score": 0.1203,
+     "start": 3599,
+     "end": 4767
+    },
+    {
+     "id": "ch3-k5",
+     "chapter": "ch3",
+     "score": 0.1179,
+     "start": 4769,
+     "end": 5750
+    },
+    {
+     "id": "ch3-k7",
+     "chapter": "ch3",
+     "score": 0.0726,
+     "start": 6419,
+     "end": 7499
+    },
+    {
+     "id": "ch3-k8",
+     "chapter": "ch3",
+     "score": 0.1675,
+     "start": 7501,
+     "end": 8616
+    },
+    {
+     "id": "ch4-k0",
+     "chapter": "ch4",
+     "score": 0.1382,
+     "start": 0,
+     "end": 1026
+    },
+    {
+     "id": "ch4-k1",
+     "chapter": "ch4",
+     "score": 0.077,
+     "start": 1028,
+     "end": 2025
+    },
+    {
+     "id": "ch4-k2",
+     "chapter": "ch4",
+     "score": 0.1106,
+     "start": 2027,
+     "end": 3039
+    },
+    {
+     "id": "ch4-k5",
+     "chapter": "ch4",
+     "score": 0.1085,
+     "start": 4953,
+     "end": 5924
+    }
+   ],
+   "ch6": [
+    {
+     "id": "ch1-k0",
+     "chapter": "ch1",
+     "score": 0.0863,
+     "start": 0,
+     "end": 811
+    },
+    {
+     "id": "ch1-k1",
+     "chapter": "ch1",
+     "score": 0.0979,
+     "start": 813,
+     "end": 1770
+    },
+    {
+     "id": "ch1-k2",
+     "chapter": "ch1",
+     "score": 0.1224,
+     "start": 1772,
+     "end": 2716
+    },
+    {
+     "id": "ch1-k3",
+     "chapter": "ch1",
+     "score": 0.1132,
+     "start": 2718,
+     "end": 3838
+    },
+    {
+     "id": "ch2-k0",
+     "chapter": "ch2",
+     "score": 0.081,
+     "start": 0,
+     "end": 1165
+    },
+    {
+     "id": "ch2-k1",
+     "chapter": "ch2",
+     "score": 0.0818,
+     "start": 1167,
+     "end": 2207
+    },
+    {
+     "id": "ch2-k2",
+     "chapter": "ch2",
+     "score": 0.1037,
+     "start": 2209,
+     "end": 3178
+    },
+    {
+     "id": "ch2-k3",
+     "chapter": "ch2",
+     "score": 0.093,
+     "start": 3180,
+     "end": 4293
+    },
+    {
+     "id": "ch3-k0",
+     "chapter": "ch3",
+     "score": 0.1402,
+     "start": 0,
+     "end": 997
+    },
+    {
+     "id": "ch3-k1",
+     "chapter": "ch3",
+     "score": 0.097,
+     "start": 999,
+     "end": 2063
+    },
+    {
+     "id": "ch3-k3",
+     "chapter": "ch3",
+     "score": 0.1073,
+     "start": 2612,
+     "end": 3597
+    },
+    {
+     "id": "ch3-k4",
+     "chapter": "ch3",
+     "score": 0.1095,
+     "start": 3599,
+     "end": 4767
+    },
+    {
+     "id": "ch3-k5",
+     "chapter": "ch3",
+     "score": 0.1294,
+     "start": 4769,
+     "end": 5750
+    },
+    {
+     "id": "ch3-k7",
+     "chapter": "ch3",
+     "score": 0.1585,
+     "start": 6419,
+     "end": 7499
+    },
+    {
+     "id": "ch3-k8",
+     "chapter": "ch3",
+     "score": 0.1118,
+     "start": 7501,
+     "end": 8616
+    },
+    {
+     "id": "ch4-k0",
+     "chapter": "ch4",
+     "score": 0.1061,
+     "start": 0,
+     "end": 1026
+    },
+    {
+     "id": "ch4-k1",
+     "chapter": "ch4",
+     "score": 0.1192,
+     "start": 1028,
+     "end": 2025
+    },
+    {
+     "id": "ch4-k3",
+     "chapter": "ch4",
+     "score": 0.0856,
+     "start": 3041,
+     "end": 4172
+    },
+    {
+     "id": "ch4-k5",
+     "chapter": "ch4",
+     "score": 0.1118,
+     "start": 4953,
+     "end": 5924
+    },
+    {
+     "id": "ch5-k0",
+     "chapter": "ch5",
+     "score": 0.0994,
+     "start": 0,
+     "end": 1160
+    },
+    {
+     "id": "ch5-k1",
+     "chapter": "ch5",
+     "score": 0.107,
+     "start": 1162,
+     "end": 2317
+    },
+    {
+     "id": "ch5-k2",
+     "chapter": "ch5",
+     "score": 0.1084,
+     "start": 2319,
+     "end": 3188
+    },
+    {
+     "id": "ch5-k3",
+     "chapter": "ch5",
+     "score": 0.0884,
+     "start": 3190,
+     "end": 4164
+    },
+    {
+     "id": "ch5-k4",
+     "chapter": "ch5",
+     "score": 0.0858,
+     "start": 4166,
+     "end": 5273
+    }
+   ],
+   "ch7": [
+    {
+     "id": "ch1-k0",
+     "chapter": "ch1",
+     "score": 0.0879,
+     "start": 0,
+     "end": 811
+    },
+    {
+     "id": "ch1-k1",
+     "chapter": "ch1",
+     "score": 0.1127,
+     "start": 813,
+     "end": 1770
+    },
+    {
+     "id": "ch1-k2",
+     "chapter": "ch1",
+     "score": 0.132,
+     "start": 1772,
+     "end": 2716
+    },
+    {
+     "id": "ch1-k3",
+     "chapter": "ch1",
+     "score": 0.1223,
+     "start": 2718,
+     "end": 3838
+    },
+    {
+     "id": "ch2-k1",
+     "chapter": "ch2",
+     "score": 0.1243,
+     "start": 1167,
+     "end": 2207
+    },
+    {
+     "id": "ch2-k2",
+     "chapter": "ch2",
+     "score": 0.1315,
+     "start": 2209,
+     "end": 3178
+    },
+    {
+     "id": "ch2-k3",
+     "chapter": "ch2",
+     "score": 0.1161,
+     "start": 3180,
+     "end": 4293
+    },
+    {
+     "id": "ch3-k1",
+     "chapter": "ch3",
+     "score": 0.1081,
+     "start": 999,
+     "end": 2063
+    },
+    {
+     "id": "ch3-k2",
+     "chapter": "ch3",
+     "score": 0.0999,
+     "start": 2065,
+     "end": 2610
+    },
+    {
+     "id": "ch3-k4",
+     "chapter": "ch3",
+     "score": 0.0994,
+     "start": 3599,
+     "end": 4767
+    },
+    {
+     "id": "ch3-k6",
+     "chapter": "ch3",
+     "score": 0.1086,
+     "start": 5752,
+     "end": 6417
+    },
+    {
+     "id": "ch3-k7",
+     "chapter": "ch3",
+     "score": 0.1151,
+     "start": 6419,
+     "end": 7499
+    },
+    {
+     "id": "ch3-k8",
+     "chapter": "ch3",
+     "score": 0.0967,
+     "start": 7501,
+     "end": 8616
+    },
+    {
+     "id": "ch4-k0",
+     "chapter": "ch4",
+     "score": 0.0981,
+     "start": 0,
+     "end": 1026
+    },
+    {
+     "id": "ch4-k2",
+     "chapter": "ch4",
+     "score": 0.1119,
+     "start": 2027,
+     "end": 3039
+    },
+    {
+     "id": "ch4-k3",
+     "chapter": "ch4",
+     "score": 0.1415,
+     "start": 3041,
+     "end": 4172
+    },
+    {
+     "id": "ch5-k1",
+     "chapter": "ch5",
+     "score": 0.0977,
+     "start": 1162,
+     "end": 2317
+    },
+    {
+     "id": "ch5-k2",
+     "chapter": "ch5",
+     "score": 0.0956,
+     "start": 2319,
+     "end": 3188
+    },
+    {
+     "id": "ch5-k4",
+     "chapter": "ch5",
+     "score": 0.0922,
+     "start": 4166,
+     "end": 5273
+    },
+    {
+     "id": "ch6-k0",
+     "chapter": "ch6",
+     "score": 0.0981,
+     "start": 0,
+     "end": 1260
+    },
+    {
+     "id": "ch6-k2",
+     "chapter": "ch6",
+     "score": 0.1132,
+     "start": 2316,
+     "end": 3473
+    },
+    {
+     "id": "ch6-k3",
+     "chapter": "ch6",
+     "score": 0.0878,
+     "start": 3475,
+     "end": 4620
+    },
+    {
+     "id": "ch6-k5",
+     "chapter": "ch6",
+     "score": 0.1759,
+     "start": 5831,
+     "end": 6965
+    },
+    {
+     "id": "ch6-k11",
+     "chapter": "ch6",
+     "score": 0.1158,
+     "start": 12552,
+     "end": 13125
+    }
+   ],
+   "ch8": [
+    {
+     "id": "ch1-k1",
+     "chapter": "ch1",
+     "score": 0.0879,
+     "start": 813,
+     "end": 1770
+    },
+    {
+     "id": "ch1-k3",
+     "chapter": "ch1",
+     "score": 0.1328,
+     "start": 2718,
+     "end": 3838
+    },
+    {
+     "id": "ch2-k2",
+     "chapter": "ch2",
+     "score": 0.1224,
+     "start": 2209,
+     "end": 3178
+    },
+    {
+     "id": "ch2-k3",
+     "chapter": "ch2",
+     "score": 0.0899,
+     "start": 3180,
+     "end": 4293
+    },
+    {
+     "id": "ch3-k1",
+     "chapter": "ch3",
+     "score": 0.0945,
+     "start": 999,
+     "end": 2063
+    },
+    {
+     "id": "ch3-k2",
+     "chapter": "ch3",
+     "score": 0.1425,
+     "start": 2065,
+     "end": 2610
+    },
+    {
+     "id": "ch3-k3",
+     "chapter": "ch3",
+     "score": 0.1213,
+     "start": 2612,
+     "end": 3597
+    },
+    {
+     "id": "ch3-k7",
+     "chapter": "ch3",
+     "score": 0.1247,
+     "start": 6419,
+     "end": 7499
+    },
+    {
+     "id": "ch3-k8",
+     "chapter": "ch3",
+     "score": 0.0911,
+     "start": 7501,
+     "end": 8616
+    },
+    {
+     "id": "ch3-k9",
+     "chapter": "ch3",
+     "score": 0.0899,
+     "start": 8618,
+     "end": 9552
+    },
+    {
+     "id": "ch4-k0",
+     "chapter": "ch4",
+     "score": 0.1101,
+     "start": 0,
+     "end": 1026
+    },
+    {
+     "id": "ch4-k5",
+     "chapter": "ch4",
+     "score": 0.1044,
+     "start": 4953,
+     "end": 5924
+    },
+    {
+     "id": "ch5-k1",
+     "chapter": "ch5",
+     "score": 0.1232,
+     "start": 1162,
+     "end": 2317
+    },
+    {
+     "id": "ch5-k3",
+     "chapter": "ch5",
+     "score": 0.0911,
+     "start": 3190,
+     "end": 4164
+    },
+    {
+     "id": "ch5-k4",
+     "chapter": "ch5",
+     "score": 0.1047,
+     "start": 4166,
+     "end": 5273
+    },
+    {
+     "id": "ch6-k0",
+     "chapter": "ch6",
+     "score": 0.144,
+     "start": 0,
+     "end": 1260
+    },
+    {
+     "id": "ch6-k3",
+     "chapter": "ch6",
+     "score": 0.092,
+     "start": 3475,
+     "end": 4620
+    },
+    {
+     "id": "ch6-k5",
+     "chapter": "ch6",
+     "score": 0.098,
+     "start": 5831,
+     "end": 6965
+    },
+    {
+     "id": "ch6-k8",
+     "chapter": "ch6",
+     "score": 0.089,
+     "start": 9245,
+     "end": 10205
+    },
+    {
+     "id": "ch7-k0",
+     "chapter": "ch7",
+     "score": 0.1068,
+     "start": 0,
+     "end": 562
+    },
+    {
+     "id": "ch7-k6",
+     "chapter": "ch7",
+     "score": 0.0976,
+     "start": 5931,
+     "end": 6928
+    },
+    {
+     "id": "ch7-k7",
+     "chapter": "ch7",
+     "score": 0.1062,
+     "start": 6930,
+     "end": 7963
+    },
+    {
+     "id": "ch7-k9",
+     "chapter": "ch7",
+     "score": 0.1233,
+     "start": 8626,
+     "end": 9422
+    },
+    {
+     "id": "ch7-k10",
+     "chapter": "ch7",
+     "score": 0.1468,
+     "start": 9424,
+     "end": 10706
+    }
+   ]
+  }
+ }
+}

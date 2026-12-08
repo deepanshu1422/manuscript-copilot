@@ -47,3 +47,11 @@ export const continuitySchema = obj({
     }),
   },
 })
+
+export const probeSchema = obj({
+  claims: { type: 'array', items: obj({ subject: str, claim: str, evidence: evidenceArr }) },
+})
+
+export const judgeSchema = obj({
+  verdicts: { type: 'array', items: obj({ id: str, verdict: { type: 'string', enum: ['supported', 'partial', 'unsupported'] }, reason: str }) },
+})

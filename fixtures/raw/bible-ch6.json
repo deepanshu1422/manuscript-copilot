@@ -1,0 +1,570 @@
+{
+  "file": "bible-ch6.json",
+  "promptSha256": "74b7a9fb545e5be3633ba621a5bf3dcfb3f8ad45976929cf71ba738e832c3d0a",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 101185,
+    "costUsd": 0.0619209,
+    "inputTokens": 6842,
+    "outputTokens": 4091
+  },
+  "output": {
+    "characters": [
+      {
+        "name": "Elizabeth Bennet",
+        "aliases": [
+          "Elizabeth",
+          "Eliza",
+          "Miss Eliza",
+          "Miss Elizabeth Bennet"
+        ],
+        "traits": [
+          {
+            "text": "Has dark eyes with a beautifully intelligent expression",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "it was rendered uncommonly intelligent by the beautiful expression of her dark eyes"
+              }
+            ]
+          },
+          {
+            "text": "Witty and playful, willing to be impertinent",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "if I do not begin by being impertinent myself, I shall soon grow afraid of him."
+              }
+            ]
+          },
+          {
+            "text": "Refuses to dance with Darcy despite pressure",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "Elizabeth was determined; nor did Sir William at all shake her purpose by his attempt at persuasion."
+              }
+            ]
+          },
+          {
+            "text": "Sings pleasingly but not capitally; unaffected",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "Her performance was pleasing, though by no means capital."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Jane Bennet",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "Elizabeth still saw superciliousness in their treatment of everybody, hardly excepting even her sister"
+              }
+            ]
+          },
+          {
+            "to": "Charlotte Lucas",
+            "kind": "friend",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "She mentioned this to her friend, Miss Lucas."
+              }
+            ]
+          },
+          {
+            "to": "Mary Bennet",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "she was eagerly succeeded at the instrument by her sister Mary"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch6",
+          "quote": "but Elizabeth still saw superciliousness in their treatment of everybody"
+        }
+      },
+      {
+        "name": "Jane Bennet",
+        "aliases": [
+          "Miss Bennet",
+          "Jane"
+        ],
+        "traits": [
+          {
+            "text": "Pleasing manners; composed, cheerful, strong feeling",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "Miss Bennet’s pleasing manners grew on the good-will of Mrs. Hurst and Miss Bingley"
+              },
+              {
+                "chapter": "ch6",
+                "quote": "Jane united with great strength of feeling, a composure of temper and an uniform cheerfulness of manner"
+              }
+            ]
+          },
+          {
+            "text": "Is falling in love with Bingley",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "Jane was yielding to the preference which she had begun to entertain for him from the first"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Charles Bingley",
+            "kind": "admired by / mutual attraction",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "it was generally evident, whenever they met, that he did admire her"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch6",
+          "quote": "Miss Bennet’s pleasing manners grew on the good-will of Mrs. Hurst and Miss Bingley"
+        }
+      },
+      {
+        "name": "Charlotte Lucas",
+        "aliases": [
+          "Miss Lucas",
+          "Charlotte"
+        ],
+        "traits": [
+          {
+            "text": "Pragmatic about marriage; believes in showing affection and that happiness is chance",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "Happiness in marriage is entirely a matter of chance."
+              }
+            ]
+          },
+          {
+            "text": "Teases Elizabeth into playing and into speaking to Darcy",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "Miss Lucas defied her friend to mention such a subject to him"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Elizabeth Bennet",
+            "kind": "friend",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "She mentioned this to her friend, Miss Lucas."
+              }
+            ]
+          },
+          {
+            "to": "Sir William Lucas",
+            "kind": "family (Sir William's house; same surname)",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "It was at Sir William Lucas’s, where a large party were assembled."
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch6",
+          "quote": "She mentioned this to her friend, Miss Lucas."
+        }
+      },
+      {
+        "name": "Mr. Darcy",
+        "aliases": [
+          "Darcy"
+        ],
+        "traits": [
+          {
+            "text": "Initially thought Elizabeth not pretty, now increasingly drawn to her",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "Mr. Darcy had at first scarcely allowed her to be pretty"
+              }
+            ]
+          },
+          {
+            "text": "Disdains dancing and society; satirical",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "every savage can dance."
+              }
+            ]
+          },
+          {
+            "text": "Owns a house in town",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "“You have a house in town, I conclude?”"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Charles Bingley",
+            "kind": "friend",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "she was herself becoming an object of some interest in the eyes of his friend"
+              }
+            ]
+          },
+          {
+            "to": "Caroline Bingley",
+            "kind": "acquaintance who teases him about Elizabeth",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "when thus accosted by Miss Bingley"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch6",
+          "quote": "Mr. Darcy had at first scarcely allowed her to be pretty"
+        }
+      },
+      {
+        "name": "Charles Bingley",
+        "aliases": [
+          "Mr. Bingley",
+          "Bingley"
+        ],
+        "traits": [
+          {
+            "text": "Admires Jane",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "Bingley likes your sister undoubtedly"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Miss Bingley",
+            "kind": "brother",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "from the influence of their brother’s admiration"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch6",
+          "quote": "Occupied in observing Mr. Bingley’s attention to her sister"
+        }
+      },
+      {
+        "name": "Miss Bingley",
+        "aliases": [
+          "Caroline Bingley"
+        ],
+        "traits": [
+          {
+            "text": "Supercilious toward others; mocks local society",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "The insipidity, and yet the noise--the nothingness, and yet the self-importance, of all these people!"
+              }
+            ]
+          },
+          {
+            "text": "Teases Darcy about marrying Elizabeth",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "and pray when am I to wish you joy?"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mrs. Hurst",
+            "kind": "sister (implied by 'their brother')",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "from the influence of their brother’s admiration"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch6",
+          "quote": "grew on the good-will of Mrs. Hurst and Miss Bingley"
+        }
+      },
+      {
+        "name": "Mrs. Hurst",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Took a liking to Jane",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "a wish of being better acquainted with them was expressed towards the two eldest"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch6",
+          "quote": "grew on the good-will of Mrs. Hurst and Miss Bingley"
+        }
+      },
+      {
+        "name": "Sir William Lucas",
+        "aliases": [
+          "Sir William"
+        ],
+        "traits": [
+          {
+            "text": "Gallant, fond of dancing and superior society",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "I had once some thoughts of fixing in town myself, for I am fond of superior society"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Lady Lucas",
+            "kind": "husband",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "the air of London would agree with Lady Lucas"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch6",
+          "quote": "It was at Sir William Lucas’s, where a large party were assembled."
+        }
+      },
+      {
+        "name": "Mary Bennet",
+        "aliases": [
+          "Mary"
+        ],
+        "traits": [
+          {
+            "text": "The only plain sister; pedantic, vain, eager to display",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "in consequence of being the only plain one in the family, worked hard for knowledge and accomplishments"
+              }
+            ]
+          },
+          {
+            "text": "Lacks genius or taste",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "Mary had neither genius nor taste"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch6",
+          "quote": "she was eagerly succeeded at the instrument by her sister Mary"
+        }
+      },
+      {
+        "name": "Colonel Forster",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Elizabeth teased him to give a ball at Meryton",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "when I was teasing Colonel Forster to give us a ball at Meryton?"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch6",
+          "quote": "by listening to my conversation with Colonel Forster?"
+        }
+      },
+      {
+        "name": "Lady Lucas",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Mentioned as possibly unsuited to London air",
+            "evidence": [
+              {
+                "chapter": "ch6",
+                "quote": "the air of London would agree with Lady Lucas"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch6",
+          "quote": "the air of London would agree with Lady Lucas"
+        }
+      }
+    ],
+    "places": [
+      {
+        "name": "Netherfield",
+        "description": "The Bingleys' residence, whose ladies were visited by those of Longbourn.",
+        "evidence": [
+          {
+            "chapter": "ch6",
+            "quote": "The ladies of Longbourn soon waited on those of Netherfield."
+          }
+        ]
+      },
+      {
+        "name": "Longbourn",
+        "description": "The Bennet family's home.",
+        "evidence": [
+          {
+            "chapter": "ch6",
+            "quote": "The ladies of Longbourn soon waited on those of Netherfield."
+          }
+        ]
+      },
+      {
+        "name": "Meryton",
+        "description": "Town where the ball and dancing took place; Elizabeth hopes for another ball there.",
+        "evidence": [
+          {
+            "chapter": "ch6",
+            "quote": "You saw me dance at Meryton, I believe, sir."
+          }
+        ]
+      },
+      {
+        "name": "Pemberley",
+        "description": "Darcy's estate, mentioned by Miss Bingley.",
+        "evidence": [
+          {
+            "chapter": "ch6",
+            "quote": "she will be always at Pemberley with you."
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "order": 1,
+        "summary": "The Longbourn ladies visit Netherfield; the Bingley sisters show favour to Jane and Elizabeth distrusts them.",
+        "when": "soon after the previous chapters",
+        "evidence": [
+          {
+            "chapter": "ch6",
+            "quote": "The visit was returned in due form."
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "summary": "Elizabeth and Charlotte debate whether Jane should show more affection to Bingley.",
+        "when": "unspecified",
+        "evidence": [
+          {
+            "chapter": "ch6",
+            "quote": "In nine cases out of ten, a woman had better show more affection than she feels."
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "summary": "Darcy begins to admire Elizabeth and listens to her conversation.",
+        "when": "unspecified",
+        "evidence": [
+          {
+            "chapter": "ch6",
+            "quote": "He began to wish to know more of her"
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "summary": "At Sir William Lucas's party, Elizabeth sings, then Mary performs.",
+        "when": "at the party",
+        "evidence": [
+          {
+            "chapter": "ch6",
+            "quote": "“Very well; if it must be so, it must.”"
+          }
+        ]
+      },
+      {
+        "order": 5,
+        "summary": "Sir William tries to pair Elizabeth with Darcy; she refuses.",
+        "when": "during the party",
+        "evidence": [
+          {
+            "chapter": "ch6",
+            "quote": "I have not the least intention of dancing."
+          }
+        ]
+      },
+      {
+        "order": 6,
+        "summary": "Miss Bingley teases Darcy; he admits he admires Elizabeth's eyes.",
+        "when": "after Elizabeth turns away",
+        "evidence": [
+          {
+            "chapter": "ch6",
+            "quote": "“Miss Elizabeth Bennet.”"
+          }
+        ]
+      }
+    ]
+  }
+}

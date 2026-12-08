@@ -41,7 +41,10 @@ export function verifyEvidence(ev: Evidence, texts: Map<string, string>, opts: V
 function mentionsEntity(text: string, names: string[]): boolean {
   const toks = new Set(tokenize(text).map((t) => t.t))
   return names.some((n) => {
-    const nt = tokenize(n).map((t) => t.t).filter((t) => !['mr', 'mrs', 'miss', 'sir', 'lady', 'the', 'of'].includes(t))
+    // only proper-noun words count ("Mr. Bennet" -> bennet; "his lady" -> nothing)
+    const nt = (n.match(/\p{Lu}[\p{L}’']*/gu) ?? [])
+      .map((w) => w.toLowerCase().replace(/[’'].*$/, ''))
+      .filter((t) => !['mr', 'mrs', 'miss', 'sir', 'lady', 'the', 'of', 'my', 'colonel'].includes(t))
     return nt.length > 0 && nt.some((t) => toks.has(t))
   })
 }

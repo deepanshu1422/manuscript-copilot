@@ -1,0 +1,306 @@
+{
+  "file": "judge-1.json",
+  "promptSha256": "016a4e0d9181c3155150df27b9cf3e686e1f4de0c090bbc176dd106344113c77",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 13884,
+    "costUsd": 0.030282000000000003,
+    "inputTokens": 3669,
+    "outputTokens": 1561
+  },
+  "items": [
+    {
+      "id": "J1",
+      "key": "trait|ch1|Mr. Bennet: Favours Lizzy over his other daughters"
+    },
+    {
+      "id": "J2",
+      "key": "trait|ch1|Mrs. Bennet: Mother of five grown-up daughters"
+    },
+    {
+      "id": "J3",
+      "key": "trait|ch3|Mr. Darcy: Has a large estate in Derbyshire"
+    },
+    {
+      "id": "J4",
+      "key": "trait|ch4|Jane Bennet: Danced a second time with Bingley"
+    },
+    {
+      "id": "J5",
+      "key": "trait|ch4|Caroline Bingley: Fine lady, proud and conceited, educated in a private seminary in town"
+    },
+    {
+      "id": "J6",
+      "key": "relationship|ch4|Caroline Bingley -> Mrs. Hurst: sister"
+    },
+    {
+      "id": "J7",
+      "key": "trait|ch5|Mrs. Bennet: Dislikes Darcy, repeating gossip about his pride"
+    },
+    {
+      "id": "J8",
+      "key": "relationship|ch5|Mrs. Bennet -> Elizabeth Bennet: mother"
+    },
+    {
+      "id": "J9",
+      "key": "relationship|ch5|Mrs. Bennet -> Jane Bennet: mother"
+    },
+    {
+      "id": "J10",
+      "key": "trait|ch5|Charles Bingley: Declared the eldest Miss Bennet the prettiest woman in the room"
+    },
+    {
+      "id": "J11",
+      "key": "relationship|ch5|Charles Bingley -> Mr. Darcy: friend"
+    },
+    {
+      "id": "J12",
+      "key": "trait|ch5|Mr. Darcy: Young, fine, with family and fortune"
+    },
+    {
+      "id": "J13",
+      "key": "trait|ch6|Elizabeth Bennet: Has dark eyes with a beautifully intelligent expression"
+    },
+    {
+      "id": "J14",
+      "key": "trait|ch6|Elizabeth Bennet: Sings pleasingly but not capitally; unaffected"
+    },
+    {
+      "id": "J15",
+      "key": "relationship|ch6|Elizabeth Bennet -> Charlotte Lucas: friend"
+    },
+    {
+      "id": "J16",
+      "key": "relationship|ch6|Charles Bingley -> Caroline Bingley: brother"
+    },
+    {
+      "id": "J17",
+      "key": "relationship|ch6|Caroline Bingley -> Mrs. Hurst: sister (implied by 'their brother')"
+    },
+    {
+      "id": "J18",
+      "key": "relationship|ch7|Mr. Bennet -> Elizabeth Bennet: father"
+    },
+    {
+      "id": "J19",
+      "key": "relationship|ch7|Mrs. Hurst -> Mr. Hurst: wife"
+    },
+    {
+      "id": "J20",
+      "key": "trait|ch7|Mr. Jones: Apothecary who attends Jane"
+    },
+    {
+      "id": "J21",
+      "key": "trait|ch1|Elizabeth Bennet: Quicker than her sisters, per Mr. Bennet"
+    },
+    {
+      "id": "J22",
+      "key": "trait|ch4|Elizabeth Bennet: Quick of observation, less pliant of temper than her sister"
+    },
+    {
+      "id": "J23",
+      "key": "trait|ch6|Elizabeth Bennet: Witty and playful, willing to be impertinent"
+    },
+    {
+      "id": "J24",
+      "key": "trait|ch8|Elizabeth Bennet: Denies being a great reader"
+    },
+    {
+      "id": "J25",
+      "key": "relationship|ch3|Elizabeth Bennet -> Jane Bennet: sister"
+    },
+    {
+      "id": "J26",
+      "key": "relationship|ch7|Elizabeth Bennet -> Mary Bennet: sister"
+    },
+    {
+      "id": "J27",
+      "key": "trait|ch1|Charles Bingley: Delighted with Netherfield and agreed with Mr. Morris immediately"
+    },
+    {
+      "id": "J28",
+      "key": "trait|ch4|Charles Bingley: Sensible, good-humoured, lively, handsome with pleasing manners"
+    },
+    {
+      "id": "J29",
+      "key": "trait|ch7|Charles Bingley: Has a large fortune"
+    },
+    {
+      "id": "J30",
+      "key": "relationship|ch1|Charles Bingley -> Mr. Morris: business dealing (took Netherfield through him)"
+    },
+    {
+      "id": "J31",
+      "key": "relationship|ch4|Charles Bingley -> Mr. Darcy: close friend"
+    },
+    {
+      "id": "J32",
+      "key": "trait|ch1|Jane Bennet: Considered more handsome than Lizzy by Mrs. Bennet"
+    }
+  ],
+  "output": {
+    "verdicts": [
+      {
+        "id": "J1",
+        "verdict": "partial",
+        "reason": "Quote shows a good word for Lizzy, implying favour, but not explicit comparison with other daughters."
+      },
+      {
+        "id": "J2",
+        "verdict": "supported",
+        "reason": "Quote states a woman has five grown-up daughters; Mrs. Bennet is speaking of herself in context."
+      },
+      {
+        "id": "J3",
+        "verdict": "supported",
+        "reason": "Quote directly mentions his large estate in Derbyshire."
+      },
+      {
+        "id": "J4",
+        "verdict": "supported",
+        "reason": "Jane states Bingley asked her to dance a second time."
+      },
+      {
+        "id": "J5",
+        "verdict": "partial",
+        "reason": "Quote gives only proud and conceited; seminary education not shown."
+      },
+      {
+        "id": "J6",
+        "verdict": "partial",
+        "reason": "Quote implies Caroline is Mrs. Hurst's sister, though 'her sister' inference depends on context."
+      },
+      {
+        "id": "J7",
+        "verdict": "partial",
+        "reason": "Shows she calls him disagreeable; gossip about pride and repetition not shown."
+      },
+      {
+        "id": "J8",
+        "verdict": "supported",
+        "reason": "'said her mother' to Lizzy directly shows Mrs. Bennet is Elizabeth's mother."
+      },
+      {
+        "id": "J9",
+        "verdict": "partial",
+        "reason": "Jane addresses 'ma'am', implying mother, but relationship not explicit."
+      },
+      {
+        "id": "J10",
+        "verdict": "partial",
+        "reason": "Quote shows eldest Miss Bennet named as prettiest; speaker and 'in the room' not shown."
+      },
+      {
+        "id": "J11",
+        "verdict": "supported",
+        "reason": "'his friend' directly identifies Bingley as Darcy's friend."
+      },
+      {
+        "id": "J12",
+        "verdict": "supported",
+        "reason": "Quote states young man with family, fortune, everything in his favour."
+      },
+      {
+        "id": "J13",
+        "verdict": "supported",
+        "reason": "Quote mentions beautiful expression of her dark eyes making face intelligent."
+      },
+      {
+        "id": "J14",
+        "verdict": "partial",
+        "reason": "Pleasing but not capital supported; 'unaffected' not in the quote."
+      },
+      {
+        "id": "J15",
+        "verdict": "supported",
+        "reason": "Quote calls Miss Lucas her friend; Elizabeth is the subject by context."
+      },
+      {
+        "id": "J16",
+        "verdict": "partial",
+        "reason": "'their brother' implies sibling relation, but names not shown."
+      },
+      {
+        "id": "J17",
+        "verdict": "partial",
+        "reason": "'their brother' implies sisters but doesn't name Caroline and Mrs. Hurst."
+      },
+      {
+        "id": "J18",
+        "verdict": "supported",
+        "reason": "'said her father' to Lizzy shows Mr. Bennet is her father."
+      },
+      {
+        "id": "J19",
+        "verdict": "unsupported",
+        "reason": "Quote doesn't state Mrs. Hurst is Mr. Hurst's wife."
+      },
+      {
+        "id": "J20",
+        "verdict": "partial",
+        "reason": "Apothecary attends patient, but name Mr. Jones and Jane not in quote."
+      },
+      {
+        "id": "J21",
+        "verdict": "supported",
+        "reason": "Quote states Lizzy has more quickness than her sisters."
+      },
+      {
+        "id": "J22",
+        "verdict": "supported",
+        "reason": "Quote states more quickness of observation and less pliancy than her sister."
+      },
+      {
+        "id": "J23",
+        "verdict": "partial",
+        "reason": "Willingness to be impertinent shown; witty and playful not directly."
+      },
+      {
+        "id": "J24",
+        "verdict": "supported",
+        "reason": "Quote directly denies being a great reader."
+      },
+      {
+        "id": "J25",
+        "verdict": "partial",
+        "reason": "Quote shows closeness to Jane but doesn't state sisterhood."
+      },
+      {
+        "id": "J26",
+        "verdict": "unsupported",
+        "reason": "Quote shows Mary speaking; no sibling relationship stated."
+      },
+      {
+        "id": "J27",
+        "verdict": "supported",
+        "reason": "Quote states delight and immediate agreement with Mr. Morris."
+      },
+      {
+        "id": "J28",
+        "verdict": "partial",
+        "reason": "Sensible, good-humoured, lively, happy manners shown; handsome not in quote."
+      },
+      {
+        "id": "J29",
+        "verdict": "supported",
+        "reason": "Quote refers to Mr. Bingley's large fortune."
+      },
+      {
+        "id": "J30",
+        "verdict": "partial",
+        "reason": "Agreement with Mr. Morris shown; taking Netherfield through him is inferred."
+      },
+      {
+        "id": "J31",
+        "verdict": "supported",
+        "reason": "Quote states a very steady friendship between him and Darcy."
+      },
+      {
+        "id": "J32",
+        "verdict": "supported",
+        "reason": "Quote has Jane called more handsome than Lizzy; Mrs. Bennet's speaking plausible but inferred."
+      }
+    ]
+  }
+}

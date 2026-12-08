@@ -1,0 +1,140 @@
+{
+  "file": "storyboard-ch3.json",
+  "promptSha256": "77d3de702b90ac69e4bbb9dacc9bbfaac080f9293ec71edd565094a9c123eb4f",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 59075,
+    "costUsd": 0.029489100000000004,
+    "inputTokens": 4828,
+    "outputTokens": 1350
+  },
+  "output": {
+    "beats": [
+      {
+        "title": "Interrogating Mr. Bennet",
+        "who": [
+          "Mrs. Bennet",
+          "Mr. Bennet",
+          "the five Bennet daughters",
+          "Lady Lucas"
+        ],
+        "where": "The Bennet household, Longbourn",
+        "what": "Mrs. Bennet and her daughters question Mr. Bennet about Mr. Bingley without success, so they accept Lady Lucas's favourable report instead.",
+        "mood": "Eager, curious",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "They attacked him in various ways, with barefaced questions, ingenious suppositions, and distant surmises; but he eluded the skill of them all"
+          },
+          {
+            "chapter": "ch3",
+            "quote": "he was quite young, wonderfully handsome, extremely agreeable"
+          }
+        ]
+      },
+      {
+        "title": "Watching from the Upper Window",
+        "who": [
+          "Mr. Bingley",
+          "Mr. Bennet",
+          "the Bennet ladies"
+        ],
+        "where": "Mr. Bennet's library and an upper window at Longbourn",
+        "what": "Mr. Bingley visits Mr. Bennet in his library for ten minutes while the ladies glimpse him from an upper window.",
+        "mood": "Curious, teasing",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "he wore a blue coat and rode a black horse"
+          },
+          {
+            "chapter": "ch3",
+            "quote": "sat about ten minutes with him in his library"
+          }
+        ]
+      },
+      {
+        "title": "The Netherfield Party Arrives",
+        "who": [
+          "Mr. Bingley",
+          "Mr. Hurst",
+          "Mr. Darcy",
+          "Bingley's two sisters",
+          "assembly guests"
+        ],
+        "where": "The assembly-room",
+        "what": "Bingley's party of five enters the assembly, and Mr. Darcy draws the room's attention before his manners turn opinion against him.",
+        "mood": "Buzzing, then chilly",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "it consisted of only five altogether: Mr. Bingley, his two sisters, the husband of the eldest, and another young man"
+          },
+          {
+            "chapter": "ch3",
+            "quote": "he was discovered to be proud, to be above his company, and above being pleased"
+          }
+        ]
+      },
+      {
+        "title": "Darcy Refuses to Dance",
+        "who": [
+          "Mr. Darcy",
+          "Mr. Bingley",
+          "Elizabeth Bennet"
+        ],
+        "where": "The assembly-room, near where Elizabeth sits",
+        "what": "Bingley urges Darcy to dance, and Darcy coldly calls Elizabeth tolerable but not handsome enough to tempt him, within her hearing.",
+        "mood": "Cold, stinging",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "She is tolerable: but not handsome enough to tempt me"
+          },
+          {
+            "chapter": "ch3",
+            "quote": "Come, Darcy,” said he, “I must have you dance."
+          }
+        ]
+      },
+      {
+        "title": "Elizabeth Laughs It Off",
+        "who": [
+          "Elizabeth Bennet",
+          "her friends"
+        ],
+        "where": "The assembly-room",
+        "what": "Elizabeth, left with unfriendly feelings toward Darcy, tells the story with great spirit among her friends.",
+        "mood": "Playful, wry",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "She told the story, however, with great spirit among her friends"
+          }
+        ]
+      },
+      {
+        "title": "Mrs. Bennet Reports the Ball",
+        "who": [
+          "Mrs. Bennet",
+          "Mr. Bennet",
+          "the Bennet daughters"
+        ],
+        "where": "Longbourn, where Mr. Bennet waits up with his book",
+        "what": "The family returns home, and Mrs. Bennet tells Mr. Bennet about Bingley's attention to Jane and her resentment of Darcy's rudeness while he impatiently interrupts her.",
+        "mood": "Gushing, indignant",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "They found Mr. Bennet still up."
+          },
+          {
+            "chapter": "ch3",
+            "quote": "He is a most disagreeable, horrid man, not at all worth pleasing."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "file": "storyboard-ch5.json",
+  "promptSha256": "c7a5ea484ac974009172cce992d7bd638a6fe9680dd58323400e93f8a3a7cdb6",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 12732,
+    "costUsd": 0.0222571,
+    "inputTokens": 3460,
+    "outputTokens": 1174
+  },
+  "output": {
+    "beats": [
+      {
+        "title": "The Knighted Neighbours at Lucas Lodge",
+        "who": [
+          "Sir William Lucas",
+          "Lady Lucas",
+          "Charlotte Lucas"
+        ],
+        "where": "Lucas Lodge, about a mile from Meryton",
+        "what": "The narrator introduces the Lucas family, who left trade in Meryton for a house called Lucas Lodge after Sir William was knighted.",
+        "mood": "Genial, gently satirical",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "he had removed with his family to a house about a mile from Meryton, denominated from that period Lucas Lodge"
+          },
+          {
+            "chapter": "ch5",
+            "quote": "The eldest of them, a sensible, intelligent young woman, about twenty-seven, was Elizabeth’s intimate friend."
+          }
+        ]
+      },
+      {
+        "title": "Post-Ball Gossip at Longbourn",
+        "who": [
+          "Mrs. Bennet",
+          "Charlotte Lucas",
+          "Jane",
+          "Elizabeth"
+        ],
+        "where": "Longbourn, the morning after the assembly",
+        "what": "The Lucas girls visit Longbourn, and Charlotte relays the remark she overheard Mr. Bingley make about Jane to Mr. Robinson.",
+        "mood": "Eager, chatty",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "the morning after the assembly brought the former to Longbourn to hear and to communicate"
+          },
+          {
+            "chapter": "ch5",
+            "quote": "Oh, the eldest Miss Bennet, beyond a doubt: there cannot be two opinions on that point."
+          }
+        ]
+      },
+      {
+        "title": "Dismissing Mr. Darcy",
+        "who": [
+          "Mrs. Bennet",
+          "Jane",
+          "Charlotte Lucas",
+          "Elizabeth"
+        ],
+        "where": "Longbourn",
+        "what": "Mrs. Bennet condemns Darcy as proud and silent, Jane gently defends him, and Elizabeth promises never to dance with him.",
+        "mood": "Indignant, wry",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "he sat close to her for half an hour without once opening his lips"
+          },
+          {
+            "chapter": "ch5",
+            "quote": "I believe, ma’am, I may safely promise you never to dance with him."
+          }
+        ]
+      },
+      {
+        "title": "Debating Pride",
+        "who": [
+          "Charlotte Lucas",
+          "Elizabeth",
+          "Mary"
+        ],
+        "where": "Longbourn",
+        "what": "Charlotte excuses Darcy's pride, Elizabeth says she could forgive it if he had not mortified hers, and Mary lectures on pride and vanity.",
+        "mood": "Thoughtful, slightly pompous",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "I could easily forgive his pride, if he had not mortified mine."
+          },
+          {
+            "chapter": "ch5",
+            "quote": "Vanity and pride are different things, though the words are often used synonymously."
+          }
+        ]
+      },
+      {
+        "title": "The Young Lucas and His Bottle",
+        "who": [
+          "Mrs. Bennet",
+          "a young Lucas"
+        ],
+        "where": "Longbourn",
+        "what": "A young Lucas boasts what he would do with Darcy's wealth, and Mrs. Bennet says she would take away his bottle, an argument that lasts until the visit ends.",
+        "mood": "Playful, bantering",
+        "evidence": [
+          {
+            "chapter": "ch5",
+            "quote": "I would keep a pack of foxhounds, and drink a bottle of wine every day."
+          },
+          {
+            "chapter": "ch5",
+            "quote": "the argument ended only with the visit"
+          }
+        ]
+      }
+    ]
+  }
+}

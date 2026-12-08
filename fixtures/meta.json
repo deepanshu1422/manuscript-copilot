@@ -1,0 +1,13 @@
+{
+ "generatedAt": "2026-12-08T12:10:06.723Z",
+ "llmCalls": 34,
+ "provider": "claude-cli",
+ "models": [
+  "claude-sonnet-5-5"
+ ],
+ "totalCostUsd": 1.444,
+ "totalInputTokens": 273946,
+ "totalOutputTokens": 59543,
+ "medianLatencyMs": 13011,
+ "retriever": "tfidf-cosine"
+}

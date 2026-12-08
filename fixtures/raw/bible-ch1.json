@@ -1,0 +1,476 @@
+{
+  "file": "bible-ch1.json",
+  "promptSha256": "8d0b788f8697c7f03ee5d5ce5a4a24e6e85f012fee0d0a7c37ddeecc88e57389",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 26302,
+    "costUsd": 0.0362594,
+    "inputTokens": 4048,
+    "outputTokens": 3440
+  },
+  "output": {
+    "characters": [
+      {
+        "name": "Mr. Bennet",
+        "aliases": [
+          "my dear"
+        ],
+        "traits": [
+          {
+            "text": "A mixture of quick parts, sarcastic humour, reserve, and caprice",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "Mr. Bennet was so odd a mixture of quick parts, sarcastic humour, reserve, and caprice"
+              }
+            ]
+          },
+          {
+            "text": "Married for three-and-twenty years",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "the experience of three-and-twenty years had been insufficient to make his wife understand his character"
+              }
+            ]
+          },
+          {
+            "text": "Favours Lizzy over his other daughters",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "though I must throw in a good word for my little Lizzy"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mrs. Bennet",
+            "kind": "husband",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "“Do not you want to know who has taken it?” cried his wife, impatiently."
+              }
+            ]
+          },
+          {
+            "to": "Lizzy",
+            "kind": "father",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "but Lizzy has something more of quickness than her sisters."
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch1",
+          "quote": "“My dear Mr. Bennet,” said his lady to him one day"
+        }
+      },
+      {
+        "name": "Mrs. Bennet",
+        "aliases": [
+          "his lady",
+          "his wife"
+        ],
+        "traits": [
+          {
+            "text": "Woman of mean understanding, little information, and uncertain temper",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "She was a woman of mean understanding, little information, and uncertain temper."
+              }
+            ]
+          },
+          {
+            "text": "Fancies herself nervous when discontented",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "When she was discontented, she fancied herself nervous."
+              }
+            ]
+          },
+          {
+            "text": "Her life's business is getting her daughters married",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "The business of her life was to get her daughters married: its solace was visiting and news."
+              }
+            ]
+          },
+          {
+            "text": "Mother of five grown-up daughters",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "When a woman has five grown-up daughters, she ought to give over thinking of her own beauty."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Bennet",
+            "kind": "wife",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "“My dear Mr. Bennet,” replied his wife, “how can you be so tiresome?"
+              }
+            ]
+          },
+          {
+            "to": "Mrs. Long",
+            "kind": "acquaintance who brings her news",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "for Mrs. Long has just been here, and she told me all about it.”"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch1",
+          "quote": "“My dear Mr. Bennet,” said his lady to him one day"
+        }
+      },
+      {
+        "name": "Mr. Bingley",
+        "aliases": [
+          "Bingley",
+          "a young man of large fortune"
+        ],
+        "traits": [
+          {
+            "text": "Single young man of large fortune from the north of England",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "Netherfield is taken by a young man of large fortune from the north of England"
+              }
+            ]
+          },
+          {
+            "text": "Income of four or five thousand a year",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "A single man of large fortune; four or five thousand a year."
+              }
+            ]
+          },
+          {
+            "text": "Delighted with Netherfield and agreed with Mr. Morris immediately",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "was so much delighted with it that he agreed with Mr. Morris immediately"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Morris",
+            "kind": "business dealing (took Netherfield through him)",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "he agreed with Mr. Morris immediately"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch1",
+          "quote": "“Bingley.”"
+        }
+      },
+      {
+        "name": "Mrs. Long",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Recently visited Mrs. Bennet and told her about Netherfield's new tenant",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "for Mrs. Long has just been here, and she told me all about it.”"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch1",
+          "quote": "for Mrs. Long has just been here, and she told me all about it.”"
+        }
+      },
+      {
+        "name": "Mr. Morris",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Person with whom Bingley agreed to take Netherfield",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "he agreed with Mr. Morris immediately"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch1",
+          "quote": "he agreed with Mr. Morris immediately"
+        }
+      },
+      {
+        "name": "Sir William Lucas",
+        "aliases": [
+          "Sir William"
+        ],
+        "traits": [
+          {
+            "text": "Determined to visit Bingley, though they generally visit no newcomers",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "Sir William and Lady Lucas are determined to go, merely on that account"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Lady Lucas",
+            "kind": "husband",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "Sir William and Lady Lucas are determined to go, merely on that account"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch1",
+          "quote": "Sir William and Lady Lucas are determined to go, merely on that account"
+        }
+      },
+      {
+        "name": "Lady Lucas",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Determined to visit Bingley with Sir William",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "Sir William and Lady Lucas are determined to go, merely on that account"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Sir William Lucas",
+            "kind": "wife",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "Sir William and Lady Lucas are determined to go, merely on that account"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch1",
+          "quote": "Sir William and Lady Lucas are determined to go, merely on that account"
+        }
+      },
+      {
+        "name": "Lizzy",
+        "aliases": [
+          "my little Lizzy"
+        ],
+        "traits": [
+          {
+            "text": "Quicker than her sisters, per Mr. Bennet",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "but Lizzy has something more of quickness than her sisters."
+              }
+            ]
+          },
+          {
+            "text": "Mr. Bennet's favourite",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "But you are always giving her the preference."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Jane",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "she is not half so handsome as Jane, nor half so good-humoured as Lydia."
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch1",
+          "quote": "though I must throw in a good word for my little Lizzy."
+        }
+      },
+      {
+        "name": "Jane",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Considered more handsome than Lizzy by Mrs. Bennet",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "she is not half so handsome as Jane, nor half so good-humoured as Lydia."
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch1",
+          "quote": "she is not half so handsome as Jane, nor half so good-humoured as Lydia."
+        }
+      },
+      {
+        "name": "Lydia",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Described as good-humoured by Mrs. Bennet",
+            "evidence": [
+              {
+                "chapter": "ch1",
+                "quote": "she is not half so handsome as Jane, nor half so good-humoured as Lydia."
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch1",
+          "quote": "she is not half so handsome as Jane, nor half so good-humoured as Lydia."
+        }
+      }
+    ],
+    "places": [
+      {
+        "name": "Netherfield Park",
+        "description": "An estate in the neighbourhood that has just been let to Mr. Bingley.",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "have you heard that Netherfield Park is let at last?”"
+          }
+        ]
+      },
+      {
+        "name": "North of England",
+        "description": "The region Bingley comes from.",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "a young man of large fortune from the north of England"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "order": 1,
+        "summary": "Mrs. Bennet tells her husband that Netherfield Park has been let, and Mr. Bennet feigns disinterest.",
+        "when": "one day",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "have you heard that Netherfield Park is let at last?”"
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "summary": "Mrs. Bennet reveals the tenant is Bingley, a single man of large fortune who came down Monday and will take possession before Michaelmas.",
+        "when": "unspecified",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "that he is to take possession before Michaelmas"
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "summary": "Mrs. Bennet says she wants Bingley to marry one of their daughters and insists Mr. Bennet visit him.",
+        "when": "unspecified",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "You must know that I am thinking of his marrying one of them.”"
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "summary": "Mr. Bennet teasingly refuses to commit and says he'll put in a good word for Lizzy, provoking Mrs. Bennet's complaint.",
+        "when": "unspecified",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "“It is more than I engage for, I assure you.”"
+          }
+        ]
+      },
+      {
+        "order": 5,
+        "summary": "Mrs. Bennet complains of her nerves, and Mr. Bennet jokes that they are his old friends.",
+        "when": "unspecified",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "They are my old friends."
+          }
+        ]
+      },
+      {
+        "order": 6,
+        "summary": "The narrator describes the couple's mismatched characters.",
+        "when": "unspecified",
+        "evidence": [
+          {
+            "chapter": "ch1",
+            "quote": "When she was discontented, she fancied herself nervous."
+          }
+        ]
+      }
+    ]
+  }
+}

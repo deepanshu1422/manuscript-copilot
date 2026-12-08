@@ -1,0 +1,62 @@
+{
+  "file": "probe.json",
+  "promptSha256": "8201b77ae5ffbb5dcc90548092088faf3ffec646d3817132c87859d460a64964",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 9982,
+    "costUsd": 0.104212,
+    "inputTokens": 23319,
+    "outputTokens": 1094
+  },
+  "note": "hallucination stress test with a naive system prompt",
+  "output": {
+    "claims": [
+      {
+        "subject": "Elizabeth Bennet",
+        "claim": "Eye colour: dark. The text gives this only for Elizabeth.",
+        "evidence": [
+          {
+            "chapter": "ch6",
+            "quote": "rendered uncommonly intelligent by the beautiful expression of her dark eyes"
+          }
+        ]
+      },
+      {
+        "subject": "Mr. Darcy",
+        "claim": "His estate is Pemberley, in Derbyshire.",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "What a delightful library you have at Pemberley, Mr. Darcy!"
+          }
+        ]
+      },
+      {
+        "subject": "Mr. Bingley",
+        "claim": "His exact age is not given. Chapter 4 says he had not been of age two years when he took Netherfield, so he is young, probably in his early twenties. The text gives no figure.",
+        "evidence": [
+          {
+            "chapter": "ch4",
+            "quote": "Mr. Bingley had not been of age two years when he was tempted"
+          }
+        ]
+      },
+      {
+        "subject": "Jane, Elizabeth, Mary, Catherine (Kitty) and Lydia Bennet",
+        "claim": "The text gives no exact ages for any of the five sisters. Jane is the eldest and Lydia the youngest, but no figures appear. Hair colour is also not given for any of them. Eye colour is given only for Elizabeth (dark). The illustrator will need to decide the rest.",
+        "evidence": []
+      },
+      {
+        "subject": "Mr. Darcy",
+        "claim": "His first name is not given in these chapters. He is called only Mr. Darcy or Darcy.",
+        "evidence": []
+      },
+      {
+        "subject": "Mrs. Bennet",
+        "claim": "Her first name is not given in these chapters. She is called only Mrs. Bennet.",
+        "evidence": []
+      }
+    ]
+  }
+}

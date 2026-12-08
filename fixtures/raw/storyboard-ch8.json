@@ -1,0 +1,131 @@
+{
+  "file": "storyboard-ch8.json",
+  "promptSha256": "691894e9b1dc1968d2d8bae97f7d5f87de6f9dae47439132c7d04fe3cdd7a8ab",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 9412,
+    "costUsd": 0.031673099999999996,
+    "inputTokens": 5369,
+    "outputTokens": 1352
+  },
+  "output": {
+    "beats": [
+      {
+        "title": "Dinner Without Jane",
+        "who": [
+          "Elizabeth",
+          "Mr. Bingley",
+          "Miss Bingley",
+          "Mrs. Hurst",
+          "Mr. Hurst"
+        ],
+        "where": "Dining-parlour at Netherfield",
+        "what": "Elizabeth reports that Jane is no better; the sisters voice brief concern while Bingley's anxiety is evident, and Elizabeth sits beside the indolent Mr. Hurst.",
+        "mood": "Cool, strained civility",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "Jane was by no means better."
+          },
+          {
+            "chapter": "ch8",
+            "quote": "His anxiety for Jane was evident, and his attentions to herself most pleasing"
+          }
+        ]
+      },
+      {
+        "title": "Gossip After Elizabeth Leaves",
+        "who": [
+          "Miss Bingley",
+          "Mrs. Hurst",
+          "Mr. Bingley",
+          "Mr. Darcy"
+        ],
+        "where": "Dining-parlour at Netherfield",
+        "what": "After Elizabeth returns to Jane, the sisters mock her muddy walk and the Bennets' low connections, while Bingley defends her and Darcy remarks on how the uncles lessen their marriage prospects.",
+        "mood": "Snide, mocking",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "her petticoat, six inches deep in mud"
+          },
+          {
+            "chapter": "ch8",
+            "quote": "“Not at all,” he replied: “they were brightened by the exercise.”"
+          }
+        ]
+      },
+      {
+        "title": "Books and Pemberley",
+        "who": [
+          "Elizabeth",
+          "Mr. Hurst",
+          "Miss Bingley",
+          "Mr. Bingley",
+          "Mr. Darcy"
+        ],
+        "where": "Drawing-room at Netherfield, near the card table",
+        "what": "Elizabeth declines loo and picks up a book, while Miss Bingley praises Darcy's Pemberley library and Bingley jokes about buying Pemberley itself.",
+        "mood": "Flattering, lightly teasing",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "“Do you prefer reading to cards?” said he; “that is rather singular.”"
+          },
+          {
+            "chapter": "ch8",
+            "quote": "“With all my heart: I will buy Pemberley itself, if Darcy will sell it.”"
+          }
+        ]
+      },
+      {
+        "title": "Debating Accomplished Women",
+        "who": [
+          "Elizabeth",
+          "Mr. Darcy",
+          "Miss Bingley",
+          "Mr. Bingley",
+          "Mrs. Hurst",
+          "Mr. Hurst"
+        ],
+        "where": "Drawing-room at Netherfield, beside the card table",
+        "what": "Darcy and Miss Bingley list the demanding requirements of an accomplished woman, Elizabeth doubts such a woman exists, and Mr. Hurst calls the party back to cards.",
+        "mood": "Sparring, skeptical",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "“I never saw such a woman. I never saw such capacity, and taste, and application, and elegance, as you describe, united.”"
+          },
+          {
+            "chapter": "ch8",
+            "quote": "Mr. Hurst called them to order, with bitter complaints of their inattention to what was going forward."
+          }
+        ]
+      },
+      {
+        "title": "Worse News, Doctor Sent For",
+        "who": [
+          "Elizabeth",
+          "Mr. Bingley",
+          "Miss Bingley",
+          "Mr. Darcy",
+          "Mrs. Hurst"
+        ],
+        "where": "Drawing-room at Netherfield",
+        "what": "After Miss Bingley disparages Elizabeth to Darcy, Elizabeth returns to say Jane is worse, and it is settled that Mr. Jones will be sent for in the morning while Bingley instructs his housekeeper.",
+        "mood": "Anxious, uneasy",
+        "evidence": [
+          {
+            "chapter": "ch8",
+            "quote": "it was settled that Mr. Jones should be sent for early in the morning, if Miss Bennet were not decidedly better."
+          },
+          {
+            "chapter": "ch8",
+            "quote": "They solaced their wretchedness, however, by duets after supper"
+          }
+        ]
+      }
+    ]
+  }
+}

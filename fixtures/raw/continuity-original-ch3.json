@@ -1,0 +1,74 @@
+{
+  "file": "continuity-original-ch3.json",
+  "promptSha256": "66bde7b4c48705875e0e70be94fc5bcff5c2a8dd972c905b2dfd40525b3bfad0",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 9334,
+    "costUsd": 0.0387255,
+    "inputTokens": 8210,
+    "outputTokens": 977
+  },
+  "retriever": "tfidf-cosine",
+  "retrieved": [
+    {
+      "id": "ch1-k0",
+      "chapter": "ch1",
+      "score": 0.1063,
+      "start": 0,
+      "end": 811
+    },
+    {
+      "id": "ch1-k1",
+      "chapter": "ch1",
+      "score": 0.0866,
+      "start": 813,
+      "end": 1770
+    },
+    {
+      "id": "ch1-k2",
+      "chapter": "ch1",
+      "score": 0.105,
+      "start": 1772,
+      "end": 2716
+    },
+    {
+      "id": "ch1-k3",
+      "chapter": "ch1",
+      "score": 0.1013,
+      "start": 2718,
+      "end": 3838
+    },
+    {
+      "id": "ch2-k0",
+      "chapter": "ch2",
+      "score": 0.0846,
+      "start": 0,
+      "end": 1165
+    },
+    {
+      "id": "ch2-k1",
+      "chapter": "ch2",
+      "score": 0.1239,
+      "start": 1167,
+      "end": 2207
+    },
+    {
+      "id": "ch2-k2",
+      "chapter": "ch2",
+      "score": 0.0912,
+      "start": 2209,
+      "end": 3178
+    },
+    {
+      "id": "ch2-k3",
+      "chapter": "ch2",
+      "score": 0.1145,
+      "start": 3180,
+      "end": 4293
+    }
+  ],
+  "output": {
+    "flags": []
+  }
+}

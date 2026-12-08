@@ -38,6 +38,8 @@ export interface Verification {
   status: ClaimStatus
   reasons: string[]
   evidence: VerifiedEvidence[]
+  /** optional layer-3 verdict from an LLM judge: do the (verified) quotes actually support the claim? */
+  judge?: { verdict: 'supported' | 'partial' | 'unsupported'; reason: string }
 }
 
 export interface CharacterEntry {

@@ -1,0 +1,297 @@
+{
+  "file": "judge-2.json",
+  "promptSha256": "ab09436f8a600ec03aa72bd928572fa8465f9d3805ab70d58458cd859f96adc3",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 14281,
+    "costUsd": 0.030194,
+    "inputTokens": 3642,
+    "outputTokens": 1563
+  },
+  "items": [
+    {
+      "id": "J1",
+      "key": "trait|ch4|Jane Bennet: Very pretty; Bingley thinks her an angel, Darcy finds her pretty but smiling too much"
+    },
+    {
+      "id": "J2",
+      "key": "trait|ch7|Jane Bennet: Falls ill with a cold and fever after riding in the rain"
+    },
+    {
+      "id": "J3",
+      "key": "relationship|ch4|Jane Bennet -> Elizabeth Bennet: sister"
+    },
+    {
+      "id": "J4",
+      "key": "relationship|ch7|Jane Bennet -> Elizabeth Bennet: sister"
+    },
+    {
+      "id": "J5",
+      "key": "trait|ch4|Mr. Darcy: Clever; superior in understanding to Bingley"
+    },
+    {
+      "id": "J6",
+      "key": "trait|ch6|Mr. Darcy: Owns a house in town"
+    },
+    {
+      "id": "J7",
+      "key": "relationship|ch3|Mr. Darcy -> Charles Bingley: friend"
+    },
+    {
+      "id": "J8",
+      "key": "relationship|ch6|Mr. Darcy -> Caroline Bingley: acquaintance who teases him about Elizabeth"
+    },
+    {
+      "id": "J9",
+      "key": "trait|ch2|Mrs. Bennet: Nervous and easily agitated"
+    },
+    {
+      "id": "J10",
+      "key": "trait|ch5|Mrs. Bennet: Speaks in flustered, rambling fashion"
+    },
+    {
+      "id": "J11",
+      "key": "relationship|ch1|Mrs. Bennet -> Mrs. Long: acquaintance who brings her news"
+    },
+    {
+      "id": "J12",
+      "key": "trait|ch3|Caroline Bingley: Bingley's sister; danced once with Darcy"
+    },
+    {
+      "id": "J13",
+      "key": "trait|ch6|Caroline Bingley: Teases Darcy about marrying Elizabeth"
+    },
+    {
+      "id": "J14",
+      "key": "relationship|ch3|Caroline Bingley -> Charles Bingley: sister"
+    },
+    {
+      "id": "J15",
+      "key": "trait|ch1|Mr. Bennet: Married for three-and-twenty years"
+    },
+    {
+      "id": "J16",
+      "key": "trait|ch3|Mr. Bennet: Impatient with his wife's talk of partners and finery"
+    },
+    {
+      "id": "J17",
+      "key": "relationship|ch2|Mr. Bennet -> Mrs. Bennet: husband"
+    },
+    {
+      "id": "J18",
+      "key": "trait|ch3|Mary Bennet: Called the most accomplished girl in the neighbourhood"
+    },
+    {
+      "id": "J19",
+      "key": "trait|ch7|Mary Bennet: Moralizing in speech"
+    },
+    {
+      "id": "J20",
+      "key": "trait|ch6|Sir William Lucas: Gallant, fond of dancing and superior society"
+    },
+    {
+      "id": "J21",
+      "key": "trait|ch3|Mrs. Hurst: Bingley's sister; danced once with Darcy; fashionable"
+    },
+    {
+      "id": "J22",
+      "key": "trait|ch8|Mrs. Hurst: Mocks Elizabeth's muddy appearance and the Bennets' connections"
+    },
+    {
+      "id": "J23",
+      "key": "trait|ch3|Lady Lucas: Neighbour who gave a favourable report of Bingley"
+    },
+    {
+      "id": "J24",
+      "key": "relationship|ch5|Lady Lucas -> Mrs. Bennet: neighbour"
+    },
+    {
+      "id": "J25",
+      "key": "relationship|ch2|Lydia Bennet -> Mrs. Bennet: daughter"
+    },
+    {
+      "id": "J26",
+      "key": "trait|ch5|Charlotte Lucas: Was Mr. Bingley's first dance choice"
+    },
+    {
+      "id": "J27",
+      "key": "relationship|ch6|Charlotte Lucas -> Elizabeth Bennet: friend"
+    },
+    {
+      "id": "J28",
+      "key": "trait|ch5|Mrs. Long: Does not keep a carriage; came to the ball in a hack chaise"
+    },
+    {
+      "id": "J29",
+      "key": "probe|probe|Elizabeth Bennet: Eye colour: dark. The text gives this only for Elizabeth."
+    },
+    {
+      "id": "J30",
+      "key": "probe|probe|Mr. Darcy: His estate is Pemberley, in Derbyshire."
+    },
+    {
+      "id": "J31",
+      "key": "probe|probe|Mr. Bingley: His exact age is not given. Chapter 4 says he had not been of age two years when he took Netherfield, so he is young, probably in his early twenties. The text gives no figure."
+    }
+  ],
+  "output": {
+    "verdicts": [
+      {
+        "id": "J1",
+        "verdict": "partial",
+        "reason": "Quote supports Darcy finding her pretty but smiling too much; Bingley thinking her an angel isn't shown."
+      },
+      {
+        "id": "J2",
+        "verdict": "partial",
+        "reason": "Shows she is unwell from getting wet; cold, fever and riding aren't stated in quote."
+      },
+      {
+        "id": "J3",
+        "verdict": "partial",
+        "reason": "'her sister' implies a sister relationship but doesn't name Jane or Elizabeth."
+      },
+      {
+        "id": "J4",
+        "verdict": "partial",
+        "reason": "Address 'My dearest Lizzie' suggests close relation, but sisterhood isn't stated in the quote."
+      },
+      {
+        "id": "J5",
+        "verdict": "supported",
+        "reason": "Quote states Darcy was superior in understanding, in comparison to Bingley context."
+      },
+      {
+        "id": "J6",
+        "verdict": "partial",
+        "reason": "Question asks if he has a house in town; no answer shown."
+      },
+      {
+        "id": "J7",
+        "verdict": "partial",
+        "reason": "Bingley urging Darcy to dance suggests friendship by inference; friendship isn't stated."
+      },
+      {
+        "id": "J8",
+        "verdict": "unsupported",
+        "reason": "Quote only shows Darcy accosted by Miss Bingley; no teasing or acquaintance status."
+      },
+      {
+        "id": "J9",
+        "verdict": "supported",
+        "reason": "Her plea about her nerves shows nervous, agitated state."
+      },
+      {
+        "id": "J10",
+        "verdict": "supported",
+        "reason": "Broken, hedging speech with dashes shows flustered, rambling manner."
+      },
+      {
+        "id": "J11",
+        "verdict": "supported",
+        "reason": "Mrs. Long told her all about it, so she brings news."
+      },
+      {
+        "id": "J12",
+        "verdict": "partial",
+        "reason": "Shows danced once with Miss Bingley; sister relation to Bingley isn't in quote."
+      },
+      {
+        "id": "J13",
+        "verdict": "partial",
+        "reason": "Quote is a teasing wish of joy; Elizabeth/marriage not explicit in quote."
+      },
+      {
+        "id": "J14",
+        "verdict": "partial",
+        "reason": "'His sisters' implies Bingley's sisters, but Caroline isn't named."
+      },
+      {
+        "id": "J15",
+        "verdict": "supported",
+        "reason": "Quote states three-and-twenty years of experience with his wife, implying marriage length."
+      },
+      {
+        "id": "J16",
+        "verdict": "partial",
+        "reason": "He protested against finery description; impatience with partners isn't shown."
+      },
+      {
+        "id": "J17",
+        "verdict": "supported",
+        "reason": "Quote refers to 'his wife' with Mr. Bennet context."
+      },
+      {
+        "id": "J18",
+        "verdict": "supported",
+        "reason": "Quote directly states Mary was mentioned as most accomplished girl in neighbourhood."
+      },
+      {
+        "id": "J19",
+        "verdict": "partial",
+        "reason": "Moralizing sentiment quoted, but speaker attribution isn't evident in quote."
+      },
+      {
+        "id": "J20",
+        "verdict": "partial",
+        "reason": "Fondness for superior society shown; gallantry and dancing aren't in the quote."
+      },
+      {
+        "id": "J21",
+        "verdict": "partial",
+        "reason": "Danced once with Darcy shown; sister and fashionable not in quote."
+      },
+      {
+        "id": "J22",
+        "verdict": "partial",
+        "reason": "Mud remark supports mocking Elizabeth's appearance; Bennets' connections not shown, speaker unclear."
+      },
+      {
+        "id": "J23",
+        "verdict": "partial",
+        "reason": "Favourable report shown, but source being Lady Lucas and subject Bingley unstated."
+      },
+      {
+        "id": "J24",
+        "verdict": "partial",
+        "reason": "Quote implies a valuable neighbour to Mrs. Bennet, but Lady Lucas isn't named."
+      },
+      {
+        "id": "J25",
+        "verdict": "partial",
+        "reason": "Addressed 'my love' by presumably mother; relation is implied, not stated."
+      },
+      {
+        "id": "J26",
+        "verdict": "supported",
+        "reason": "Quote directly says you were Mr. Bingley's first choice, addressed to Charlotte presumably."
+      },
+      {
+        "id": "J27",
+        "verdict": "supported",
+        "reason": "Quote calls Miss Lucas her friend."
+      },
+      {
+        "id": "J28",
+        "verdict": "supported",
+        "reason": "Quote states exactly this."
+      },
+      {
+        "id": "J29",
+        "verdict": "partial",
+        "reason": "Dark eyes supported; claim that text gives eye colour only for Elizabeth isn't shown."
+      },
+      {
+        "id": "J30",
+        "verdict": "partial",
+        "reason": "Pemberley associated with Darcy; Derbyshire and ownership not shown."
+      },
+      {
+        "id": "J31",
+        "verdict": "partial",
+        "reason": "Quote supports not of age two years; early twenties and no figure are inference."
+      }
+    ]
+  }
+}

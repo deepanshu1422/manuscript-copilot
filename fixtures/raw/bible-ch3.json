@@ -1,0 +1,736 @@
+{
+  "file": "bible-ch3.json",
+  "promptSha256": "5ea6df3994d6e185174be90a15fdd1e37d865fdee74f3ab5961177552b6f63c5",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 32661,
+    "costUsd": 0.0693569,
+    "inputTokens": 5741,
+    "outputTokens": 5275
+  },
+  "output": {
+    "characters": [
+      {
+        "name": "Mrs. Bennet",
+        "aliases": [
+          "her husband's wife",
+          "Mrs. Bennet"
+        ],
+        "traits": [
+          {
+            "text": "Eager to see her daughters married; delighted by Bingley",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "“If I can but see one of my daughters happily settled at Netherfield,” said Mrs. Bennet to her husband"
+              }
+            ]
+          },
+          {
+            "text": "Resentful of Darcy for slighting her daughter",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "whose dislike of his general behaviour was sharpened into particular resentment by his having slighted one of her daughters"
+              }
+            ]
+          },
+          {
+            "text": "Exaggerates when relating events",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "related, with much bitterness of spirit, and some exaggeration, the shocking rudeness of Mr. Darcy"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Bennet",
+            "kind": "wife",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "“Oh, my dear Mr. Bennet,” as she entered the room"
+              }
+            ]
+          },
+          {
+            "to": "Lady Lucas",
+            "kind": "neighbour",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "the second-hand intelligence of their neighbour, Lady Lucas"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "Not all that Mrs. Bennet, however, with the assistance of her five daughters, could ask on the subject"
+        }
+      },
+      {
+        "name": "Mr. Bennet",
+        "aliases": [
+          "her husband",
+          "the father"
+        ],
+        "traits": [
+          {
+            "text": "Evasive about Bingley with his family",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "but he eluded the skill of them all"
+              }
+            ]
+          },
+          {
+            "text": "Reads late, regardless of time",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "With a book, he was regardless of time"
+              }
+            ]
+          },
+          {
+            "text": "Impatient with his wife's talk of partners and finery",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Mr. Bennet protested against any description of finery."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Bingley",
+            "kind": "received his return visit",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "In a few days Mr. Bingley returned Mr. Bennet’s visit"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "In a few days Mr. Bingley returned Mr. Bennet’s visit, and sat about ten minutes with him in his library."
+        }
+      },
+      {
+        "name": "Mr. Bingley",
+        "aliases": [
+          "Bingley"
+        ],
+        "traits": [
+          {
+            "text": "Young, handsome, agreeable, with easy manners",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Mr. Bingley was good-looking and gentlemanlike: he had a pleasant countenance, and easy, unaffected manners."
+              }
+            ]
+          },
+          {
+            "text": "Lively and unreserved; danced every dance",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "he was lively and unreserved, danced every dance"
+              }
+            ]
+          },
+          {
+            "text": "Leases/lives at Netherfield, newly arrived in Hertfordshire",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "so soon after his arrival in Hertfordshire"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Darcy",
+            "kind": "friend",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "What a contrast between him and his friend!"
+              }
+            ]
+          },
+          {
+            "to": "Mr. Hurst",
+            "kind": "brother-in-law",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "His brother-in-law, Mr. Hurst, merely looked the gentleman"
+              }
+            ]
+          },
+          {
+            "to": "Jane",
+            "kind": "admires; danced twice with her",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Mr. Bingley had danced with her twice"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "not all that Mrs. Bennet"
+        }
+      },
+      {
+        "name": "Mr. Darcy",
+        "aliases": [
+          "Darcy"
+        ],
+        "traits": [
+          {
+            "text": "Tall, handsome, reported to have ten thousand a year",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "his fine, tall person, handsome features, noble mien, and the report"
+              }
+            ]
+          },
+          {
+            "text": "Proud; refused to dance with those he did not know",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "declined being introduced to any other lady"
+              }
+            ]
+          },
+          {
+            "text": "Has a large estate in Derbyshire",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "not all his large estate in Derbyshire could save him"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Bingley",
+            "kind": "friend",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "“Come, Darcy,” said he, “I must have you dance."
+              }
+            ]
+          },
+          {
+            "to": "Elizabeth Bennet",
+            "kind": "slighted her at the assembly",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "“She is tolerable: but not handsome enough to tempt me"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "but his friend Mr. Darcy soon drew the attention of the room by his fine, tall person"
+        }
+      },
+      {
+        "name": "Elizabeth Bennet",
+        "aliases": [
+          "Lizzy"
+        ],
+        "traits": [
+          {
+            "text": "Lively, playful disposition",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "she had a lively, playful disposition, which delighted in anything ridiculous"
+              }
+            ]
+          },
+          {
+            "text": "Sat out two dances for lack of gentlemen",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "had been obliged, by the scarcity of gentlemen, to sit down for two dances"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Jane",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Elizabeth felt Jane’s pleasure."
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "Elizabeth Bennet had been obliged, by the scarcity of gentlemen, to sit down for two dances"
+        }
+      },
+      {
+        "name": "Jane",
+        "aliases": [
+          "the eldest Miss Bennet",
+          "Miss Bennet"
+        ],
+        "traits": [
+          {
+            "text": "Much admired; Bingley called her most beautiful",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "“Oh, she is the most beautiful creature I ever beheld!"
+              }
+            ]
+          },
+          {
+            "text": "Quietly gratified by attention",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Jane was as much gratified by this as her mother could be, though in a quieter way."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mrs. Bennet",
+            "kind": "daughter",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Mrs. Bennet had seen her eldest daughter much admired by the Netherfield party."
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "Jane was as much gratified by this as her mother could be, though in a quieter way."
+        }
+      },
+      {
+        "name": "Mary",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Called the most accomplished girl in the neighbourhood",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Mary had heard herself mentioned to Miss Bingley as the most accomplished girl in the neighbourhood"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "Mary had heard herself mentioned to Miss Bingley as the most accomplished girl in the neighbourhood"
+        }
+      },
+      {
+        "name": "Catherine",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Never without partners at the ball",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Catherine and Lydia had been fortunate enough to be never without partners"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Lydia",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Catherine and Lydia had been fortunate enough to be never without partners"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "Catherine and Lydia had been fortunate enough to be never without partners"
+        }
+      },
+      {
+        "name": "Lydia",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Never without partners at the ball",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Catherine and Lydia had been fortunate enough to be never without partners"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Catherine",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Catherine and Lydia had been fortunate enough to be never without partners"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "Catherine and Lydia had been fortunate enough to be never without partners"
+        }
+      },
+      {
+        "name": "Lady Lucas",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Neighbour who gave a favourable report of Bingley",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Her report was highly favourable."
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mrs. Bennet",
+            "kind": "neighbour",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "the second-hand intelligence of their neighbour, Lady Lucas"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "the second-hand intelligence of their neighbour, Lady Lucas"
+        }
+      },
+      {
+        "name": "Sir William",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Delighted with Bingley",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Sir William had been delighted with him."
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "Sir William had been delighted with him."
+        }
+      },
+      {
+        "name": "Mr. Hurst",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Merely looked the gentleman; husband of Bingley's eldest sister",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "His brother-in-law, Mr. Hurst, merely looked the gentleman"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Bingley",
+            "kind": "brother-in-law",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "His brother-in-law, Mr. Hurst, merely looked the gentleman"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "His brother-in-law, Mr. Hurst, merely looked the gentleman"
+        }
+      },
+      {
+        "name": "Mrs. Hurst",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Bingley's sister; danced once with Darcy; fashionable",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Mr. Darcy danced only once with Mrs. Hurst and once with Miss Bingley"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Hurst",
+            "kind": "wife",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "the husband of the eldest, and another young man"
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "Mr. Darcy danced only once with Mrs. Hurst and once with Miss Bingley"
+        }
+      },
+      {
+        "name": "Miss Bingley",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Bingley's sister; danced once with Darcy",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "Mr. Darcy danced only once with Mrs. Hurst and once with Miss Bingley"
+              }
+            ]
+          }
+        ],
+        "relationships": [
+          {
+            "to": "Mr. Bingley",
+            "kind": "sister",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "His sisters were fine women, with an air of decided fashion."
+              }
+            ]
+          }
+        ],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "Mr. Darcy danced only once with Mrs. Hurst and once with Miss Bingley"
+        }
+      },
+      {
+        "name": "Miss Lucas",
+        "aliases": [
+          "Maria Lucas"
+        ],
+        "traits": [
+          {
+            "text": "Bingley's first dance partner; Mrs. Bennet says nobody admires her",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "First of all, he asked Miss Lucas."
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "First of all, he asked Miss Lucas."
+        }
+      },
+      {
+        "name": "Miss King",
+        "aliases": [],
+        "traits": [
+          {
+            "text": "Danced the third set with Bingley",
+            "evidence": [
+              {
+                "chapter": "ch3",
+                "quote": "the two third he danced with Miss King"
+              }
+            ]
+          }
+        ],
+        "relationships": [],
+        "firstMention": {
+          "chapter": "ch3",
+          "quote": "the two third he danced with Miss King"
+        }
+      }
+    ],
+    "places": [
+      {
+        "name": "Netherfield",
+        "description": "The estate where Bingley settles and where Mrs. Bennet hopes a daughter will be settled.",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "happily settled at Netherfield"
+          }
+        ]
+      },
+      {
+        "name": "Longbourn",
+        "description": "The village where the Bennets live and are principal inhabitants.",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "Longbourn, the village where they lived, and of which they were the principal inhabitants"
+          }
+        ]
+      },
+      {
+        "name": "Hertfordshire",
+        "description": "County where Bingley has recently arrived.",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "so soon after his arrival in Hertfordshire"
+          }
+        ]
+      },
+      {
+        "name": "Derbyshire",
+        "description": "Location of Darcy's large estate.",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "not all his large estate in Derbyshire could save him"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "order": 1,
+        "summary": "Mrs. Bennet and the girls fail to extract a description of Bingley from Mr. Bennet and rely on Lady Lucas's favourable report.",
+        "when": "unspecified",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "they were at last obliged to accept the second-hand intelligence of their neighbour, Lady Lucas"
+          }
+        ]
+      },
+      {
+        "order": 2,
+        "summary": "Bingley returns Mr. Bennet's visit, seeing only the father; the ladies watch from a window.",
+        "when": "a few days later",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "he wore a blue coat and rode a black horse"
+          }
+        ]
+      },
+      {
+        "order": 3,
+        "summary": "Bingley declines the dinner invitation as he must go to town.",
+        "when": "soon afterwards",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "Mr. Bingley was obliged to be in town the following day"
+          }
+        ]
+      },
+      {
+        "order": 4,
+        "summary": "Bingley arrives at the assembly with five in the party; Darcy is first admired, then judged proud.",
+        "when": "the night of the assembly",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "it consisted of only five altogether"
+          }
+        ]
+      },
+      {
+        "order": 5,
+        "summary": "Elizabeth overhears Darcy refuse to dance with her, calling her merely tolerable.",
+        "when": "during the ball",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "“She is tolerable: but not handsome enough to tempt me"
+          }
+        ]
+      },
+      {
+        "order": 6,
+        "summary": "Bingley dances twice with Jane; the family returns home pleased.",
+        "when": "during the ball",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "Mr. Bingley had danced with her twice"
+          }
+        ]
+      },
+      {
+        "order": 7,
+        "summary": "Mrs. Bennet recounts the evening to Mr. Bennet, including Darcy's rudeness.",
+        "when": "after the ball, that night",
+        "evidence": [
+          {
+            "chapter": "ch3",
+            "quote": "I quite detest the man."
+          }
+        ]
+      }
+    ]
+  }
+}

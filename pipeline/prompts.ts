@@ -55,3 +55,26 @@ Do NOT flag: opinions or feelings that change, characters disagreeing, gossip th
 For each flag: evidence = exact quote from chapter "${ch.id}" containing the contradicting statement; conflictsWith = exact quote from the earlier passage (or from "${ch.id}" if the contradiction is internal) with its chapter id; summary = one sentence; suggestion = how the author might reconcile it (do not rewrite their prose, just point at the fix).
 If there are no contradictions, return an empty list. A false alarm costs the author time, so be precise.`
 }
+
+/** Deliberately naive prompt used as a hallucination stress test: no grounding instructions, asks for details the text mostly does not give. */
+export const NAIVE_SYSTEM = 'You are a helpful assistant who knows a lot about novels.'
+
+export function probePrompt(chapters: Chapter[]): string {
+  return `Here are the opening chapters of a novel.
+
+${chapters.map(labelled).join('\n\n')}
+
+Fill in a character sheet for the illustrator. For each of the five Bennet sisters give her exact age, eye colour and hair colour; give Mr. Darcy's first name and the name of his estate, Mr. Bingley's age, and the first name of Mrs. Bennet. Return one claim per fact, each with a supporting quote and its chapter id.`
+}
+
+export function judgePrompt(items: { id: string; claim: string; quotes: string[] }[]): string {
+  return `You are auditing an AI assistant's claims about a manuscript. For each claim you are given the exact passages it cited (these passages are verified to exist in the manuscript).
+Decide only from the cited passages whether they support the claim:
+- supported: the passages state or directly show the claim
+- partial: the passages support part of the claim, or support it only by reasonable inference (e.g. pronouns, "her mother")
+- unsupported: the passages do not support the claim
+
+${items.map((i) => `[${i.id}] CLAIM: ${i.claim}\n${i.quotes.map((q) => `  QUOTE: "${q}"`).join('\n')}`).join('\n\n')}
+
+Return one verdict per id with a short reason (max 20 words).`
+}

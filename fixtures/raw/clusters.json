@@ -1,0 +1,227 @@
+{
+  "file": "clusters.json",
+  "promptSha256": "142d668d5544c800221fc346c52940bc0a70669241c0ca375e5cb4fc0bb06406",
+  "meta": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "durationMs": 11342,
+    "costUsd": 0.033506,
+    "inputTokens": 3505,
+    "outputTokens": 1949
+  },
+  "output": {
+    "clusters": [
+      {
+        "canonical": "Mr. Bennet",
+        "members": [
+          "Mr. Bennet",
+          "my dear",
+          "her father",
+          "your father",
+          "the father",
+          "her husband"
+        ]
+      },
+      {
+        "canonical": "Mrs. Bennet",
+        "members": [
+          "Mrs. Bennet",
+          "his lady",
+          "his wife",
+          "her husband's wife",
+          "her mother",
+          "mamma",
+          "their mother"
+        ]
+      },
+      {
+        "canonical": "Elizabeth Bennet",
+        "members": [
+          "Elizabeth Bennet",
+          "Lizzy",
+          "my little Lizzy",
+          "his second daughter",
+          "Elizabeth",
+          "Eliza",
+          "Miss Eliza",
+          "Miss Elizabeth Bennet",
+          "Lizzie",
+          "Miss Eliza Bennet",
+          "Eliza Bennet"
+        ]
+      },
+      {
+        "canonical": "Jane Bennet",
+        "members": [
+          "Jane Bennet",
+          "Jane",
+          "Miss Bennet",
+          "the eldest Miss Bennet",
+          "Dear Lizzy's sister",
+          "the sick lady"
+        ]
+      },
+      {
+        "canonical": "Charles Bingley",
+        "members": [
+          "Charles Bingley",
+          "Mr. Bingley",
+          "Bingley",
+          "a young man of large fortune",
+          "him",
+          "their brother",
+          "My brother",
+          "Charles"
+        ]
+      },
+      {
+        "canonical": "Caroline Bingley",
+        "members": [
+          "Caroline Bingley",
+          "Miss Bingley",
+          "Mr. Bingley's sister",
+          "Caroline"
+        ]
+      },
+      {
+        "canonical": "Mrs. Hurst",
+        "members": [
+          "Mrs. Hurst",
+          "Louisa"
+        ]
+      },
+      {
+        "canonical": "Mr. Hurst",
+        "members": [
+          "Mr. Hurst"
+        ]
+      },
+      {
+        "canonical": "Mr. Darcy",
+        "members": [
+          "Mr. Darcy",
+          "Darcy"
+        ]
+      },
+      {
+        "canonical": "Miss Darcy",
+        "members": [
+          "Miss Darcy"
+        ]
+      },
+      {
+        "canonical": "Charlotte Lucas",
+        "members": [
+          "Charlotte Lucas",
+          "Miss Lucas",
+          "Charlotte"
+        ]
+      },
+      {
+        "canonical": "Maria Lucas",
+        "members": [
+          "Maria Lucas"
+        ]
+      },
+      {
+        "canonical": "Sir William Lucas",
+        "members": [
+          "Sir William Lucas",
+          "Sir William"
+        ]
+      },
+      {
+        "canonical": "Lady Lucas",
+        "members": [
+          "Lady Lucas"
+        ]
+      },
+      {
+        "canonical": "Lydia Bennet",
+        "members": [
+          "Lydia Bennet",
+          "Lydia"
+        ]
+      },
+      {
+        "canonical": "Catherine Bennet",
+        "members": [
+          "Catherine",
+          "Kitty"
+        ]
+      },
+      {
+        "canonical": "Mary Bennet",
+        "members": [
+          "Mary Bennet",
+          "Mary"
+        ]
+      },
+      {
+        "canonical": "Mrs. Long",
+        "members": [
+          "Mrs. Long",
+          "her friend"
+        ]
+      },
+      {
+        "canonical": "Mr. Morris",
+        "members": [
+          "Mr. Morris"
+        ]
+      },
+      {
+        "canonical": "Mr. Robinson",
+        "members": [
+          "Mr. Robinson"
+        ]
+      },
+      {
+        "canonical": "Miss King",
+        "members": [
+          "Miss King"
+        ]
+      },
+      {
+        "canonical": "Young Lucas",
+        "members": [
+          "Young Lucas",
+          "the boy"
+        ]
+      },
+      {
+        "canonical": "Colonel Forster",
+        "members": [
+          "Colonel Forster"
+        ]
+      },
+      {
+        "canonical": "Captain Carter",
+        "members": [
+          "Captain Carter"
+        ]
+      },
+      {
+        "canonical": "Mrs. Philips",
+        "members": [
+          "Mrs. Philips",
+          "their aunt",
+          "my aunt"
+        ]
+      },
+      {
+        "canonical": "Mr. Philips",
+        "members": [
+          "Mr. Philips"
+        ]
+      },
+      {
+        "canonical": "Mr. Jones",
+        "members": [
+          "Mr. Jones",
+          "the apothecary"
+        ]
+      }
+    ]
+  }
+}

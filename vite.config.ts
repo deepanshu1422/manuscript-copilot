@@ -4,7 +4,7 @@ import vue from '@vitejs/plugin-vue'
 export default defineConfig({
   plugins: [vue()],
   build: { chunkSizeWarningLimit: 1200 },
-  server: { proxy: { '/api': 'http://localhost:8787' } },
+  server: { proxy: { '/api': 'http://localhost:8790' } },
   test: {
     environment: 'jsdom',
     include: ['tests/**/*.test.ts'],

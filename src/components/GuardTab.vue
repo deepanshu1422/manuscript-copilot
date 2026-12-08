@@ -85,7 +85,7 @@ const flagged = computed(() => g.flagged.filter((f) => f.verification.status ===
     <div class="section-title">Naive-prompt probe</div>
     <div class="card small">
       Asked for facts the text doesn't give (ages, hair colour, Darcy's first name) with a plain, ungrounded prompt.
-      {{ g.probe.stats.claims }} claims came back: {{ g.probe.stats.verified }} with real quotes, {{ g.probe.stats.rejected }} with no quote (honest "not stated" answers, which the guard leaves out). No invented quotes.
+      {{ g.probe.stats.claims }} claims came back: {{ g.probe.stats.claims - g.probe.stats.rejected }} cited real passages (all {{ g.probe.stats.quotes }} quotes exist; the judge rated them partly supported), {{ g.probe.stats.rejected }} had no quote (honest "not stated" answers, which the guard leaves out). No invented quotes.
     </div>
 
     <div class="section-title">Flagged claims ({{ flagged.length }})</div>

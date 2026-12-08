@@ -1,0 +1,44 @@
+{
+  "name": "manuscript-copilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An author-respecting AI copilot for long-form manuscripts: story bible, continuity checks, hallucination guard, scene storyboard, evals.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit -p tsconfig.app.json && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.node.json",
+    "prepare:text": "tsx pipeline/prepare-text.ts",
+    "pipeline": "tsx pipeline/run.ts",
+    "eval": "tsx evals/run.ts",
+    "server": "tsx server/index.ts"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "@tiptap/extension-character-count": "^3.35.2",
+    "@tiptap/extension-placeholder": "^3.35.2",
+    "@tiptap/pm": "^3.35.2",
+    "@tiptap/starter-kit": "^3.35.2",
+    "@tiptap/vue-3": "^3.35.2",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@fastify/cors": "^11.4.3",
+    "@types/node": "^26.6.11",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/test-utils": "^2.6.0",
+    "fastify": "^5.12.8",
+    "jsdom": "^31.0.1",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

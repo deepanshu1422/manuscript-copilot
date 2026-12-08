@@ -47,7 +47,10 @@ function cycleTheme() {
 }
 @media (max-width: 860px) {
   .app { height: auto; min-height: 100vh; }
-  .grid, .grid.closed { grid-template-columns: 1fr; grid-template-rows: auto; overflow: visible; }
+  .grid, .grid.closed { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; overflow: visible; }
+  .grid > * { min-width: 0; }
+  .top { flex-wrap: wrap; gap: 4px 8px; padding: 8px 12px; }
+  .top .badge, .panel-toggle { display: none; }
   .side { height: auto; border-right: 0; border-bottom: 1px solid var(--rule); }
   .grid > :deep(.editor-wrap) { height: 75vh; }
   .grid > :deep(.panel) { height: auto; border-left: 0; border-top: 1px solid var(--rule); }

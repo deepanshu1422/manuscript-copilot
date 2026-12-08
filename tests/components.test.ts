@@ -44,3 +44,13 @@ describe('ContinuityTab', () => {
     expect(store.dismissed.length).toBe(1)
   })
 })
+
+describe('book export', async () => {
+  const { bookHtml } = await import('../src/export')
+  it('renders a print-ready book with every chapter and the edited text', () => {
+    const html = bookHtml('original', { ch1: 'My edited opening.\n\nSecond paragraph.' })
+    expect(html).toContain('@page')
+    expect(html).toContain('<p>My edited opening.</p>')
+    expect(html.match(/class="chapter"/g)).toHaveLength(8)
+  })
+})
